@@ -1,0 +1,183 @@
+{
+ "module": "adr",
+ "title": "Arbitration & Mediation",
+ "icon": "🕊️",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Singapore as a dispute-resolution hub: international and domestic arbitration, mediation, and the Singapore Convention.",
+ "acts": {
+  "IAA1994": {
+   "name": "International Arbitration Act 1994",
+   "short": "IAA"
+  },
+  "AA2001": {
+   "name": "Arbitration Act 2001",
+   "short": "AA"
+  },
+  "MA2017": {
+   "name": "Mediation Act 2017",
+   "short": "MedA"
+  }
+ },
+ "topics": [
+  {
+   "id": "intl",
+   "name": "International arbitration",
+   "blurb": "IAA & Model Law"
+  },
+  {
+   "id": "dom",
+   "name": "Domestic arbitration",
+   "blurb": "Arbitration Act 2001"
+  },
+  {
+   "id": "med",
+   "name": "Mediation",
+   "blurb": "Mediation Act & institutions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "iaa-6",
+   "kind": "section",
+   "act": "IAA1994",
+   "sec": "s 6",
+   "prov": "pr6-",
+   "topic": "intl",
+   "heading": "Mandatory stay of court proceedings",
+   "gloss": "The court must stay proceedings in a matter covered by an arbitration agreement unless the agreement is null and void, inoperative or incapable of being performed. A prima facie standard applies.",
+   "see": [
+    "iaa-24"
+   ],
+   "kw": [
+    "stay",
+    "arbitration agreement",
+    "prima facie"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "iaa-24",
+   "kind": "section",
+   "act": "IAA1994",
+   "sec": "s 24",
+   "prov": "pr24-",
+   "topic": "intl",
+   "heading": "Additional grounds to set aside",
+   "gloss": "Beyond Model Law Art 34, an award may be set aside for fraud or corruption, or for a breach of natural justice that prejudiced rights.",
+   "see": [
+    "iaa-ml34",
+    "iaa-31"
+   ],
+   "kw": [
+    "setting aside",
+    "natural justice",
+    "fraud"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "iaa-ml34",
+   "kind": "section",
+   "act": "IAA1994",
+   "sec": "First Sch, Art 34",
+   "prov": "pr34-",
+   "topic": "intl",
+   "heading": "Model Law — setting aside",
+   "gloss": "Exhaustive grounds: incapacity or invalid agreement, lack of notice or inability to present the case, excess of jurisdiction, improper composition, non-arbitrability, public policy. The deadline is 3 months.",
+   "see": [
+    "iaa-24"
+   ],
+   "kw": [
+    "model law",
+    "article 34",
+    "public policy",
+    "3 months"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "iaa-31",
+   "kind": "section",
+   "act": "IAA1994",
+   "sec": "s 31",
+   "prov": "pr31-",
+   "topic": "intl",
+   "heading": "Refusal of enforcement of foreign awards",
+   "gloss": "Mirrors New York Convention Art V. Grounds are limited, and the court does not review the merits.",
+   "see": [
+    "iaa-ml34"
+   ],
+   "kw": [
+    "enforcement",
+    "new york convention",
+    "foreign award"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "aa-49",
+   "kind": "section",
+   "act": "AA2001",
+   "sec": "s 49",
+   "prov": "pr49-",
+   "topic": "dom",
+   "heading": "Appeal on question of law",
+   "gloss": "In domestic arbitration, an appeal on a question of law arising from an award is possible with agreement or the court's permission, unless excluded.",
+   "see": [
+    "iaa-24"
+   ],
+   "kw": [
+    "appeal",
+    "question of law",
+    "domestic"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "med-12",
+   "kind": "section",
+   "act": "MA2017",
+   "sec": "s 12",
+   "prov": "pr12-",
+   "topic": "med",
+   "heading": "Recording mediated settlement as court order",
+   "gloss": "A mediated settlement agreement can be recorded as an order of court and enforced like one.",
+   "see": [
+    "adr-med"
+   ],
+   "kw": [
+    "mediated settlement",
+    "enforcement",
+    "court order"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "adr-med",
+   "kind": "concept",
+   "topic": "med",
+   "heading": "Key ADR institutions",
+   "gloss": "SIAC (arbitration), SIMC (international mediation), SMC (Singapore Mediation Centre), CJC (Community Justice Centre) and SICC. The Singapore Convention on Mediation (2019) enforces international mediated settlements.",
+   "ref": null,
+   "see": [
+    "res-siac",
+    "res-smc"
+   ],
+   "kw": [
+    "SIAC",
+    "SIMC",
+    "SMC",
+    "singapore convention",
+    "mediation"
+   ],
+   "url": "https://siac.org.sg/"
+  }
+ ]
+}

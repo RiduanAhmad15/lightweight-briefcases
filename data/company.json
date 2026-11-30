@@ -1,0 +1,435 @@
+{
+ "module": "company",
+ "title": "Company & Insolvency",
+ "icon": "🏢",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Companies Act 1967 for directors, shareholders and capital. Insolvency, Restructuring and Dissolution Act 2018 for winding up and avoidance.",
+ "acts": {
+  "CA1967": {
+   "name": "Companies Act 1967",
+   "short": "CA"
+  },
+  "IRDA2018": {
+   "name": "Insolvency, Restructuring and Dissolution Act 2018",
+   "short": "IRDA"
+  }
+ },
+ "topics": [
+  {
+   "id": "capacity",
+   "name": "Capacity & constitution",
+   "blurb": "Separate entity, ultra vires"
+  },
+  {
+   "id": "directors",
+   "name": "Directors",
+   "blurb": "Duties, conflicts, powers"
+  },
+  {
+   "id": "members",
+   "name": "Shareholder remedies",
+   "blurb": "Oppression, derivative"
+  },
+  {
+   "id": "capital",
+   "name": "Capital & meetings",
+   "blurb": "Financial assistance, resolutions"
+  },
+  {
+   "id": "insolv",
+   "name": "Insolvency",
+   "blurb": "Winding up, avoidance, wrongful trading"
+  }
+ ],
+ "sections": [
+  {
+   "id": "co-salomon",
+   "kind": "concept",
+   "topic": "capacity",
+   "heading": "Separate legal personality",
+   "gloss": "A company is a distinct legal person from its members (Salomon). The veil is lifted only exceptionally, e.g. for sham or façade, fraud, or by statute.",
+   "ref": null,
+   "see": [
+    "co-23"
+   ],
+   "kw": [
+    "salomon",
+    "veil",
+    "separate entity",
+    "lifting the veil"
+   ]
+  },
+  {
+   "id": "co-23",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "ss 23, 25",
+   "prov": "pr23-",
+   "topic": "capacity",
+   "heading": "Capacity and ultra vires",
+   "gloss": "A company has full capacity. Lack of capacity under its constitution does not invalidate acts as against outsiders, but members may restrain them (s 25).",
+   "see": [
+    "co-39"
+   ],
+   "kw": [
+    "capacity",
+    "ultra vires",
+    "objects"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-39",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 39",
+   "prov": "pr39-",
+   "topic": "capacity",
+   "heading": "Effect of constitution",
+   "gloss": "The constitution binds the company and its members as if signed by each — a statutory contract.",
+   "see": [
+    "co-23"
+   ],
+   "kw": [
+    "constitution",
+    "statutory contract",
+    "articles"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-157",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 157",
+   "prov": "pr157-",
+   "topic": "directors",
+   "heading": "Duty to act honestly and use reasonable diligence",
+   "gloss": "Statutory duties of honesty and diligence that sit alongside the common law and fiduciary duties. Breach exposes the director to civil and criminal liability. Key case: Ho Kang Peng v Scintronix [2014] SGCA 22.",
+   "see": [
+    "co-156",
+    "co-157a"
+   ],
+   "kw": [
+    "directors duties",
+    "honesty",
+    "diligence",
+    "fiduciary",
+    "scintronix"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-156",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 156",
+   "prov": "pr156-",
+   "topic": "directors",
+   "heading": "Disclosure of interests in transactions",
+   "gloss": "A director with an interest in a transaction must declare its nature at a board meeting as soon as practicable.",
+   "see": [
+    "co-157",
+    "co-162"
+   ],
+   "kw": [
+    "conflict of interest",
+    "disclosure",
+    "self-dealing"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-157a",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 157A",
+   "prov": "pr157A-",
+   "topic": "directors",
+   "heading": "Powers of directors",
+   "gloss": "The business is managed by, or under the direction or supervision of, the directors.",
+   "see": [
+    "co-157"
+   ],
+   "kw": [
+    "board",
+    "management",
+    "powers"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-162",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 162",
+   "prov": "pr162-",
+   "topic": "directors",
+   "heading": "Loans to directors",
+   "gloss": "Restricts companies from making loans to directors or giving security for them, subject to exceptions.",
+   "see": [
+    "co-156"
+   ],
+   "kw": [
+    "loan",
+    "director",
+    "security"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-172",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 172",
+   "prov": "pr172-",
+   "topic": "directors",
+   "heading": "Provisions indemnifying officers",
+   "gloss": "Provisions exempting or indemnifying officers against liability for negligence or breach of duty to the company are generally void, with permitted exceptions such as insurance.",
+   "see": [
+    "co-157"
+   ],
+   "kw": [
+    "indemnity",
+    "exemption",
+    "D&O insurance"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-216",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 216",
+   "prov": "pr216-",
+   "topic": "members",
+   "heading": "Oppression remedy",
+   "gloss": "Members may apply where affairs are conducted oppressively, in disregard of their interests, or in a way that is unfairly discriminatory or prejudicial. The court has broad remedies, including a buy-out (Over & Over v Bonvests [2010] SGCA 7).",
+   "see": [
+    "co-216a"
+   ],
+   "kw": [
+    "oppression",
+    "minority",
+    "unfair prejudice",
+    "buy-out"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-216a",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 216A",
+   "prov": "pr216A-",
+   "topic": "members",
+   "heading": "Statutory derivative action",
+   "gloss": "With leave, a member may sue on behalf of the company. The applicant must act in good faith, the action must appear prima facie in the company's interests, and 14 days' notice must be given to the directors.",
+   "see": [
+    "co-216"
+   ],
+   "kw": [
+    "derivative action",
+    "leave",
+    "minority",
+    "reflective loss"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-76",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 76",
+   "prov": "pr76-",
+   "topic": "capital",
+   "heading": "Financial assistance for acquiring shares",
+   "gloss": "Restricts a public company from giving financial assistance for the acquisition of its own shares, with whitewash exceptions. Private companies were largely freed in 2015.",
+   "see": [
+    "co-184a"
+   ],
+   "kw": [
+    "financial assistance",
+    "share buyback",
+    "whitewash"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-184a",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 184A",
+   "prov": "pr184A-",
+   "topic": "capital",
+   "heading": "Written resolutions of private companies",
+   "gloss": "Private companies may pass resolutions in writing without a meeting.",
+   "see": [
+    "co-176"
+   ],
+   "kw": [
+    "written resolution",
+    "private company"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-176",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 176",
+   "prov": "pr176-",
+   "topic": "capital",
+   "heading": "Requisition of general meeting",
+   "gloss": "Members holding at least 10% of paid-up voting capital may requisition an extraordinary general meeting.",
+   "see": [
+    "co-184a"
+   ],
+   "kw": [
+    "EGM",
+    "requisition",
+    "10%"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "co-210",
+   "kind": "section",
+   "act": "CA1967",
+   "sec": "s 210",
+   "prov": "pr210-",
+   "topic": "insolv",
+   "heading": "Schemes of arrangement",
+   "gloss": "A compromise with creditors or members, binding if approved by the required majorities and sanctioned by the court. IRDA adds enhancements such as moratoria and cram-down.",
+   "see": [
+    "irda-64"
+   ],
+   "kw": [
+    "scheme of arrangement",
+    "restructuring",
+    "compromise"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "irda-64",
+   "kind": "section",
+   "act": "IRDA2018",
+   "sec": "s 64",
+   "prov": "pr64-",
+   "topic": "insolv",
+   "heading": "Moratorium for schemes",
+   "gloss": "The court may grant a moratorium restraining proceedings against a company proposing a scheme, with possible worldwide effect.",
+   "see": [
+    "co-210",
+    "irda-125"
+   ],
+   "kw": [
+    "moratorium",
+    "stay",
+    "restructuring"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "irda-125",
+   "kind": "section",
+   "act": "IRDA2018",
+   "sec": "s 125",
+   "prov": "pr125-",
+   "topic": "insolv",
+   "heading": "Grounds for winding up by the court",
+   "gloss": "Lists grounds including inability to pay debts (with the statutory demand presumption), just and equitable, and others.",
+   "see": [
+    "irda-224",
+    "irda-238"
+   ],
+   "kw": [
+    "winding up",
+    "insolvency",
+    "statutory demand",
+    "just and equitable"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "irda-224",
+   "kind": "section",
+   "act": "IRDA2018",
+   "sec": "s 224",
+   "prov": "pr224-",
+   "topic": "insolv",
+   "heading": "Transactions at an undervalue",
+   "gloss": "A liquidator or judicial manager may apply to unwind gifts or undervalue transactions made in the look-back period while the company was insolvent.",
+   "see": [
+    "irda-225"
+   ],
+   "kw": [
+    "undervalue",
+    "avoidance",
+    "clawback",
+    "liquidator"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "irda-225",
+   "kind": "section",
+   "act": "IRDA2018",
+   "sec": "s 225",
+   "prov": "pr225-",
+   "topic": "insolv",
+   "heading": "Unfair preferences",
+   "gloss": "Unwinds a preference given to a creditor or guarantor with a desire to prefer them. Look-back: 2 years for connected persons, 1 year otherwise.",
+   "see": [
+    "irda-224"
+   ],
+   "kw": [
+    "unfair preference",
+    "desire to prefer",
+    "look-back"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "irda-238",
+   "kind": "section",
+   "act": "IRDA2018",
+   "sec": "ss 238–239",
+   "prov": "pr238-",
+   "topic": "insolv",
+   "heading": "Fraudulent and wrongful trading",
+   "gloss": "Persons knowingly party to business carried on with intent to defraud creditors, or who let the company trade while insolvent without reasonable prospect of paying debts, may be made personally liable.",
+   "see": [
+    "irda-224",
+    "co-157"
+   ],
+   "kw": [
+    "fraudulent trading",
+    "wrongful trading",
+    "personal liability",
+    "insolvent trading"
+   ],
+   "text": null,
+   "verified": null
+  }
+ ]
+}

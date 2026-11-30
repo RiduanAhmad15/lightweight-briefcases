@@ -1,0 +1,677 @@
+{
+ "module": "criminal",
+ "title": "Criminal Law",
+ "icon": "🔒",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Penal Code 1871 (as amended by the Criminal Law Reform Act 2019). General principles, defences and the core offences.",
+ "acts": {
+  "PC1871": {
+   "name": "Penal Code 1871",
+   "short": "PC"
+  }
+ },
+ "topics": [
+  {
+   "id": "general",
+   "name": "General principles",
+   "blurb": "Fault, dishonesty, liability"
+  },
+  {
+   "id": "parties",
+   "name": "Parties & inchoate",
+   "blurb": "Common intention, abetment, attempt"
+  },
+  {
+   "id": "defences",
+   "name": "General exceptions",
+   "blurb": "Defences in Chapter 4"
+  },
+  {
+   "id": "homicide",
+   "name": "Homicide",
+   "blurb": "Culpable homicide, murder"
+  },
+  {
+   "id": "person",
+   "name": "Offences against the person",
+   "blurb": "Hurt, sexual offences"
+  },
+  {
+   "id": "property",
+   "name": "Property offences",
+   "blurb": "Theft, CBT, cheating"
+  }
+ ],
+ "sections": [
+  {
+   "id": "pc-26a",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 26A–26H",
+   "prov": "pr26A-",
+   "topic": "general",
+   "heading": "Fault elements",
+   "gloss": "The 2019 reforms added statutory definitions of the fault terms, including intentionally, knowingly, rashly and negligently. Check the exact numbering on SSO.",
+   "see": [
+    "pc-24"
+   ],
+   "kw": [
+    "mens rea",
+    "fault",
+    "intention",
+    "knowledge",
+    "rashness",
+    "negligence"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-24",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 24–25",
+   "prov": "pr24-",
+   "topic": "general",
+   "heading": "Dishonestly & fraudulently",
+   "gloss": "\"Dishonestly\" means intending to cause wrongful gain or wrongful loss. \"Fraudulently\" means with intent to defraud. Both are key to the property offences.",
+   "see": [
+    "pc-378",
+    "pc-415"
+   ],
+   "kw": [
+    "dishonestly",
+    "fraudulently",
+    "wrongful gain",
+    "wrongful loss"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-34",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 34",
+   "prov": "pr34-",
+   "topic": "parties",
+   "heading": "Common intention",
+   "gloss": "When several persons commit a criminal act in furtherance of their common intention, each is liable as if they did it alone. The test is in Daniel Vijay v PP [2010] SGCA 33.",
+   "see": [
+    "pc-107"
+   ],
+   "kw": [
+    "common intention",
+    "joint liability",
+    "daniel vijay",
+    "lee chez kee"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-107",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 107–109",
+   "prov": "pr107-",
+   "topic": "parties",
+   "heading": "Abetment",
+   "gloss": "Abetting by instigation, conspiracy or intentional aiding. Where the act is committed and there is no express provision, the abettor gets the same punishment as the offence (s 109).",
+   "see": [
+    "pc-34",
+    "pc-120a"
+   ],
+   "kw": [
+    "abetment",
+    "instigation",
+    "aiding",
+    "conspiracy"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-120a",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 120A–120B",
+   "prov": "pr120A-",
+   "topic": "parties",
+   "heading": "Criminal conspiracy",
+   "gloss": "An agreement between two or more persons to do an illegal act, or a legal act by illegal means.",
+   "see": [
+    "pc-107"
+   ],
+   "kw": [
+    "conspiracy",
+    "agreement"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-511",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 511",
+   "prov": "pr511-",
+   "topic": "parties",
+   "heading": "Attempt",
+   "gloss": "Punishes attempts to commit offences. The 2019 reforms restated the test and the punishment. Check the current wording.",
+   "see": [
+    "pc-107"
+   ],
+   "kw": [
+    "attempt",
+    "inchoate"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-76",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 76, 79",
+   "prov": "pr76-",
+   "topic": "defences",
+   "heading": "Mistake of fact",
+   "gloss": "An act done by a person who, through a mistake of fact in good faith, believed they were bound or justified by law is not an offence. Mistake of law is no excuse.",
+   "see": [
+    "pc-80"
+   ],
+   "kw": [
+    "mistake of fact",
+    "good faith"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-80",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 80–81",
+   "prov": "pr80-",
+   "topic": "defences",
+   "heading": "Accident & necessity",
+   "gloss": "Accident in doing a lawful act with proper care. Necessity covers an act done without criminal intention, in good faith, to prevent other harm.",
+   "see": [
+    "pc-76"
+   ],
+   "kw": [
+    "accident",
+    "necessity"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-82",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 82–83",
+   "prov": "pr82-",
+   "topic": "defences",
+   "heading": "Children",
+   "gloss": "Children below the statutory minimum age (raised to 10 in 2019) cannot commit an offence. Older children up to a set age are covered if they lack sufficient maturity.",
+   "see": [
+    "pc-84"
+   ],
+   "kw": [
+    "doli incapax",
+    "minimum age",
+    "child"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-84",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 84",
+   "prov": "pr84-",
+   "topic": "defences",
+   "heading": "Unsoundness of mind",
+   "gloss": "No offence if, because of unsoundness of mind, the person could not know the nature of the act or that it was wrong. The 2019 amendments added a limb for lack of self-control. Check the current wording.",
+   "see": [
+    "pc-300-ex7"
+   ],
+   "kw": [
+    "insanity",
+    "unsoundness of mind",
+    "mental"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-85",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 85–86",
+   "prov": "pr85-",
+   "topic": "defences",
+   "heading": "Intoxication",
+   "gloss": "Involuntary intoxication causing unsoundness of mind can be a defence. Voluntary intoxication generally cannot, but it is relevant to whether specific intention was formed.",
+   "see": [
+    "pc-84"
+   ],
+   "kw": [
+    "intoxication",
+    "drunk",
+    "drugs"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-87",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 87–92",
+   "prov": "pr87-",
+   "topic": "defences",
+   "heading": "Consent",
+   "gloss": "Consent can excuse acts not intended or known likely to cause death or grievous hurt. There are rules on consent given by fear, misconception, children or persons of unsound mind.",
+   "see": [
+    "pc-96"
+   ],
+   "kw": [
+    "consent",
+    "sport",
+    "medical"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-94",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 94",
+   "prov": "pr94-",
+   "topic": "defences",
+   "heading": "Duress (threats)",
+   "gloss": "Acts done under threats of instant death, or as reformed, are excused except for murder and some offences against the state.",
+   "see": [
+    "pc-87"
+   ],
+   "kw": [
+    "duress",
+    "threat",
+    "compulsion"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-96",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 96–106",
+   "prov": "pr96-",
+   "topic": "defences",
+   "heading": "Private defence",
+   "gloss": "Nothing done in the exercise of private defence of body or property is an offence. Limits are in s 99. Causing death is allowed only for specified grave threats (ss 100, 103).",
+   "see": [
+    "pc-300-ex2"
+   ],
+   "kw": [
+    "self-defence",
+    "private defence",
+    "proportionality"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-299",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 299",
+   "prov": "pr299-",
+   "topic": "homicide",
+   "heading": "Culpable homicide",
+   "gloss": "Causing death with the intention of causing death or likely-fatal bodily injury, or with knowledge that the act is likely to cause death.",
+   "see": [
+    "pc-300",
+    "pc-304a"
+   ],
+   "kw": [
+    "culpable homicide",
+    "manslaughter"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-300",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 300",
+   "prov": "pr300-",
+   "topic": "homicide",
+   "heading": "Murder",
+   "gloss": "Culpable homicide is murder under limbs (a)–(d). Limb (c) covers intended injury sufficient in the ordinary course of nature to cause death (Virsa Singh). The punishment is in s 302: mandatory death only for (a); otherwise the court has discretion.",
+   "see": [
+    "pc-299",
+    "pc-300-ex1",
+    "pc-300-ex7"
+   ],
+   "kw": [
+    "murder",
+    "300(c)",
+    "virsa singh",
+    "death penalty",
+    "302"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-300-ex1",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 300 Exc 1",
+   "prov": "pr300-",
+   "topic": "homicide",
+   "heading": "Exception 1 — grave and sudden provocation",
+   "gloss": "Reduces murder to culpable homicide where self-control was lost due to grave and sudden provocation. The test has both an objective and a subjective element.",
+   "see": [
+    "pc-300"
+   ],
+   "kw": [
+    "provocation",
+    "loss of self-control"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-300-ex2",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 300 Exc 2 & 4",
+   "prov": "pr300-",
+   "topic": "homicide",
+   "heading": "Exceptions — exceeding private defence; sudden fight",
+   "gloss": "Partial defences for excessive self-defence in good faith, and for death in a sudden fight in the heat of passion without premeditation.",
+   "see": [
+    "pc-96"
+   ],
+   "kw": [
+    "sudden fight",
+    "excess self-defence"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-300-ex7",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 300 Exc 7",
+   "prov": "pr300-",
+   "topic": "homicide",
+   "heading": "Exception 7 — diminished responsibility",
+   "gloss": "An abnormality of mind that substantially impaired mental responsibility. This is a partial defence only.",
+   "see": [
+    "pc-84"
+   ],
+   "kw": [
+    "diminished responsibility",
+    "abnormality of mind"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-304a",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 304A",
+   "prov": "pr304A-",
+   "topic": "homicide",
+   "heading": "Causing death by rash or negligent act",
+   "gloss": "Death caused by a rash or negligent act not amounting to culpable homicide — common in road-traffic and workplace deaths.",
+   "see": [
+    "pc-299"
+   ],
+   "kw": [
+    "rash",
+    "negligent",
+    "road accident"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-319",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 319–325",
+   "prov": "pr319-",
+   "topic": "person",
+   "heading": "Hurt & grievous hurt",
+   "gloss": "Hurt is bodily pain, disease or infirmity. Grievous hurt covers the listed serious injuries. Higher penalties apply where weapons or dangerous means are used.",
+   "see": [
+    "pc-299"
+   ],
+   "kw": [
+    "hurt",
+    "grievous hurt",
+    "assault",
+    "weapon"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-354",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 354",
+   "prov": "pr354-",
+   "topic": "person",
+   "heading": "Outrage of modesty",
+   "gloss": "Assault or criminal force intending or knowing it likely to outrage the modesty of a person. Aggravated forms carry caning.",
+   "see": [
+    "pc-375"
+   ],
+   "kw": [
+    "molest",
+    "modesty",
+    "sexual"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-375",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 375",
+   "prov": "pr375-",
+   "topic": "person",
+   "heading": "Rape",
+   "gloss": "Penetration without consent, under the definitions in the Code. Marital immunity was fully removed in 2019.",
+   "see": [
+    "pc-354",
+    "pc-87"
+   ],
+   "kw": [
+    "rape",
+    "consent",
+    "marital immunity"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-503",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 503, 506",
+   "prov": "pr503-",
+   "topic": "person",
+   "heading": "Criminal intimidation",
+   "gloss": "Threatening injury to person, reputation or property with intent to alarm or to compel action.",
+   "see": [
+    "t-poha3"
+   ],
+   "kw": [
+    "threat",
+    "intimidation"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-378",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 378–379",
+   "prov": "pr378-",
+   "topic": "property",
+   "heading": "Theft",
+   "gloss": "Dishonestly taking movable property out of another's possession without consent, by moving it.",
+   "see": [
+    "pc-24",
+    "pc-390",
+    "pc-403"
+   ],
+   "kw": [
+    "theft",
+    "steal",
+    "dishonest"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-390",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 390",
+   "prov": "pr390-",
+   "topic": "property",
+   "heading": "Robbery",
+   "gloss": "Theft or extortion accompanied by causing, or attempting to cause, death, hurt or wrongful restraint, or fear of these.",
+   "see": [
+    "pc-378"
+   ],
+   "kw": [
+    "robbery",
+    "extortion",
+    "violence"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-403",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 403",
+   "prov": "pr403-",
+   "topic": "property",
+   "heading": "Dishonest misappropriation",
+   "gloss": "Dishonestly misappropriating or converting movable property to one's own use — for example, keeping lost property.",
+   "see": [
+    "pc-405"
+   ],
+   "kw": [
+    "misappropriation",
+    "lost property"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-405",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 405–409",
+   "prov": "pr405-",
+   "topic": "property",
+   "heading": "Criminal breach of trust",
+   "gloss": "Dishonest misappropriation of property entrusted to you. Penalties are higher for clerks, servants, public servants, bankers and agents (s 409).",
+   "see": [
+    "pc-403",
+    "pc-415"
+   ],
+   "kw": [
+    "CBT",
+    "breach of trust",
+    "entrusted",
+    "employee"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-415",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 415, 420",
+   "prov": "pr415-",
+   "topic": "property",
+   "heading": "Cheating",
+   "gloss": "Deceiving someone and fraudulently or dishonestly inducing them to deliver property, or to act in a way that causes or is likely to cause harm. Section 420 covers cheating that induces delivery of property.",
+   "see": [
+    "pc-24",
+    "pc-405"
+   ],
+   "kw": [
+    "cheating",
+    "fraud",
+    "scam",
+    "deception"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-411",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "s 411",
+   "prov": "pr411-",
+   "topic": "property",
+   "heading": "Dishonestly receiving stolen property",
+   "gloss": "Receiving or retaining stolen property knowing or having reason to believe it is stolen.",
+   "see": [
+    "pc-378"
+   ],
+   "kw": [
+    "stolen goods",
+    "receiving"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pc-463",
+   "kind": "section",
+   "act": "PC1871",
+   "sec": "ss 463–465",
+   "prov": "pr463-",
+   "topic": "property",
+   "heading": "Forgery",
+   "gloss": "Making a false document or electronic record with intent to cause damage or injury, support a claim, or commit fraud.",
+   "see": [
+    "pc-415"
+   ],
+   "kw": [
+    "forgery",
+    "false document"
+   ],
+   "text": null,
+   "verified": null
+  }
+ ]
+}

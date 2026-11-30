@@ -1,0 +1,245 @@
+{
+ "module": "crimproc",
+ "title": "Criminal Procedure",
+ "icon": "🚔",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Criminal Procedure Code 2010: from investigation to appeal. Statements and voluntariness are the exam favourites.",
+ "acts": {
+  "CPC2010": {
+   "name": "Criminal Procedure Code 2010",
+   "short": "CPC"
+  }
+ },
+ "topics": [
+  {
+   "id": "invest",
+   "name": "Investigation",
+   "blurb": "Arrest, statements"
+  },
+  {
+   "id": "pretrial",
+   "name": "Pre-trial",
+   "blurb": "Bail, disclosure, charges"
+  },
+  {
+   "id": "trial",
+   "name": "Trial",
+   "blurb": "Procedure, voir dire"
+  },
+  {
+   "id": "sentence",
+   "name": "Sentencing & appeal",
+   "blurb": "Orders, appeals, review"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cpc-64",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "s 64",
+   "prov": "pr64-",
+   "topic": "invest",
+   "heading": "Arrest without warrant",
+   "gloss": "Police may arrest without a warrant for arrestable offences in the listed circumstances.",
+   "see": [
+    "cpc-22"
+   ],
+   "kw": [
+    "arrest",
+    "warrant",
+    "police"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cpc-22",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "s 22",
+   "prov": "pr22-",
+   "topic": "invest",
+   "heading": "Power to examine witnesses",
+   "gloss": "Police may orally examine any person acquainted with the case and record the statement, which is then read over and signed.",
+   "see": [
+    "cpc-23",
+    "cpc-258"
+   ],
+   "kw": [
+    "police statement",
+    "interview",
+    "long statement"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cpc-23",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "s 23",
+   "prov": "pr23-",
+   "topic": "invest",
+   "heading": "Cautioned statements",
+   "gloss": "On charging, the accused is served the charge and a caution warning that facts later relied on but not mentioned may be less likely to be believed. Adverse inferences can follow.",
+   "see": [
+    "cpc-22",
+    "cpc-258"
+   ],
+   "kw": [
+    "caution",
+    "adverse inference",
+    "charge"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cpc-258",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "s 258",
+   "prov": "pr258-",
+   "topic": "invest",
+   "heading": "Admissibility of accused's statements",
+   "gloss": "The accused's statements are admissible unless the court finds they were caused by inducement, threat or promise (s 258(3)), or by oppression. Kadar discretion may also exclude them.",
+   "see": [
+    "cpc-279",
+    "ev-kadar"
+   ],
+   "kw": [
+    "confession",
+    "voluntariness",
+    "inducement",
+    "threat",
+    "promise",
+    "oppression"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cpc-92",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "Part 6 (ss 92ff)",
+   "prov": "pr92-",
+   "topic": "pretrial",
+   "heading": "Bail and bonds",
+   "gloss": "Bail is a right for bailable offences and discretionary for non-bailable ones, with conditions and electronic tagging possible. Check the specific section numbers on SSO.",
+   "see": [
+    "cpc-64"
+   ],
+   "kw": [
+    "bail",
+    "bond",
+    "bailable",
+    "surety"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cpc-ccdc",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "Part 9",
+   "prov": "pr157-",
+   "topic": "pretrial",
+   "heading": "Criminal case disclosure",
+   "gloss": "A structured exchange: the prosecution's Case for the Prosecution, then the Case for the Defence. Failing to comply can lead to adverse inferences.",
+   "see": [
+    "cpc-230"
+   ],
+   "kw": [
+    "disclosure",
+    "CCDC",
+    "case for the prosecution",
+    "case for the defence"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cpc-230",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "s 230",
+   "prov": "pr230-",
+   "topic": "trial",
+   "heading": "Procedure at trial",
+   "gloss": "Sets out the sequence of the trial, including the court's assessment at the close of the prosecution case of whether there is a case to answer.",
+   "see": [
+    "cpc-279"
+   ],
+   "kw": [
+    "trial",
+    "no case to answer",
+    "submission"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cpc-279",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "s 279",
+   "prov": "pr279-",
+   "topic": "trial",
+   "heading": "Ancillary hearing (voir dire)",
+   "gloss": "A hearing within the trial to decide the admissibility of evidence, such as whether a statement was voluntary.",
+   "see": [
+    "cpc-258"
+   ],
+   "kw": [
+    "voir dire",
+    "ancillary hearing",
+    "admissibility"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cpc-359",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "s 359",
+   "prov": "pr359-",
+   "topic": "sentence",
+   "heading": "Compensation orders",
+   "gloss": "Upon conviction, the court must consider ordering the offender to pay compensation to the victim.",
+   "see": [
+    "cpc-394h"
+   ],
+   "kw": [
+    "compensation",
+    "victim"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cpc-394h",
+   "kind": "section",
+   "act": "CPC2010",
+   "sec": "s 394H",
+   "prov": "pr394H-",
+   "topic": "sentence",
+   "heading": "Review of concluded appeals",
+   "gloss": "Permission may be sought to review a concluded appeal on new material that is compelling and could not have been raised earlier. The threshold is very high.",
+   "see": [
+    "sg-crimappeal"
+   ],
+   "kw": [
+    "review",
+    "concluded appeal",
+    "new evidence"
+   ],
+   "text": null,
+   "verified": null
+  }
+ ]
+}

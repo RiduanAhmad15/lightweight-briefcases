@@ -1,0 +1,424 @@
+{
+ "module": "resources",
+ "title": "Resources & Contacts",
+ "icon": "📇",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Official sources and the contacts law firms use most. All links go to the official site. Check each contact page for current numbers and hours.",
+ "acts": {},
+ "topics": [
+  {
+   "id": "research",
+   "name": "Research & legislation",
+   "blurb": "Statutes, cases, commentary"
+  },
+  {
+   "id": "courts",
+   "name": "Courts & filing",
+   "blurb": "Judiciary and e-filing"
+  },
+  {
+   "id": "agencies",
+   "name": "Registries & agencies",
+   "blurb": "ACRA, SLA, IPOS, PDPC"
+  },
+  {
+   "id": "adr",
+   "name": "ADR institutions",
+   "blurb": "Arbitration and mediation"
+  },
+  {
+   "id": "help",
+   "name": "Profession & legal help",
+   "blurb": "Law Society, legal aid"
+  }
+ ],
+ "sections": [
+  {
+   "id": "res-sso",
+   "kind": "resource",
+   "topic": "research",
+   "heading": "Singapore Statutes Online (SSO)",
+   "gloss": "Official, free consolidated legislation from the AGC, with version history.",
+   "url": "https://sso.agc.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "statutes",
+    "legislation",
+    "AGC"
+   ]
+  },
+  {
+   "id": "res-lawnet",
+   "kind": "resource",
+   "topic": "research",
+   "heading": "LawNet",
+   "gloss": "Subscription database (SAL): SLR, unreported judgments and commentaries. Access is via university library login.",
+   "url": "https://www.lawnet.com/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "cases",
+    "SLR",
+    "subscription"
+   ]
+  },
+  {
+   "id": "res-elit",
+   "kind": "resource",
+   "topic": "research",
+   "heading": "eLitigation judgments",
+   "gloss": "Free Supreme Court and State Courts written judgments.",
+   "url": "https://www.elitigation.sg/gd/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "free judgments",
+    "SGCA",
+    "SGHC"
+   ]
+  },
+  {
+   "id": "res-slw",
+   "kind": "resource",
+   "topic": "research",
+   "heading": "Singapore Law Watch",
+   "gloss": "Free daily legal news, judgments and the 'About Singapore Law' overview chapters.",
+   "url": "https://www.singaporelawwatch.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "news",
+    "overview",
+    "commentary"
+   ]
+  },
+  {
+   "id": "res-agc",
+   "kind": "resource",
+   "topic": "research",
+   "heading": "Attorney-General's Chambers",
+   "gloss": "Public prosecutor and government legal adviser.",
+   "url": "https://www.agc.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "AGC",
+    "prosecution"
+   ]
+  },
+  {
+   "id": "res-mlaw",
+   "kind": "resource",
+   "topic": "research",
+   "heading": "Ministry of Law",
+   "gloss": "Legal policy, consultations and Bills.",
+   "url": "https://www.mlaw.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "MinLaw",
+    "policy"
+   ]
+  },
+  {
+   "id": "res-judiciary",
+   "kind": "resource",
+   "topic": "courts",
+   "heading": "Singapore Courts (judiciary.gov.sg)",
+   "gloss": "Supreme Court, State Courts and FJC: procedures, fees, forms and contacts.",
+   "url": "https://www.judiciary.gov.sg/",
+   "contact": "See 'Contact us' on the site",
+   "see": [],
+   "kw": [
+    "courts",
+    "hotline",
+    "fees",
+    "forms"
+   ]
+  },
+  {
+   "id": "res-efile",
+   "kind": "resource",
+   "topic": "courts",
+   "heading": "eLitigation (e-filing)",
+   "gloss": "Electronic filing system used by law firms for court documents.",
+   "url": "https://www.elitigation.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "filing",
+    "efiling",
+    "law firm"
+   ]
+  },
+  {
+   "id": "res-cjtc",
+   "kind": "resource",
+   "topic": "courts",
+   "heading": "Community Justice & Tribunals System (CJTS)",
+   "gloss": "Online filing for small claims, employment and neighbour disputes.",
+   "url": "https://www.judiciary.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "small claims",
+    "ECT",
+    "CDRT",
+    "online"
+   ]
+  },
+  {
+   "id": "res-acra",
+   "kind": "resource",
+   "topic": "agencies",
+   "heading": "ACRA BizFile+",
+   "gloss": "Company searches, business profiles and filings.",
+   "url": "https://www.bizfile.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "company search",
+    "ACRA",
+    "business profile"
+   ]
+  },
+  {
+   "id": "res-sla",
+   "kind": "resource",
+   "topic": "agencies",
+   "heading": "Singapore Land Authority (INLIS)",
+   "gloss": "Land title searches and caveat information.",
+   "url": "https://www.sla.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "title search",
+    "INLIS",
+    "caveat"
+   ]
+  },
+  {
+   "id": "res-ipos",
+   "kind": "resource",
+   "topic": "agencies",
+   "heading": "IPOS",
+   "gloss": "Intellectual property registration and searches.",
+   "url": "https://www.ipos.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "trade mark",
+    "patent",
+    "IP search"
+   ]
+  },
+  {
+   "id": "res-pdpc",
+   "kind": "resource",
+   "topic": "agencies",
+   "heading": "PDPC",
+   "gloss": "PDPA guidelines and enforcement decisions.",
+   "url": "https://www.pdpc.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "data protection",
+    "PDPA decisions"
+   ]
+  },
+  {
+   "id": "res-mom",
+   "kind": "resource",
+   "topic": "agencies",
+   "heading": "Ministry of Manpower",
+   "gloss": "Employment Act guidance and the TADM mediation route.",
+   "url": "https://www.mom.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "employment",
+    "TADM"
+   ]
+  },
+  {
+   "id": "res-siac",
+   "kind": "resource",
+   "topic": "adr",
+   "heading": "SIAC",
+   "gloss": "Singapore International Arbitration Centre — rules, filing, case administration.",
+   "url": "https://siac.org.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "arbitration",
+    "institution"
+   ]
+  },
+  {
+   "id": "res-simc",
+   "kind": "resource",
+   "topic": "adr",
+   "heading": "SIMC",
+   "gloss": "Singapore International Mediation Centre.",
+   "url": "https://simc.com.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "international mediation"
+   ]
+  },
+  {
+   "id": "res-smc",
+   "kind": "resource",
+   "topic": "adr",
+   "heading": "Singapore Mediation Centre",
+   "gloss": "Commercial and community mediation.",
+   "url": "https://www.mediation.com.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "mediation",
+    "SMC"
+   ]
+  },
+  {
+   "id": "res-cjc",
+   "kind": "resource",
+   "topic": "help",
+   "heading": "Community Justice Centre (CJC)",
+   "gloss": "Help for litigants in person: HELP Centre, on-site legal clinic, Primary Justice Project. Located at State Courts, 1 Havelock Square.",
+   "url": "https://cjc.org.sg/",
+   "contact": "Tel 6557 4100 · help@cjc.org.sg",
+   "see": [],
+   "kw": [
+    "litigant in person",
+    "help",
+    "PJP",
+    "OSLAS"
+   ]
+  },
+  {
+   "id": "res-lawsoc",
+   "kind": "resource",
+   "topic": "help",
+   "heading": "Law Society of Singapore",
+   "gloss": "The lawyers' regulator. Find-a-lawyer directory and the complaints process.",
+   "url": "https://www.lawsociety.org.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "find a lawyer",
+    "complaints",
+    "regulator"
+   ]
+  },
+  {
+   "id": "res-probono",
+   "kind": "resource",
+   "topic": "help",
+   "heading": "Pro Bono SG (formerly Law Society Pro Bono Services)",
+   "gloss": "Runs the Criminal Legal Aid Scheme (CLAS) for non-capital charges, plus legal clinics.",
+   "url": "https://www.probono.sg/",
+   "contact": "CLAS: Tel 6534 1564 · clas@probono.sg",
+   "see": [],
+   "kw": [
+    "pro bono",
+    "CLAS",
+    "legal clinic",
+    "criminal legal aid"
+   ]
+  },
+  {
+   "id": "res-pdo",
+   "kind": "resource",
+   "topic": "help",
+   "heading": "Public Defender's Office (PDO)",
+   "gloss": "Government criminal defence aid for persons of limited means facing non-capital charges.",
+   "url": "https://pdo.mlaw.gov.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "public defender",
+    "criminal defence"
+   ]
+  },
+  {
+   "id": "res-lsra",
+   "kind": "resource",
+   "topic": "help",
+   "heading": "LSRA — search a lawyer or law firm",
+   "gloss": "Ministry of Law database of practising lawyers and licensed law practices.",
+   "url": "https://eservices.mlaw.gov.sg/lsra/search-lawyer-or-law-firm/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "find lawyer",
+    "law firm",
+    "practising certificate"
+   ]
+  },
+  {
+   "id": "res-lab",
+   "kind": "resource",
+   "topic": "help",
+   "heading": "Legal Aid Bureau (LAB)",
+   "gloss": "Civil and family legal aid for Singapore citizens and PRs of limited means. Book via OneMinLaw Portal before visiting.",
+   "url": "https://lab.mlaw.gov.sg/",
+   "contact": "1800-CALL-LAW (1800 2255 529)",
+   "see": [],
+   "kw": [
+    "legal aid",
+    "means test",
+    "civil",
+    "family"
+   ]
+  },
+  {
+   "id": "res-sal",
+   "kind": "resource",
+   "topic": "help",
+   "heading": "Singapore Academy of Law",
+   "gloss": "Publications, CPD, senior counsel; runs LawNet.",
+   "url": "https://www.sal.org.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "SAL",
+    "CPD",
+    "publications"
+   ]
+  },
+  {
+   "id": "res-sile",
+   "kind": "resource",
+   "topic": "help",
+   "heading": "SILE",
+   "gloss": "Singapore Institute of Legal Education — Part A/B and practice training.",
+   "url": "https://www.sile.edu.sg/",
+   "contact": null,
+   "see": [],
+   "kw": [
+    "bar exam",
+    "part b",
+    "practice training"
+   ]
+  },
+  {
+   "id": "res-police",
+   "kind": "resource",
+   "topic": "help",
+   "heading": "Police — emergency",
+   "gloss": "Emergency: 999. Non-emergency reports are made online.",
+   "url": "https://www.police.gov.sg/",
+   "contact": "Emergency 999",
+   "see": [],
+   "kw": [
+    "police",
+    "report",
+    "emergency"
+   ]
+  }
+ ]
+}

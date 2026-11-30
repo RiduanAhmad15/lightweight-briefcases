@@ -1,0 +1,429 @@
+{
+ "module": "tort",
+ "title": "Tort",
+ "icon": "🩹",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Tort in Singapore is mainly judge-made. These cards pair the key statutes with the leading SG tests students cite.",
+ "acts": {
+  "CLA1909": {
+   "name": "Civil Law Act 1909",
+   "short": "CLA"
+  },
+  "CNPIA1953": {
+   "name": "Contributory Negligence and Personal Injuries Act 1953",
+   "short": "CNPIA"
+  },
+  "LA1959": {
+   "name": "Limitation Act 1959",
+   "short": "LA"
+  },
+  "POHA2014": {
+   "name": "Protection from Harassment Act 2014",
+   "short": "POHA"
+  },
+  "DA1957": {
+   "name": "Defamation Act 1957",
+   "short": "DA"
+  }
+ },
+ "topics": [
+  {
+   "id": "negligence",
+   "name": "Negligence",
+   "blurb": "Duty, breach, causation, remoteness"
+  },
+  {
+   "id": "defences",
+   "name": "Defences & apportionment",
+   "blurb": "Contributory negligence, volenti"
+  },
+  {
+   "id": "death",
+   "name": "Death & survival",
+   "blurb": "Claims when someone dies"
+  },
+  {
+   "id": "other",
+   "name": "Other torts",
+   "blurb": "Nuisance, occupiers, vicarious liability"
+  },
+  {
+   "id": "defamation",
+   "name": "Defamation & harassment",
+   "blurb": "Reputation and POHA"
+  },
+  {
+   "id": "time",
+   "name": "Time bars",
+   "blurb": "When claims expire"
+  }
+ ],
+ "sections": [
+  {
+   "id": "t-spandeck",
+   "kind": "concept",
+   "topic": "negligence",
+   "heading": "Duty of care — Spandeck Engineering v DSTA [2007] SGCA 37",
+   "gloss": "Singapore's single test for all types of harm: a threshold of factual foreseeability, then (1) legal proximity, (2) policy considerations. New categories develop incrementally.",
+   "ref": null,
+   "see": [
+    "t-ngiam",
+    "t-breach"
+   ],
+   "kw": [
+    "duty of care",
+    "proximity",
+    "policy",
+    "spandeck",
+    "case"
+   ]
+  },
+  {
+   "id": "t-ngiam",
+   "kind": "concept",
+   "topic": "negligence",
+   "heading": "Psychiatric harm — Ngiam Kong Seng v Lim Chiew Hock [2008] SGCA 23",
+   "gloss": "Applies Spandeck to nervous shock. A recognisable psychiatric illness is required, and proximity is assessed through closeness of relationship, of time and space, and the means of perception.",
+   "ref": null,
+   "see": [
+    "t-spandeck"
+   ],
+   "kw": [
+    "nervous shock",
+    "psychiatric",
+    "secondary victim",
+    "case"
+   ]
+  },
+  {
+   "id": "t-breach",
+   "kind": "concept",
+   "topic": "negligence",
+   "heading": "Breach — standard of care",
+   "gloss": "The standard is the reasonable person in the defendant's position, weighing likelihood and severity of harm, cost of precautions and social utility. For doctors the Modified Montgomery test (Hii Chii Kok v Ooi Peng Jin [2017] SGCA 38) governs advice, and Bolam–Bolitho governs diagnosis and treatment.",
+   "ref": null,
+   "see": [
+    "t-spandeck",
+    "t-causation"
+   ],
+   "kw": [
+    "standard of care",
+    "reasonable person",
+    "medical",
+    "montgomery",
+    "bolam"
+   ]
+  },
+  {
+   "id": "t-causation",
+   "kind": "concept",
+   "topic": "negligence",
+   "heading": "Causation & remoteness",
+   "gloss": "Factual causation uses the but-for test, with material contribution in limited cases. Legal causation asks about intervening acts. Remoteness asks whether the kind of damage was reasonably foreseeable (Wagon Mound No 1).",
+   "ref": null,
+   "see": [
+    "t-breach"
+   ],
+   "kw": [
+    "but for",
+    "causation",
+    "remoteness",
+    "novus actus",
+    "wagon mound"
+   ]
+  },
+  {
+   "id": "t-pure",
+   "kind": "concept",
+   "topic": "negligence",
+   "heading": "Pure economic loss",
+   "gloss": "This is recoverable in Singapore when Spandeck is satisfied — notably for defective buildings (RSP Architects v Ocean Front [1996]). Courts remain cautious about indeterminate liability.",
+   "ref": null,
+   "see": [
+    "t-spandeck"
+   ],
+   "kw": [
+    "economic loss",
+    "defective building",
+    "MCST",
+    "case"
+   ]
+  },
+  {
+   "id": "t-cn3",
+   "kind": "section",
+   "act": "CNPIA1953",
+   "sec": "s 3",
+   "prov": "pr3-",
+   "topic": "defences",
+   "heading": "Apportionment for contributory negligence",
+   "gloss": "If the claimant was partly at fault, damages are reduced to the extent the court thinks just and equitable, rather than the claim being defeated entirely.",
+   "see": [
+    "t-volenti"
+   ],
+   "kw": [
+    "contributory negligence",
+    "apportionment",
+    "reduction"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "t-volenti",
+   "kind": "concept",
+   "topic": "defences",
+   "heading": "Volenti & illegality",
+   "gloss": "Volenti requires full knowledge of the risk and voluntary agreement to bear it — rarely successful. Illegality may bar a claim on policy grounds.",
+   "ref": null,
+   "see": [
+    "t-cn3"
+   ],
+   "kw": [
+    "consent",
+    "volenti",
+    "ex turpi",
+    "illegality",
+    "defence"
+   ]
+  },
+  {
+   "id": "t-cla10",
+   "kind": "section",
+   "act": "CLA1909",
+   "sec": "s 10",
+   "prov": "pr10-",
+   "topic": "death",
+   "heading": "Survival of causes of action",
+   "gloss": "Most causes of action survive for or against a deceased person's estate. Some, like defamation, do not.",
+   "see": [
+    "t-cla20"
+   ],
+   "kw": [
+    "survival",
+    "estate",
+    "death"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "t-cla20",
+   "kind": "section",
+   "act": "CLA1909",
+   "sec": "s 20",
+   "prov": "pr20-",
+   "topic": "death",
+   "heading": "Action for wrongful death (dependency)",
+   "gloss": "Dependants may sue the wrongdoer for loss of support where death was caused by a wrongful act that would have entitled the deceased to sue.",
+   "see": [
+    "t-cla21",
+    "t-cla10"
+   ],
+   "kw": [
+    "dependency",
+    "fatal accident",
+    "wrongful death"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "t-cla21",
+   "kind": "section",
+   "act": "CLA1909",
+   "sec": "s 21",
+   "prov": "pr21-",
+   "topic": "death",
+   "heading": "Bereavement damages",
+   "gloss": "A fixed sum is available to specified close relatives. Check the current amount on SSO.",
+   "see": [
+    "t-cla20"
+   ],
+   "kw": [
+    "bereavement",
+    "fixed sum"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "t-occupier",
+   "kind": "concept",
+   "topic": "other",
+   "heading": "Occupiers' liability — See Toh Siew Kee v Ho Ah Lam Ferrocement [2013] SGCA 34",
+   "gloss": "The CA abolished the old entrant categories (invitee, licensee) in favour of the general negligence approach under Spandeck. Trespassers are treated separately.",
+   "ref": null,
+   "see": [
+    "t-spandeck"
+   ],
+   "kw": [
+    "occupier",
+    "premises",
+    "visitor",
+    "case"
+   ]
+  },
+  {
+   "id": "t-vicarious",
+   "kind": "concept",
+   "topic": "other",
+   "heading": "Vicarious liability — Skandinaviska v Asia Pacific Breweries [2011] SGCA 22",
+   "gloss": "An employer is liable for an employee's torts committed in the course of employment. The test is a close connection, applied with the policy rationales of deterrence and loss-spreading.",
+   "ref": null,
+   "see": [
+    "t-spandeck"
+   ],
+   "kw": [
+    "vicarious",
+    "employer",
+    "close connection",
+    "case"
+   ]
+  },
+  {
+   "id": "t-nuisance",
+   "kind": "concept",
+   "topic": "other",
+   "heading": "Private nuisance & Rylands v Fletcher",
+   "gloss": "Private nuisance is an unreasonable interference with the use or enjoyment of land. Rylands covers the escape of a dangerous thing from a non-natural use of land, with foreseeability of damage required.",
+   "ref": null,
+   "see": [
+    "t-spandeck"
+   ],
+   "kw": [
+    "nuisance",
+    "rylands",
+    "escape",
+    "land"
+   ]
+  },
+  {
+   "id": "t-def",
+   "kind": "concept",
+   "topic": "defamation",
+   "heading": "Defamation — elements",
+   "gloss": "The claimant must prove a statement that is defamatory, refers to them and was published to a third party. Defences: justification (truth), fair comment, privilege (absolute or qualified), and innocent dissemination.",
+   "ref": null,
+   "see": [
+    "t-da"
+   ],
+   "kw": [
+    "libel",
+    "slander",
+    "reputation",
+    "justification",
+    "fair comment",
+    "privilege"
+   ]
+  },
+  {
+   "id": "t-da",
+   "kind": "section",
+   "act": "DA1957",
+   "sec": "ss 8–9",
+   "prov": "pr8-",
+   "topic": "defamation",
+   "heading": "Defamation Act — justification & fair comment",
+   "gloss": "Statutory tweaks to the common law defences of justification and fair comment where not every allegation is proved true. Section numbers should be checked on SSO.",
+   "see": [
+    "t-def"
+   ],
+   "kw": [
+    "justification",
+    "fair comment",
+    "defamation act"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "t-poha3",
+   "kind": "section",
+   "act": "POHA2014",
+   "sec": "ss 3–5",
+   "prov": "pr3-",
+   "topic": "defamation",
+   "heading": "Harassment offences",
+   "gloss": "Causing harassment, alarm or distress — intentionally (s 3) or otherwise (s 4) — and causing fear or provoking violence (s 5). Covers conduct online too.",
+   "see": [
+    "t-poha7",
+    "t-poha11"
+   ],
+   "kw": [
+    "harassment",
+    "alarm",
+    "distress",
+    "online",
+    "doxxing"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "t-poha7",
+   "kind": "section",
+   "act": "POHA2014",
+   "sec": "s 7",
+   "prov": "pr7-",
+   "topic": "defamation",
+   "heading": "Unlawful stalking",
+   "gloss": "Course of conduct associated with stalking that causes harassment, alarm or distress, where the stalker intends or knows it is likely.",
+   "see": [
+    "t-poha3"
+   ],
+   "kw": [
+    "stalking",
+    "course of conduct"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "t-poha11",
+   "kind": "section",
+   "act": "POHA2014",
+   "sec": "ss 11–12",
+   "prov": "pr11-",
+   "topic": "defamation",
+   "heading": "Civil claim and protection orders",
+   "gloss": "Victims may sue for damages for the harassment offences, and may apply for protection orders (and expedited orders) to stop the conduct.",
+   "see": [
+    "t-poha3",
+    "sg-pha"
+   ],
+   "kw": [
+    "protection order",
+    "civil remedy",
+    "damages",
+    "harassment"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "t-la24a",
+   "kind": "section",
+   "act": "LA1959",
+   "sec": "s 24A",
+   "prov": "pr24A-",
+   "topic": "time",
+   "heading": "Time limits for negligence claims",
+   "gloss": "Personal injury claims must be brought within 3 years. Other negligence claims: 6 years from accrual, or 3 years from the date of knowledge, subject to a 15-year longstop.",
+   "see": [
+    "la-6"
+   ],
+   "kw": [
+    "limitation",
+    "3 years",
+    "6 years",
+    "knowledge",
+    "longstop",
+    "personal injury"
+   ],
+   "text": null,
+   "verified": null
+  }
+ ]
+}

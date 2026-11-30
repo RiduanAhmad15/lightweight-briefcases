@@ -1,0 +1,206 @@
+{
+ "module": "equity",
+ "title": "Equity & Trusts",
+ "icon": "🤝",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Mostly judge-made. Key SG cases, plus the few statutes that matter (writing requirements, trustee relief, limitation).",
+ "acts": {
+  "CLA1909": {
+   "name": "Civil Law Act 1909",
+   "short": "CLA"
+  },
+  "TA1967": {
+   "name": "Trustees Act 1967",
+   "short": "TA"
+  },
+  "LA1959": {
+   "name": "Limitation Act 1959",
+   "short": "LA"
+  }
+ },
+ "topics": [
+  {
+   "id": "express",
+   "name": "Express trusts",
+   "blurb": "Certainties, formalities"
+  },
+  {
+   "id": "implied",
+   "name": "Resulting & constructive trusts",
+   "blurb": "Implied trusts"
+  },
+  {
+   "id": "breach",
+   "name": "Breach & third parties",
+   "blurb": "Fiduciaries, knowing receipt"
+  }
+ ],
+ "sections": [
+  {
+   "id": "eq-3c",
+   "kind": "concept",
+   "topic": "express",
+   "heading": "Three certainties",
+   "gloss": "Certainty of intention, subject matter and objects. If any is missing, the trust fails (and a resulting trust may arise).",
+   "ref": null,
+   "see": [
+    "eq-cla7"
+   ],
+   "kw": [
+    "three certainties",
+    "intention",
+    "subject matter",
+    "objects"
+   ]
+  },
+  {
+   "id": "eq-cla7",
+   "kind": "section",
+   "act": "CLA1909",
+   "sec": "s 7",
+   "prov": "pr7-",
+   "topic": "express",
+   "heading": "Writing for trusts of land and equitable interests",
+   "gloss": "Declarations of trust over immovable property must be evidenced in writing, and dispositions of subsisting equitable interests must be in writing. Resulting and constructive trusts are exempt.",
+   "see": [
+    "eq-3c",
+    "land-cla6"
+   ],
+   "kw": [
+    "writing",
+    "declaration of trust",
+    "disposition",
+    "formalities"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "eq-lau",
+   "kind": "concept",
+   "topic": "implied",
+   "heading": "Presumed resulting trust — Lau Siew Kim v Yeo Guan Chye [2007] SGCA 54",
+   "gloss": "A purchase-money contribution raises a presumed resulting trust, rebuttable by evidence of intention. The presumption of advancement between husband and wife is weakened.",
+   "ref": null,
+   "see": [
+    "eq-chan",
+    "land-jt"
+   ],
+   "kw": [
+    "resulting trust",
+    "presumption",
+    "advancement",
+    "contribution"
+   ]
+  },
+  {
+   "id": "eq-chan",
+   "kind": "concept",
+   "topic": "implied",
+   "heading": "Common intention constructive trust — Chan Yuen Lan v See Fong Mun [2014] SGCA 36",
+   "gloss": "Gives a step-by-step framework for beneficial ownership of a jointly held home: start from the resulting trust, then look for a common intention to hold differently.",
+   "ref": null,
+   "see": [
+    "eq-lau"
+   ],
+   "kw": [
+    "common intention",
+    "constructive trust",
+    "family home",
+    "beneficial ownership"
+   ]
+  },
+  {
+   "id": "eq-quist",
+   "kind": "concept",
+   "topic": "implied",
+   "heading": "Quistclose trusts",
+   "gloss": "Money lent for a specific purpose may be held on trust for the lender if the purpose fails.",
+   "ref": null,
+   "see": [
+    "eq-3c"
+   ],
+   "kw": [
+    "quistclose",
+    "purpose trust",
+    "loan"
+   ]
+  },
+  {
+   "id": "eq-fid",
+   "kind": "concept",
+   "topic": "breach",
+   "heading": "Fiduciary duties",
+   "gloss": "The core no-conflict and no-profit rules. Remedies include account of profits, equitable compensation, and a proprietary constructive trust over bribes.",
+   "ref": null,
+   "see": [
+    "co-157",
+    "eq-zage"
+   ],
+   "kw": [
+    "fiduciary",
+    "no conflict",
+    "no profit",
+    "account of profits"
+   ]
+  },
+  {
+   "id": "eq-zage",
+   "kind": "concept",
+   "topic": "breach",
+   "heading": "Knowing receipt & dishonest assistance — George Raymond Zage III v Ho Chi Kwong [2010] SGCA 4",
+   "gloss": "Knowing receipt requires that the recipient's knowledge made it unconscionable to keep the property. Dishonest assistance requires dishonesty judged objectively.",
+   "ref": null,
+   "see": [
+    "eq-fid"
+   ],
+   "kw": [
+    "knowing receipt",
+    "dishonest assistance",
+    "third party liability"
+   ]
+  },
+  {
+   "id": "eq-ta60",
+   "kind": "section",
+   "act": "TA1967",
+   "sec": "s 60",
+   "prov": "pr60-",
+   "topic": "breach",
+   "heading": "Relief of trustee acting honestly and reasonably",
+   "gloss": "The court may relieve a trustee who acted honestly and reasonably and ought fairly to be excused.",
+   "see": [
+    "eq-fid"
+   ],
+   "kw": [
+    "trustee relief",
+    "honestly and reasonably",
+    "excuse"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "eq-la22",
+   "kind": "section",
+   "act": "LA1959",
+   "sec": "s 22",
+   "prov": "pr22-",
+   "topic": "breach",
+   "heading": "Limitation for trust claims",
+   "gloss": "There is no time limit for fraud by the trustee or for recovering trust property from them. Other trust claims: 6 years.",
+   "see": [
+    "la-6"
+   ],
+   "kw": [
+    "limitation",
+    "trust property",
+    "fraud",
+    "six years"
+   ],
+   "text": null,
+   "verified": null
+  }
+ ]
+}

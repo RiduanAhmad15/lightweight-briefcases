@@ -1,0 +1,394 @@
+{
+ "module": "evidence",
+ "title": "Evidence",
+ "icon": "🔍",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Evidence Act 1893 (and CPC s 258). Relevance first, then the exclusionary rules, then burden and privilege. A Year 3 core subject.",
+ "acts": {
+  "EA1893": {
+   "name": "Evidence Act 1893",
+   "short": "EA"
+  },
+  "CPC2010": {
+   "name": "Criminal Procedure Code 2010",
+   "short": "CPC"
+  }
+ },
+ "topics": [
+  {
+   "id": "relevance",
+   "name": "Relevance",
+   "blurb": "Gateway sections"
+  },
+  {
+   "id": "hearsay",
+   "name": "Hearsay",
+   "blurb": "Rule and exceptions"
+  },
+  {
+   "id": "character",
+   "name": "Similar fact & character",
+   "blurb": "Propensity reasoning"
+  },
+  {
+   "id": "opinion",
+   "name": "Opinion & judgments",
+   "blurb": "Experts, prior convictions"
+  },
+  {
+   "id": "burden",
+   "name": "Burden & presumptions",
+   "blurb": "Who must prove what"
+  },
+  {
+   "id": "privilege",
+   "name": "Privilege",
+   "blurb": "Legal advice, litigation, spousal"
+  },
+  {
+   "id": "exclusion",
+   "name": "Discretion & documents",
+   "blurb": "Kadar, parol evidence"
+  }
+ ],
+ "sections": [
+  {
+   "id": "ev-5",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 5",
+   "prov": "pr5-",
+   "topic": "relevance",
+   "heading": "Evidence may be given of facts in issue and relevant facts",
+   "gloss": "The gateway section: only facts in issue and facts declared relevant by the Act may be proved.",
+   "see": [
+    "ev-6",
+    "ev-11"
+   ],
+   "kw": [
+    "relevance",
+    "facts in issue",
+    "admissibility"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-6",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "ss 6–9",
+   "prov": "pr6-",
+   "topic": "relevance",
+   "heading": "Res gestae, motive, conduct",
+   "gloss": "Facts forming part of the same transaction, motive, preparation, previous and subsequent conduct, and explanatory facts.",
+   "see": [
+    "ev-5"
+   ],
+   "kw": [
+    "res gestae",
+    "motive",
+    "conduct",
+    "same transaction"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-11",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 11",
+   "prov": "pr11-",
+   "topic": "relevance",
+   "heading": "Facts inconsistent with or making facts probable",
+   "gloss": "A wide relevancy provision — for example, alibi. Courts read it narrowly to stop it swallowing the exclusionary rules.",
+   "see": [
+    "ev-5"
+   ],
+   "kw": [
+    "alibi",
+    "probable",
+    "inconsistent"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-62",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 62",
+   "prov": "pr62-",
+   "topic": "hearsay",
+   "heading": "Oral evidence must be direct",
+   "gloss": "The statutory hearsay rule: a witness must testify to what they personally saw, heard or perceived.",
+   "see": [
+    "ev-32"
+   ],
+   "kw": [
+    "hearsay",
+    "direct evidence"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-32",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 32",
+   "prov": "pr32-",
+   "topic": "hearsay",
+   "heading": "Hearsay exceptions",
+   "gloss": "Lists when a statement by an absent person is admissible — e.g. dying declarations, business records, statements against interest and agreed statements. Section 32(3) lets the court exclude in the interests of justice.",
+   "see": [
+    "ev-62"
+   ],
+   "kw": [
+    "hearsay exception",
+    "business records",
+    "dying declaration",
+    "32(3)"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-14",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "ss 14–15",
+   "prov": "pr14-",
+   "topic": "character",
+   "heading": "State of mind; similar facts",
+   "gloss": "Facts showing a state of mind or body (s 14), or that an act was part of a series or was not accidental (s 15). Courts apply a probative-value-versus-prejudicial-effect balancing.",
+   "see": [
+    "ev-11"
+   ],
+   "kw": [
+    "similar fact",
+    "propensity",
+    "system",
+    "accident",
+    "tan meng jee"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-47",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 47",
+   "prov": "pr47-",
+   "topic": "opinion",
+   "heading": "Expert opinion",
+   "gloss": "The opinion of experts with scientific, technical or specialised knowledge is relevant if it is likely to assist the court.",
+   "see": [
+    "ev-45a"
+   ],
+   "kw": [
+    "expert",
+    "opinion",
+    "specialised knowledge"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-45a",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 45A",
+   "prov": "pr45A-",
+   "topic": "opinion",
+   "heading": "Convictions as evidence in civil proceedings",
+   "gloss": "A conviction is admissible in civil proceedings to prove that the person committed the offence. The burden then shifts.",
+   "see": [
+    "ev-47"
+   ],
+   "kw": [
+    "conviction",
+    "civil proceedings"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-17",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "ss 17–21",
+   "prov": "pr17-",
+   "topic": "opinion",
+   "heading": "Admissions",
+   "gloss": "Statements suggesting an inference as to a fact in issue, made by a party or connected persons. They are admissible against the maker.",
+   "see": [
+    "cpc-258"
+   ],
+   "kw": [
+    "admission",
+    "party statement"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-103",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "ss 103–105",
+   "prov": "pr103-",
+   "topic": "burden",
+   "heading": "Burden of proof",
+   "gloss": "Whoever asserts a fact must prove it (s 103). The burden of proving a particular fact lies on whoever wishes the court to believe it (s 105), including exceptions relied on by the accused.",
+   "see": [
+    "ev-108",
+    "ev-116"
+   ],
+   "kw": [
+    "burden of proof",
+    "legal burden",
+    "evidential burden"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-108",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 108",
+   "prov": "pr108-",
+   "topic": "burden",
+   "heading": "Facts especially within knowledge",
+   "gloss": "Where a fact is especially within a person's knowledge, the burden of proving it is on them.",
+   "see": [
+    "ev-103"
+   ],
+   "kw": [
+    "special knowledge",
+    "burden"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-116",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 116",
+   "prov": "pr116-",
+   "topic": "burden",
+   "heading": "Court may presume existence of certain facts",
+   "gloss": "Permissive presumptions, with illustrations — e.g. that a person found with stolen goods soon after the theft is the thief or receiver.",
+   "see": [
+    "ev-103"
+   ],
+   "kw": [
+    "presumption",
+    "inference",
+    "illustrations"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-128",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 128",
+   "prov": "pr128-",
+   "topic": "privilege",
+   "heading": "Legal advice privilege",
+   "gloss": "An advocate or solicitor may not disclose client communications made for professional employment, subject to the exceptions (e.g. furtherance of an illegal purpose).",
+   "see": [
+    "ev-131"
+   ],
+   "kw": [
+    "legal professional privilege",
+    "legal advice privilege",
+    "confidential"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-131",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 131",
+   "prov": "pr131-",
+   "topic": "privilege",
+   "heading": "Litigation privilege",
+   "gloss": "Protects communications made for the dominant purpose of pending or contemplated litigation.",
+   "see": [
+    "ev-128"
+   ],
+   "kw": [
+    "litigation privilege",
+    "dominant purpose"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-124",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "s 124",
+   "prov": "pr124-",
+   "topic": "privilege",
+   "heading": "Communications during marriage",
+   "gloss": "A spouse is not compelled to disclose communications made by the other spouse during the marriage, with exceptions.",
+   "see": [
+    "ev-128"
+   ],
+   "kw": [
+    "spousal privilege",
+    "marital communications"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ev-kadar",
+   "kind": "concept",
+   "topic": "exclusion",
+   "heading": "Exclusionary discretion — Muhammad bin Kadar v PP [2011] SGCA 32",
+   "gloss": "In criminal cases the court may exclude voluntary statements whose prejudicial effect exceeds their probative value — e.g. where they were recorded in breach of procedure.",
+   "ref": null,
+   "see": [
+    "cpc-258"
+   ],
+   "kw": [
+    "kadar",
+    "discretion",
+    "exclusion",
+    "prejudicial"
+   ]
+  },
+  {
+   "id": "ev-93",
+   "kind": "section",
+   "act": "EA1893",
+   "sec": "ss 93–94",
+   "prov": "pr93-",
+   "topic": "exclusion",
+   "heading": "Documentary evidence and parol evidence rule",
+   "gloss": "The written contract proves its terms (s 93). Oral evidence can't vary them except under the provisos to s 94.",
+   "see": [
+    "ea-94"
+   ],
+   "kw": [
+    "parol evidence",
+    "documents",
+    "contract"
+   ],
+   "text": null,
+   "verified": null
+  }
+ ]
+}

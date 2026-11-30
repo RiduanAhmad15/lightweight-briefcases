@@ -1,0 +1,271 @@
+{
+ "module": "tech",
+ "title": "Data, Cyber & Tech Law",
+ "icon": "💻",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "PDPA, Computer Misuse Act, Cybersecurity Act, POFMA and e-transactions. Useful for Law & Technology electives.",
+ "acts": {
+  "PDPA2012": {
+   "name": "Personal Data Protection Act 2012",
+   "short": "PDPA"
+  },
+  "CMA1993": {
+   "name": "Computer Misuse Act 1993",
+   "short": "CMA"
+  },
+  "CSA2018": {
+   "name": "Cybersecurity Act 2018",
+   "short": "CSA"
+  },
+  "POFMA2019": {
+   "name": "Protection from Online Falsehoods and Manipulation Act 2019",
+   "short": "POFMA"
+  },
+  "ETA2010": {
+   "name": "Electronic Transactions Act 2010",
+   "short": "ETA"
+  }
+ },
+ "topics": [
+  {
+   "id": "pdpa",
+   "name": "Personal data",
+   "blurb": "PDPA obligations"
+  },
+  {
+   "id": "cyber",
+   "name": "Cybercrime & CII",
+   "blurb": "CMA, Cybersecurity Act"
+  },
+  {
+   "id": "online",
+   "name": "Online content & e-commerce",
+   "blurb": "POFMA, ETA"
+  }
+ ],
+ "sections": [
+  {
+   "id": "pd-13",
+   "kind": "section",
+   "act": "PDPA2012",
+   "sec": "ss 13–17",
+   "prov": "pr13-",
+   "topic": "pdpa",
+   "heading": "Consent obligation",
+   "gloss": "Organisations may collect, use or disclose personal data only with consent (actual or deemed) or where an exception applies, such as legitimate interests.",
+   "see": [
+    "pd-18",
+    "pd-24"
+   ],
+   "kw": [
+    "consent",
+    "deemed consent",
+    "legitimate interests"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pd-18",
+   "kind": "section",
+   "act": "PDPA2012",
+   "sec": "ss 18, 20",
+   "prov": "pr18-",
+   "topic": "pdpa",
+   "heading": "Purpose limitation & notification",
+   "gloss": "Collect, use or disclose only for purposes a reasonable person would consider appropriate, and notify the individual of those purposes.",
+   "see": [
+    "pd-13"
+   ],
+   "kw": [
+    "purpose limitation",
+    "notification"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pd-24",
+   "kind": "section",
+   "act": "PDPA2012",
+   "sec": "s 24",
+   "prov": "pr24-",
+   "topic": "pdpa",
+   "heading": "Protection obligation",
+   "gloss": "Organisations must protect personal data by making reasonable security arrangements against unauthorised access and similar risks.",
+   "see": [
+    "pd-26d",
+    "pd-25"
+   ],
+   "kw": [
+    "protection",
+    "security arrangements",
+    "breach"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pd-25",
+   "kind": "section",
+   "act": "PDPA2012",
+   "sec": "ss 25–26",
+   "prov": "pr25-",
+   "topic": "pdpa",
+   "heading": "Retention & transfer limitation",
+   "gloss": "Stop retaining personal data when it is no longer needed. Transfers abroad require comparable protection.",
+   "see": [
+    "pd-24"
+   ],
+   "kw": [
+    "retention",
+    "transfer",
+    "cross-border"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pd-26d",
+   "kind": "section",
+   "act": "PDPA2012",
+   "sec": "s 26D",
+   "prov": "pr26D-",
+   "topic": "pdpa",
+   "heading": "Data breach notification",
+   "gloss": "Notify the PDPC of a notifiable breach no later than 3 calendar days after assessing it as notifiable, and notify affected individuals where required.",
+   "see": [
+    "pd-48j"
+   ],
+   "kw": [
+    "data breach",
+    "notification",
+    "3 days",
+    "PDPC"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pd-48j",
+   "kind": "section",
+   "act": "PDPA2012",
+   "sec": "s 48J",
+   "prov": "pr48J-",
+   "topic": "pdpa",
+   "heading": "Financial penalties",
+   "gloss": "Sets the maximum financial penalty the PDPC may impose. The enhanced cap is linked to annual turnover in Singapore.",
+   "see": [
+    "pd-26d"
+   ],
+   "kw": [
+    "penalty",
+    "fine",
+    "turnover",
+    "PDPC"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cm-3",
+   "kind": "section",
+   "act": "CMA1993",
+   "sec": "ss 3–4",
+   "prov": "pr3-",
+   "topic": "cyber",
+   "heading": "Unauthorised access",
+   "gloss": "Knowingly causing a computer to perform a function to secure access without authority (s 3). Access with intent to commit further offences is aggravated (s 4).",
+   "see": [
+    "cm-5"
+   ],
+   "kw": [
+    "hacking",
+    "unauthorised access",
+    "computer misuse"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cm-5",
+   "kind": "section",
+   "act": "CMA1993",
+   "sec": "ss 5–7",
+   "prov": "pr5-",
+   "topic": "cyber",
+   "heading": "Modification, interception, obstruction",
+   "gloss": "Unauthorised modification of computer material, unauthorised use or interception of a computer service, and obstructing the use of computers (e.g. DDoS).",
+   "see": [
+    "cm-3"
+   ],
+   "kw": [
+    "malware",
+    "ransomware",
+    "interception",
+    "DDoS"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "csa-7",
+   "kind": "section",
+   "act": "CSA2018",
+   "sec": "Part 3",
+   "prov": "pr7-",
+   "topic": "cyber",
+   "heading": "Critical Information Infrastructure",
+   "gloss": "The Commissioner may designate CII. Owners then have duties covering governance, audits, risk assessments and incident reporting.",
+   "see": [],
+   "kw": [
+    "CII",
+    "critical information infrastructure",
+    "CSA",
+    "incident reporting"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pofma-7",
+   "kind": "section",
+   "act": "POFMA2019",
+   "sec": "ss 7, 11",
+   "prov": "pr7-",
+   "topic": "online",
+   "heading": "False statements of fact & directions",
+   "gloss": "Communicating false statements of fact in Singapore that harm the public interest is an offence (s 7). Ministers may issue Correction Directions (s 11) and other directions.",
+   "see": [],
+   "kw": [
+    "fake news",
+    "falsehood",
+    "correction direction"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "et-8",
+   "kind": "section",
+   "act": "ETA2010",
+   "sec": "ss 8–9, 11",
+   "prov": "pr8-",
+   "topic": "online",
+   "heading": "Electronic signatures & records",
+   "gloss": "Electronic records and signatures satisfy requirements for writing and signature, subject to exclusions (e.g. wills). Contracts can be formed electronically.",
+   "see": [
+    "eta-11"
+   ],
+   "kw": [
+    "e-signature",
+    "electronic record",
+    "writing",
+    "signature"
+   ],
+   "text": null,
+   "verified": null
+  }
+ ]
+}

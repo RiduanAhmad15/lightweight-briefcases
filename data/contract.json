@@ -1,215 +1,1160 @@
 {
-  "module": "contract",
-  "title": "Contract Law",
-  "version": "0.1.0",
-  "dataDate": "2026-11-30",
-  "note": "Singapore contract law is largely common law. This map lists the statutory provisions students most often need alongside the cases. Glosses are plain-English summaries written for revision, not the statutory text. Always confirm wording on Singapore Statutes Online (SSO).",
-  "acts": {
-    "AELA1993": { "name": "Application of English Law Act 1993", "short": "AELA" },
-    "CLA1909":  { "name": "Civil Law Act 1909", "short": "CLA" },
-    "ETA2010":  { "name": "Electronic Transactions Act 2010", "short": "ETA" },
-    "CRTPA2001":{ "name": "Contracts (Rights of Third Parties) Act 2001", "short": "CRTPA" },
-    "SOGA1979": { "name": "Sale of Goods Act 1979", "short": "SOGA" },
-    "EA1893":   { "name": "Evidence Act 1893", "short": "EA" },
-    "UCTA1977": { "name": "Unfair Contract Terms Act 1977", "short": "UCTA" },
-    "MA1967":   { "name": "Misrepresentation Act 1967", "short": "MA" },
-    "CPFTA2003":{ "name": "Consumer Protection (Fair Trading) Act 2003", "short": "CPFTA" },
-    "FCA1959":  { "name": "Frustrated Contracts Act 1959", "short": "FCA" },
-    "LA1959":   { "name": "Limitation Act 1959", "short": "LA" }
+ "module": "contract",
+ "title": "Contract Law",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Singapore contract law is largely common law. Statutory provisions plus the leading SG cases. Glosses are plain-English revision summaries, not statutory text.",
+ "acts": {
+  "AELA1993": {
+   "name": "Application of English Law Act 1993",
+   "short": "AELA"
   },
-  "topics": [
-    { "id": "sources",   "name": "Sources & reception",   "blurb": "Why English statutes apply in Singapore" },
-    { "id": "formation", "name": "Formation & capacity",  "blurb": "Writing, e-contracts, minors, third parties" },
-    { "id": "terms",     "name": "Terms & exclusion",     "blurb": "Implied terms, parol evidence, UCTA" },
-    { "id": "vitiating", "name": "Vitiating factors",     "blurb": "Misrepresentation, unfair practices, wagering" },
-    { "id": "discharge", "name": "Discharge & time bars", "blurb": "Frustration, acceptance, limitation" },
-    { "id": "remedies",  "name": "Remedies",              "blurb": "Damages, specific performance, interest" }
-  ],
-  "sections": [
-    { "id": "aela-3", "act": "AELA1993", "sec": "s 3", "prov": "pr3-", "topic": "sources",
-      "heading": "Common law continues in force",
-      "gloss": "English common law and equity, as part of Singapore law before 12 Nov 1993, continue to apply so far as suitable to local circumstances.",
-      "see": ["aela-4"], "kw": ["reception", "common law", "equity"] },
-    { "id": "aela-4", "act": "AELA1993", "sec": "s 4 & First Sch", "prov": "pr4-", "topic": "sources",
-      "heading": "English enactments that apply in Singapore",
-      "gloss": "Lists the English Acts that apply here (with modifications). This is why UCTA and the Misrepresentation Act are Singapore law.",
-      "see": ["aela-3", "ucta-2", "ma-2-1"], "kw": ["reception", "english acts", "schedule"] },
-
-    { "id": "cla-6", "act": "CLA1909", "sec": "s 6", "prov": "pr6-", "topic": "formation",
-      "heading": "Contracts to be evidenced in writing",
-      "gloss": "Some contracts (e.g. guarantees of another's debt, contracts for sale or disposition of land) can't be sued on unless evidenced in a signed note or memorandum.",
-      "see": ["eta-11", "ea-93"], "kw": ["writing", "statute of frauds", "guarantee", "land", "formalities"] },
-    { "id": "cla-35", "act": "CLA1909", "sec": "s 35", "prov": "pr35-", "topic": "formation",
-      "heading": "Contracts by minors aged 18 and above",
-      "gloss": "A minor who has turned 18 has the same capacity to contract as an adult (full age is 21 in Singapore).",
-      "see": ["cla-6"], "kw": ["capacity", "minor", "age", "infant"] },
-    { "id": "eta-11", "act": "ETA2010", "sec": "s 11", "prov": "pr11-", "topic": "formation",
-      "heading": "Formation and validity of contracts",
-      "gloss": "Offer and acceptance may be expressed by electronic records, and a contract isn't invalid just because an electronic record was used.",
-      "see": ["eta-13", "cla-6"], "kw": ["electronic", "email", "online", "offer", "acceptance", "e-contract"] },
-    { "id": "eta-13", "act": "ETA2010", "sec": "s 13", "prov": "pr13-", "topic": "formation",
-      "heading": "Time and place of despatch and receipt",
-      "gloss": "Default rules on when and where an electronic communication is sent and received — relevant when acceptance takes effect.",
-      "see": ["eta-11"], "kw": ["electronic", "receipt", "postal rule", "acceptance", "timing"] },
-    { "id": "crtpa-2", "act": "CRTPA2001", "sec": "s 2", "prov": "pr2-", "topic": "formation",
-      "heading": "Right of third party to enforce contractual term",
-      "gloss": "A non-party can enforce a term if the contract expressly allows it, or the term purports to benefit them — unless the parties didn't intend it to be enforceable by them. They must be identified by name, class or description.",
-      "see": ["crtpa-3", "crtpa-4", "crtpa-7"], "kw": ["privity", "third party", "benefit", "enforce"] },
-    { "id": "crtpa-3", "act": "CRTPA2001", "sec": "s 3", "prov": "pr3-", "topic": "formation",
-      "heading": "Variation and rescission of contract",
-      "gloss": "Once the third party has assented, relied on the term, or the promisor knows of reliance, the parties can't vary or cancel the third party's right without consent (unless the contract says otherwise).",
-      "see": ["crtpa-2"], "kw": ["privity", "third party", "variation", "rescission", "reliance"] },
-    { "id": "crtpa-4", "act": "CRTPA2001", "sec": "s 4", "prov": "pr4-", "topic": "formation",
-      "heading": "Defences available to promisor",
-      "gloss": "The promisor can raise against the third party the defences and set-offs it would have against the promisee, as the section describes.",
-      "see": ["crtpa-2"], "kw": ["privity", "third party", "defence", "set-off"] },
-    { "id": "crtpa-7", "act": "CRTPA2001", "sec": "s 7", "prov": "pr7-", "topic": "formation",
-      "heading": "Exceptions",
-      "gloss": "Certain contracts are carved out of the Act (e.g. negotiable instruments and some employment terms). Check the list before relying on s 2.",
-      "see": ["crtpa-2"], "kw": ["privity", "third party", "exceptions"] },
-
-    { "id": "soga-12", "act": "SOGA1979", "sec": "s 12", "prov": "pr12-", "topic": "terms",
-      "heading": "Implied terms about title",
-      "gloss": "In a sale of goods, it's implied the seller has the right to sell, and the goods are free from undisclosed charges.",
-      "see": ["soga-13", "ucta-6"], "kw": ["implied term", "title", "sale of goods"] },
-    { "id": "soga-13", "act": "SOGA1979", "sec": "s 13", "prov": "pr13-", "topic": "terms",
-      "heading": "Sale by description",
-      "gloss": "Where goods are sold by description, it's implied they will correspond with that description.",
-      "see": ["soga-14", "soga-15"], "kw": ["implied term", "description", "sale of goods"] },
-    { "id": "soga-14", "act": "SOGA1979", "sec": "s 14(2), (3)", "prov": "pr14-", "topic": "terms",
-      "heading": "Implied terms about quality or fitness",
-      "gloss": "Where the seller sells in the course of business, goods must be of satisfactory quality (s 14(2)) and reasonably fit for a purpose the buyer made known (s 14(3)).",
-      "see": ["soga-13", "soga-15a", "ucta-6"], "kw": ["implied term", "satisfactory quality", "fitness for purpose", "sale of goods", "defective"] },
-    { "id": "soga-15", "act": "SOGA1979", "sec": "s 15", "prov": "pr15-", "topic": "terms",
-      "heading": "Sale by sample",
-      "gloss": "In a sale by sample, the bulk must correspond with the sample in quality.",
-      "see": ["soga-13", "soga-14"], "kw": ["implied term", "sample", "sale of goods"] },
-    { "id": "soga-15a", "act": "SOGA1979", "sec": "s 15A", "prov": "pr15A-", "topic": "terms",
-      "heading": "Modification of remedies for breach of condition in non-consumer cases",
-      "gloss": "A non-consumer buyer can't reject goods for a breach of ss 13–15 that is so slight it would be unreasonable to reject; it is treated as breach of warranty instead.",
-      "see": ["soga-14", "soga-35", "soga-53"], "kw": ["rejection", "slight breach", "condition", "warranty"] },
-    { "id": "soga-55", "act": "SOGA1979", "sec": "s 55", "prov": "pr55-", "topic": "terms",
-      "heading": "Exclusion of implied terms",
-      "gloss": "Rights and duties implied by the Act can be negated or varied by agreement, course of dealing or usage — subject to UCTA.",
-      "see": ["ucta-6", "soga-14"], "kw": ["exclusion", "implied term", "sale of goods"] },
-    { "id": "ea-93", "act": "EA1893", "sec": "s 93", "prov": "pr93-", "topic": "terms",
-      "heading": "Evidence of terms of contracts reduced to form of document",
-      "gloss": "When a contract has been put into writing, the document itself (or secondary evidence of it) is the proof of its terms.",
-      "see": ["ea-94"], "kw": ["parol evidence", "written contract", "document", "interpretation"] },
-    { "id": "ea-94", "act": "EA1893", "sec": "s 94", "prov": "pr94-", "topic": "terms",
-      "heading": "Exclusion of evidence of oral agreement",
-      "gloss": "Oral evidence can't contradict, vary, add to or subtract from the written terms — subject to the listed provisos (e.g. fraud, collateral terms, conditions precedent).",
-      "see": ["ea-93"], "kw": ["parol evidence", "oral", "provisos", "collateral contract"] },
-    { "id": "ucta-2", "act": "UCTA1977", "sec": "s 2", "prov": "pr2-", "topic": "terms",
-      "heading": "Negligence liability",
-      "gloss": "You can't exclude liability for death or personal injury caused by negligence (s 2(1)); other negligence exclusions must be reasonable (s 2(2)).",
-      "see": ["ucta-11", "ucta-13"], "kw": ["exclusion clause", "exemption", "negligence", "personal injury"] },
-    { "id": "ucta-3", "act": "UCTA1977", "sec": "s 3", "prov": "pr3-", "topic": "terms",
-      "heading": "Liability arising in contract",
-      "gloss": "Where one party deals as consumer or on the other's written standard terms, the other can't exclude or limit breach liability (or render substantially different performance) except so far as reasonable.",
-      "see": ["ucta-11", "ucta-12"], "kw": ["exclusion clause", "standard terms", "consumer", "limitation clause"] },
-    { "id": "ucta-4", "act": "UCTA1977", "sec": "s 4", "prov": "pr4-", "topic": "terms",
-      "heading": "Unreasonable indemnity clauses",
-      "gloss": "A consumer can't be made to indemnify another for that person's negligence or breach, except so far as reasonable.",
-      "see": ["ucta-11"], "kw": ["indemnity", "consumer", "exclusion clause"] },
-    { "id": "ucta-6", "act": "UCTA1977", "sec": "s 6", "prov": "pr6-", "topic": "terms",
-      "heading": "Sale and hire-purchase",
-      "gloss": "Title terms can't be excluded. Description, quality and fitness terms can't be excluded against a consumer, and against others only so far as reasonable.",
-      "see": ["soga-12", "soga-14", "ucta-11"], "kw": ["sale of goods", "implied term", "exclusion clause", "hire-purchase"] },
-    { "id": "ucta-11", "act": "UCTA1977", "sec": "s 11 & Second Sch", "prov": "pr11-", "topic": "terms",
-      "heading": "The \"reasonableness\" test",
-      "gloss": "The term must be fair and reasonable in light of what the parties knew or should have contemplated when contracting. The person relying on it bears the burden; Sch 2 gives guidelines such as bargaining strength.",
-      "see": ["ucta-2", "ucta-3", "ma-3"], "kw": ["reasonableness", "exclusion clause", "bargaining power", "burden"] },
-    { "id": "ucta-12", "act": "UCTA1977", "sec": "s 12", "prov": "pr12-", "topic": "terms",
-      "heading": "\"Dealing as consumer\"",
-      "gloss": "Defines when a party deals as consumer — broadly, not in the course of business with a party who is.",
-      "see": ["ucta-3", "ucta-6"], "kw": ["consumer", "definition", "course of business"] },
-    { "id": "ucta-13", "act": "UCTA1977", "sec": "s 13", "prov": "pr13-", "topic": "terms",
-      "heading": "Varieties of exemption clause",
-      "gloss": "Catches clauses that restrict remedies, impose onerous conditions or exclude rules of evidence — not just plain exclusions.",
-      "see": ["ucta-2", "ucta-3"], "kw": ["exemption clause", "set-off", "time bar clause"] },
-    { "id": "ucta-26", "act": "UCTA1977", "sec": "s 26", "prov": "pr26-", "topic": "terms",
-      "heading": "International supply contracts",
-      "gloss": "The Act's limits on exclusion don't apply to qualifying international supply contracts.",
-      "see": ["ucta-27"], "kw": ["international", "cross-border", "exclusion"] },
-    { "id": "ucta-27", "act": "UCTA1977", "sec": "s 27", "prov": "pr27-", "topic": "terms",
-      "heading": "Choice of law clauses",
-      "gloss": "The Act can't be dodged by choosing Singapore law only to evade it, or a foreign law mainly to escape it.",
-      "see": ["ucta-26"], "kw": ["choice of law", "evasion", "governing law"] },
-
-    { "id": "ma-1", "act": "MA1967", "sec": "s 1", "prov": "pr1-", "topic": "vitiating",
-      "heading": "Removal of certain bars to rescission for innocent misrepresentation",
-      "gloss": "Rescission isn't barred just because the misrepresentation became a term, or because the contract has been performed.",
-      "see": ["ma-2-2"], "kw": ["misrepresentation", "rescission", "innocent", "bars"] },
-    { "id": "ma-2-1", "act": "MA1967", "sec": "s 2(1)", "prov": "pr2-", "topic": "vitiating",
-      "heading": "Damages for misrepresentation",
-      "gloss": "If a party to the contract made a misrepresentation that caused loss, they're liable as if it were fraudulent — unless they prove reasonable grounds to believe, and did believe, it was true up to contracting.",
-      "see": ["ma-2-2", "ma-3", "la-6"], "kw": ["misrepresentation", "damages", "negligent", "fiction of fraud", "burden"] },
-    { "id": "ma-2-2", "act": "MA1967", "sec": "s 2(2)", "prov": "pr2-", "topic": "vitiating",
-      "heading": "Damages in lieu of rescission",
-      "gloss": "For a non-fraudulent misrepresentation, the court may declare the contract subsisting and award damages instead of rescission if that's equitable.",
-      "see": ["ma-1", "ma-2-1"], "kw": ["misrepresentation", "rescission", "damages in lieu", "discretion", "innocent"] },
-    { "id": "ma-3", "act": "MA1967", "sec": "s 3", "prov": "pr3-", "topic": "vitiating",
-      "heading": "Avoidance of provision excluding liability for misrepresentation",
-      "gloss": "A term excluding or restricting liability or remedies for pre-contract misrepresentation is effective only if it satisfies the UCTA reasonableness test.",
-      "see": ["ucta-11", "ma-2-1"], "kw": ["misrepresentation", "exclusion clause", "entire agreement", "non-reliance"] },
-    { "id": "cpfta-4", "act": "CPFTA2003", "sec": "s 4 & Second Sch", "prov": "pr4-", "topic": "vitiating",
-      "heading": "Unfair practice",
-      "gloss": "Defines unfair practice by a supplier — e.g. doing or saying anything that may deceive or mislead a consumer, or taking advantage of a vulnerable consumer. Sch 2 lists specific examples.",
-      "see": ["cpfta-6", "ma-2-1"], "kw": ["consumer", "unfair practice", "misleading", "deceive"] },
-    { "id": "cpfta-6", "act": "CPFTA2003", "sec": "s 6", "prov": "pr6-", "topic": "vitiating",
-      "heading": "Right of consumer to commence action",
-      "gloss": "A consumer who entered a transaction involving an unfair practice can sue the supplier, subject to a monetary cap and time limits.",
-      "see": ["cpfta-4"], "kw": ["consumer", "remedy", "small claims", "unfair practice"] },
-    { "id": "cla-5", "act": "CLA1909", "sec": "s 5", "prov": "pr5-", "topic": "vitiating",
-      "heading": "Contracts by way of gaming or wagering void",
-      "gloss": "Gaming and wagering contracts are void, and money won on a wager can't be sued for (subject to the section's exceptions).",
-      "see": ["cla-6"], "kw": ["illegality", "wager", "gaming", "void"] },
-
-    { "id": "fca-2", "act": "FCA1959", "sec": "s 2", "prov": "pr2-", "topic": "discharge",
-      "heading": "Adjustment of rights and liabilities of parties to frustrated contracts",
-      "gloss": "After frustration, money paid is recoverable and money payable stops being payable, less allowed expenses (s 2(2)); a party who conferred a valuable benefit may recover a just sum (s 2(3)).",
-      "see": ["fca-3", "soga-7"], "kw": ["frustration", "discharge", "restitution", "just sum", "expenses"] },
-    { "id": "fca-3", "act": "FCA1959", "sec": "s 3", "prov": "pr3-", "topic": "discharge",
-      "heading": "Provision as to application of this Act",
-      "gloss": "Sets the Act's scope — the parties can contract out, and some contracts (e.g. certain charterparties, insurance, and goods that perish) are excluded.",
-      "see": ["fca-2", "soga-7"], "kw": ["frustration", "scope", "exclusions"] },
-    { "id": "soga-7", "act": "SOGA1979", "sec": "ss 6–7", "prov": "pr7-", "topic": "discharge",
-      "heading": "Goods which have perished",
-      "gloss": "s 6: contract for specific goods is void if they had already perished unknown to the seller. s 7: an agreement to sell is avoided if specific goods perish later without fault, before risk passes.",
-      "see": ["fca-3"], "kw": ["frustration", "mistake", "perish", "sale of goods", "specific goods"] },
-    { "id": "soga-35", "act": "SOGA1979", "sec": "s 35", "prov": "pr35-", "topic": "discharge",
-      "heading": "Acceptance",
-      "gloss": "Buyer is deemed to accept goods by intimating acceptance, acting inconsistently with the seller's ownership, or keeping them beyond a reasonable time — losing the right to reject.",
-      "see": ["soga-15a", "soga-53"], "kw": ["acceptance", "rejection", "reasonable time", "sale of goods"] },
-    { "id": "la-6", "act": "LA1959", "sec": "s 6(1)(a)", "prov": "pr6-", "topic": "discharge",
-      "heading": "Actions founded on contract",
-      "gloss": "Actions founded on contract can't be brought after 6 years from when the cause of action accrued (usually the breach).",
-      "see": ["la-24a", "la-29", "ma-2-1"], "kw": ["limitation", "time bar", "six years", "breach"] },
-    { "id": "la-24a", "act": "LA1959", "sec": "s 24A", "prov": "pr24A-", "topic": "discharge",
-      "heading": "Actions for damages for negligence, nuisance or breach of duty",
-      "gloss": "Sets the time limits for negligence-type claims, including a period running from when the claimant knew (or should have known) of the damage.",
-      "see": ["la-6"], "kw": ["limitation", "negligence", "knowledge", "latent damage"] },
-    { "id": "la-29", "act": "LA1959", "sec": "s 29", "prov": "pr29-", "topic": "discharge",
-      "heading": "Postponement of limitation period in case of fraud or mistake",
-      "gloss": "Where the action is based on fraud, concealed by fraud, or is for relief from mistake, time runs only from when the claimant discovered it or could reasonably have done so.",
-      "see": ["la-6", "ma-2-1"], "kw": ["limitation", "fraud", "mistake", "concealment", "postponement"] },
-
-    { "id": "soga-50", "act": "SOGA1979", "sec": "ss 50–51", "prov": "pr50-", "topic": "remedies",
-      "heading": "Damages for non-acceptance / non-delivery",
-      "gloss": "Seller may claim damages if buyer wrongfully refuses to accept; buyer may claim if seller fails to deliver. Prima facie measure is the market price difference where there is an available market.",
-      "see": ["soga-52", "soga-53"], "kw": ["damages", "market rule", "non-delivery", "non-acceptance"] },
-    { "id": "soga-52", "act": "SOGA1979", "sec": "s 52", "prov": "pr52-", "topic": "remedies",
-      "heading": "Specific performance",
-      "gloss": "For breach of a contract to deliver specific or ascertained goods, the court may order delivery without giving the seller the option of paying damages.",
-      "see": ["soga-50"], "kw": ["specific performance", "equitable remedy", "specific goods"] },
-    { "id": "soga-53", "act": "SOGA1979", "sec": "s 53", "prov": "pr53-", "topic": "remedies",
-      "heading": "Remedy for breach of warranty",
-      "gloss": "Breach of warranty (or a condition treated as one) lets the buyer set it off against the price or sue for damages, but not reject.",
-      "see": ["soga-15a", "soga-35"], "kw": ["warranty", "damages", "set-off", "diminution in value"] },
-    { "id": "cla-12", "act": "CLA1909", "sec": "s 12", "prov": "pr12-", "topic": "remedies",
-      "heading": "Power of courts to award interest on debts and damages",
-      "gloss": "The court may include interest on the sum awarded, for all or part of the period from when the cause of action arose to judgment.",
-      "see": ["soga-50"], "kw": ["interest", "damages", "debt", "judgment"] }
-  ]
+  "CLA1909": {
+   "name": "Civil Law Act 1909",
+   "short": "CLA"
+  },
+  "ETA2010": {
+   "name": "Electronic Transactions Act 2010",
+   "short": "ETA"
+  },
+  "CRTPA2001": {
+   "name": "Contracts (Rights of Third Parties) Act 2001",
+   "short": "CRTPA"
+  },
+  "SOGA1979": {
+   "name": "Sale of Goods Act 1979",
+   "short": "SOGA"
+  },
+  "EA1893": {
+   "name": "Evidence Act 1893",
+   "short": "EA"
+  },
+  "UCTA1977": {
+   "name": "Unfair Contract Terms Act 1977",
+   "short": "UCTA"
+  },
+  "MA1967": {
+   "name": "Misrepresentation Act 1967",
+   "short": "MA"
+  },
+  "CPFTA2003": {
+   "name": "Consumer Protection (Fair Trading) Act 2003",
+   "short": "CPFTA"
+  },
+  "FCA1959": {
+   "name": "Frustrated Contracts Act 1959",
+   "short": "FCA"
+  },
+  "LA1959": {
+   "name": "Limitation Act 1959",
+   "short": "LA"
+  }
+ },
+ "topics": [
+  {
+   "id": "sources",
+   "name": "Sources & reception",
+   "blurb": "Why English statutes apply in Singapore"
+  },
+  {
+   "id": "formation",
+   "name": "Formation & capacity",
+   "blurb": "Writing, e-contracts, minors, third parties"
+  },
+  {
+   "id": "terms",
+   "name": "Terms & exclusion",
+   "blurb": "Implied terms, parol evidence, UCTA"
+  },
+  {
+   "id": "vitiating",
+   "name": "Vitiating factors",
+   "blurb": "Misrepresentation, unfair practices, wagering"
+  },
+  {
+   "id": "discharge",
+   "name": "Discharge & time bars",
+   "blurb": "Frustration, acceptance, limitation"
+  },
+  {
+   "id": "remedies",
+   "name": "Remedies",
+   "blurb": "Damages, specific performance, interest"
+  }
+ ],
+ "sections": [
+  {
+   "id": "aela-3",
+   "act": "AELA1993",
+   "sec": "s 3",
+   "prov": "pr3-",
+   "topic": "sources",
+   "heading": "Common law continues in force",
+   "gloss": "English common law and equity, as part of Singapore law before 12 Nov 1993, continue to apply so far as suitable to local circumstances.",
+   "see": [
+    "aela-4"
+   ],
+   "kw": [
+    "reception",
+    "common law",
+    "equity"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "aela-4",
+   "act": "AELA1993",
+   "sec": "s 4 & First Sch",
+   "prov": "pr4-",
+   "topic": "sources",
+   "heading": "English enactments that apply in Singapore",
+   "gloss": "Lists the English Acts that apply here (with modifications). This is why UCTA and the Misrepresentation Act are Singapore law.",
+   "see": [
+    "aela-3",
+    "ucta-2",
+    "ma-2-1"
+   ],
+   "kw": [
+    "reception",
+    "english acts",
+    "schedule"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "cla-6",
+   "act": "CLA1909",
+   "sec": "s 6",
+   "prov": "pr6-",
+   "topic": "formation",
+   "heading": "Contracts to be evidenced in writing",
+   "gloss": "Some contracts (e.g. guarantees of another's debt, contracts for sale or disposition of land) can't be sued on unless evidenced in a signed note or memorandum.",
+   "see": [
+    "eta-11",
+    "ea-93"
+   ],
+   "kw": [
+    "writing",
+    "statute of frauds",
+    "guarantee",
+    "land",
+    "formalities"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "cla-35",
+   "act": "CLA1909",
+   "sec": "s 35",
+   "prov": "pr35-",
+   "topic": "formation",
+   "heading": "Contracts by minors aged 18 and above",
+   "gloss": "A minor who has turned 18 has the same capacity to contract as an adult (full age is 21 in Singapore).",
+   "see": [
+    "cla-6"
+   ],
+   "kw": [
+    "capacity",
+    "minor",
+    "age",
+    "infant"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "eta-11",
+   "act": "ETA2010",
+   "sec": "s 11",
+   "prov": "pr11-",
+   "topic": "formation",
+   "heading": "Formation and validity of contracts",
+   "gloss": "Offer and acceptance may be expressed by electronic records, and a contract isn't invalid just because an electronic record was used.",
+   "see": [
+    "eta-13",
+    "cla-6"
+   ],
+   "kw": [
+    "electronic",
+    "email",
+    "online",
+    "offer",
+    "acceptance",
+    "e-contract"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "eta-13",
+   "act": "ETA2010",
+   "sec": "s 13",
+   "prov": "pr13-",
+   "topic": "formation",
+   "heading": "Time and place of despatch and receipt",
+   "gloss": "Default rules on when and where an electronic communication is sent and received — relevant when acceptance takes effect.",
+   "see": [
+    "eta-11"
+   ],
+   "kw": [
+    "electronic",
+    "receipt",
+    "postal rule",
+    "acceptance",
+    "timing"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "crtpa-2",
+   "act": "CRTPA2001",
+   "sec": "s 2",
+   "prov": "pr2-",
+   "topic": "formation",
+   "heading": "Right of third party to enforce contractual term",
+   "gloss": "A non-party can enforce a term if the contract expressly allows it, or the term purports to benefit them — unless the parties didn't intend it to be enforceable by them. They must be identified by name, class or description.",
+   "see": [
+    "crtpa-3",
+    "crtpa-4",
+    "crtpa-7"
+   ],
+   "kw": [
+    "privity",
+    "third party",
+    "benefit",
+    "enforce"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "crtpa-3",
+   "act": "CRTPA2001",
+   "sec": "s 3",
+   "prov": "pr3-",
+   "topic": "formation",
+   "heading": "Variation and rescission of contract",
+   "gloss": "Once the third party has assented, relied on the term, or the promisor knows of reliance, the parties can't vary or cancel the third party's right without consent (unless the contract says otherwise).",
+   "see": [
+    "crtpa-2"
+   ],
+   "kw": [
+    "privity",
+    "third party",
+    "variation",
+    "rescission",
+    "reliance"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "crtpa-4",
+   "act": "CRTPA2001",
+   "sec": "s 4",
+   "prov": "pr4-",
+   "topic": "formation",
+   "heading": "Defences available to promisor",
+   "gloss": "The promisor can raise against the third party the defences and set-offs it would have against the promisee, as the section describes.",
+   "see": [
+    "crtpa-2"
+   ],
+   "kw": [
+    "privity",
+    "third party",
+    "defence",
+    "set-off"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "crtpa-7",
+   "act": "CRTPA2001",
+   "sec": "s 7",
+   "prov": "pr7-",
+   "topic": "formation",
+   "heading": "Exceptions",
+   "gloss": "Certain contracts are carved out of the Act (e.g. negotiable instruments and some employment terms). Check the list before relying on s 2.",
+   "see": [
+    "crtpa-2"
+   ],
+   "kw": [
+    "privity",
+    "third party",
+    "exceptions"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-12",
+   "act": "SOGA1979",
+   "sec": "s 12",
+   "prov": "pr12-",
+   "topic": "terms",
+   "heading": "Implied terms about title",
+   "gloss": "In a sale of goods, it's implied the seller has the right to sell, and the goods are free from undisclosed charges.",
+   "see": [
+    "soga-13",
+    "ucta-6"
+   ],
+   "kw": [
+    "implied term",
+    "title",
+    "sale of goods"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-13",
+   "act": "SOGA1979",
+   "sec": "s 13",
+   "prov": "pr13-",
+   "topic": "terms",
+   "heading": "Sale by description",
+   "gloss": "Where goods are sold by description, it's implied they will correspond with that description.",
+   "see": [
+    "soga-14",
+    "soga-15"
+   ],
+   "kw": [
+    "implied term",
+    "description",
+    "sale of goods"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-14",
+   "act": "SOGA1979",
+   "sec": "s 14(2), (3)",
+   "prov": "pr14-",
+   "topic": "terms",
+   "heading": "Implied terms about quality or fitness",
+   "gloss": "Where the seller sells in the course of business, goods must be of satisfactory quality (s 14(2)) and reasonably fit for a purpose the buyer made known (s 14(3)).",
+   "see": [
+    "soga-13",
+    "soga-15a",
+    "ucta-6"
+   ],
+   "kw": [
+    "implied term",
+    "satisfactory quality",
+    "fitness for purpose",
+    "sale of goods",
+    "defective"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-15",
+   "act": "SOGA1979",
+   "sec": "s 15",
+   "prov": "pr15-",
+   "topic": "terms",
+   "heading": "Sale by sample",
+   "gloss": "In a sale by sample, the bulk must correspond with the sample in quality.",
+   "see": [
+    "soga-13",
+    "soga-14"
+   ],
+   "kw": [
+    "implied term",
+    "sample",
+    "sale of goods"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-15a",
+   "act": "SOGA1979",
+   "sec": "s 15A",
+   "prov": "pr15A-",
+   "topic": "terms",
+   "heading": "Modification of remedies for breach of condition in non-consumer cases",
+   "gloss": "A non-consumer buyer can't reject goods for a breach of ss 13–15 that is so slight it would be unreasonable to reject; it is treated as breach of warranty instead.",
+   "see": [
+    "soga-14",
+    "soga-35",
+    "soga-53"
+   ],
+   "kw": [
+    "rejection",
+    "slight breach",
+    "condition",
+    "warranty"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-55",
+   "act": "SOGA1979",
+   "sec": "s 55",
+   "prov": "pr55-",
+   "topic": "terms",
+   "heading": "Exclusion of implied terms",
+   "gloss": "Rights and duties implied by the Act can be negated or varied by agreement, course of dealing or usage — subject to UCTA.",
+   "see": [
+    "ucta-6",
+    "soga-14"
+   ],
+   "kw": [
+    "exclusion",
+    "implied term",
+    "sale of goods"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ea-93",
+   "act": "EA1893",
+   "sec": "s 93",
+   "prov": "pr93-",
+   "topic": "terms",
+   "heading": "Evidence of terms of contracts reduced to form of document",
+   "gloss": "When a contract has been put into writing, the document itself (or secondary evidence of it) is the proof of its terms.",
+   "see": [
+    "ea-94"
+   ],
+   "kw": [
+    "parol evidence",
+    "written contract",
+    "document",
+    "interpretation"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ea-94",
+   "act": "EA1893",
+   "sec": "s 94",
+   "prov": "pr94-",
+   "topic": "terms",
+   "heading": "Exclusion of evidence of oral agreement",
+   "gloss": "Oral evidence can't contradict, vary, add to or subtract from the written terms — subject to the listed provisos (e.g. fraud, collateral terms, conditions precedent).",
+   "see": [
+    "ea-93"
+   ],
+   "kw": [
+    "parol evidence",
+    "oral",
+    "provisos",
+    "collateral contract"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ucta-2",
+   "act": "UCTA1977",
+   "sec": "s 2",
+   "prov": "pr2-",
+   "topic": "terms",
+   "heading": "Negligence liability",
+   "gloss": "You can't exclude liability for death or personal injury caused by negligence (s 2(1)); other negligence exclusions must be reasonable (s 2(2)).",
+   "see": [
+    "ucta-11",
+    "ucta-13"
+   ],
+   "kw": [
+    "exclusion clause",
+    "exemption",
+    "negligence",
+    "personal injury"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ucta-3",
+   "act": "UCTA1977",
+   "sec": "s 3",
+   "prov": "pr3-",
+   "topic": "terms",
+   "heading": "Liability arising in contract",
+   "gloss": "Where one party deals as consumer or on the other's written standard terms, the other can't exclude or limit breach liability (or render substantially different performance) except so far as reasonable.",
+   "see": [
+    "ucta-11",
+    "ucta-12"
+   ],
+   "kw": [
+    "exclusion clause",
+    "standard terms",
+    "consumer",
+    "limitation clause"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ucta-4",
+   "act": "UCTA1977",
+   "sec": "s 4",
+   "prov": "pr4-",
+   "topic": "terms",
+   "heading": "Unreasonable indemnity clauses",
+   "gloss": "A consumer can't be made to indemnify another for that person's negligence or breach, except so far as reasonable.",
+   "see": [
+    "ucta-11"
+   ],
+   "kw": [
+    "indemnity",
+    "consumer",
+    "exclusion clause"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ucta-6",
+   "act": "UCTA1977",
+   "sec": "s 6",
+   "prov": "pr6-",
+   "topic": "terms",
+   "heading": "Sale and hire-purchase",
+   "gloss": "Title terms can't be excluded. Description, quality and fitness terms can't be excluded against a consumer, and against others only so far as reasonable.",
+   "see": [
+    "soga-12",
+    "soga-14",
+    "ucta-11"
+   ],
+   "kw": [
+    "sale of goods",
+    "implied term",
+    "exclusion clause",
+    "hire-purchase"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ucta-11",
+   "act": "UCTA1977",
+   "sec": "s 11 & Second Sch",
+   "prov": "pr11-",
+   "topic": "terms",
+   "heading": "The \"reasonableness\" test",
+   "gloss": "The term must be fair and reasonable in light of what the parties knew or should have contemplated when contracting. The person relying on it bears the burden; Sch 2 gives guidelines such as bargaining strength.",
+   "see": [
+    "ucta-2",
+    "ucta-3",
+    "ma-3"
+   ],
+   "kw": [
+    "reasonableness",
+    "exclusion clause",
+    "bargaining power",
+    "burden"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ucta-12",
+   "act": "UCTA1977",
+   "sec": "s 12",
+   "prov": "pr12-",
+   "topic": "terms",
+   "heading": "\"Dealing as consumer\"",
+   "gloss": "Defines when a party deals as consumer — broadly, not in the course of business with a party who is.",
+   "see": [
+    "ucta-3",
+    "ucta-6"
+   ],
+   "kw": [
+    "consumer",
+    "definition",
+    "course of business"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ucta-13",
+   "act": "UCTA1977",
+   "sec": "s 13",
+   "prov": "pr13-",
+   "topic": "terms",
+   "heading": "Varieties of exemption clause",
+   "gloss": "Catches clauses that restrict remedies, impose onerous conditions or exclude rules of evidence — not just plain exclusions.",
+   "see": [
+    "ucta-2",
+    "ucta-3"
+   ],
+   "kw": [
+    "exemption clause",
+    "set-off",
+    "time bar clause"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ucta-26",
+   "act": "UCTA1977",
+   "sec": "s 26",
+   "prov": "pr26-",
+   "topic": "terms",
+   "heading": "International supply contracts",
+   "gloss": "The Act's limits on exclusion don't apply to qualifying international supply contracts.",
+   "see": [
+    "ucta-27"
+   ],
+   "kw": [
+    "international",
+    "cross-border",
+    "exclusion"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ucta-27",
+   "act": "UCTA1977",
+   "sec": "s 27",
+   "prov": "pr27-",
+   "topic": "terms",
+   "heading": "Choice of law clauses",
+   "gloss": "The Act can't be dodged by choosing Singapore law only to evade it, or a foreign law mainly to escape it.",
+   "see": [
+    "ucta-26"
+   ],
+   "kw": [
+    "choice of law",
+    "evasion",
+    "governing law"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ma-1",
+   "act": "MA1967",
+   "sec": "s 1",
+   "prov": "pr1-",
+   "topic": "vitiating",
+   "heading": "Removal of certain bars to rescission for innocent misrepresentation",
+   "gloss": "Rescission isn't barred just because the misrepresentation became a term, or because the contract has been performed.",
+   "see": [
+    "ma-2-2"
+   ],
+   "kw": [
+    "misrepresentation",
+    "rescission",
+    "innocent",
+    "bars"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ma-2-1",
+   "act": "MA1967",
+   "sec": "s 2(1)",
+   "prov": "pr2-",
+   "topic": "vitiating",
+   "heading": "Damages for misrepresentation",
+   "gloss": "If a party to the contract made a misrepresentation that caused loss, they're liable as if it were fraudulent — unless they prove reasonable grounds to believe, and did believe, it was true up to contracting.",
+   "see": [
+    "ma-2-2",
+    "ma-3",
+    "la-6"
+   ],
+   "kw": [
+    "misrepresentation",
+    "damages",
+    "negligent",
+    "fiction of fraud",
+    "burden"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ma-2-2",
+   "act": "MA1967",
+   "sec": "s 2(2)",
+   "prov": "pr2-",
+   "topic": "vitiating",
+   "heading": "Damages in lieu of rescission",
+   "gloss": "For a non-fraudulent misrepresentation, the court may declare the contract subsisting and award damages instead of rescission if that's equitable.",
+   "see": [
+    "ma-1",
+    "ma-2-1"
+   ],
+   "kw": [
+    "misrepresentation",
+    "rescission",
+    "damages in lieu",
+    "discretion",
+    "innocent"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "ma-3",
+   "act": "MA1967",
+   "sec": "s 3",
+   "prov": "pr3-",
+   "topic": "vitiating",
+   "heading": "Avoidance of provision excluding liability for misrepresentation",
+   "gloss": "A term excluding or restricting liability or remedies for pre-contract misrepresentation is effective only if it satisfies the UCTA reasonableness test.",
+   "see": [
+    "ucta-11",
+    "ma-2-1"
+   ],
+   "kw": [
+    "misrepresentation",
+    "exclusion clause",
+    "entire agreement",
+    "non-reliance"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "cpfta-4",
+   "act": "CPFTA2003",
+   "sec": "s 4 & Second Sch",
+   "prov": "pr4-",
+   "topic": "vitiating",
+   "heading": "Unfair practice",
+   "gloss": "Defines unfair practice by a supplier — e.g. doing or saying anything that may deceive or mislead a consumer, or taking advantage of a vulnerable consumer. Sch 2 lists specific examples.",
+   "see": [
+    "cpfta-6",
+    "ma-2-1"
+   ],
+   "kw": [
+    "consumer",
+    "unfair practice",
+    "misleading",
+    "deceive"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "cpfta-6",
+   "act": "CPFTA2003",
+   "sec": "s 6",
+   "prov": "pr6-",
+   "topic": "vitiating",
+   "heading": "Right of consumer to commence action",
+   "gloss": "A consumer who entered a transaction involving an unfair practice can sue the supplier, subject to a monetary cap and time limits.",
+   "see": [
+    "cpfta-4"
+   ],
+   "kw": [
+    "consumer",
+    "remedy",
+    "small claims",
+    "unfair practice"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "cla-5",
+   "act": "CLA1909",
+   "sec": "s 5",
+   "prov": "pr5-",
+   "topic": "vitiating",
+   "heading": "Contracts by way of gaming or wagering void",
+   "gloss": "Gaming and wagering contracts are void, and money won on a wager can't be sued for (subject to the section's exceptions).",
+   "see": [
+    "cla-6"
+   ],
+   "kw": [
+    "illegality",
+    "wager",
+    "gaming",
+    "void"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "fca-2",
+   "act": "FCA1959",
+   "sec": "s 2",
+   "prov": "pr2-",
+   "topic": "discharge",
+   "heading": "Adjustment of rights and liabilities of parties to frustrated contracts",
+   "gloss": "After frustration, money paid is recoverable and money payable stops being payable, less allowed expenses (s 2(2)); a party who conferred a valuable benefit may recover a just sum (s 2(3)).",
+   "see": [
+    "fca-3",
+    "soga-7"
+   ],
+   "kw": [
+    "frustration",
+    "discharge",
+    "restitution",
+    "just sum",
+    "expenses"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "fca-3",
+   "act": "FCA1959",
+   "sec": "s 3",
+   "prov": "pr3-",
+   "topic": "discharge",
+   "heading": "Provision as to application of this Act",
+   "gloss": "Sets the Act's scope — the parties can contract out, and some contracts (e.g. certain charterparties, insurance, and goods that perish) are excluded.",
+   "see": [
+    "fca-2",
+    "soga-7"
+   ],
+   "kw": [
+    "frustration",
+    "scope",
+    "exclusions"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-7",
+   "act": "SOGA1979",
+   "sec": "ss 6–7",
+   "prov": "pr7-",
+   "topic": "discharge",
+   "heading": "Goods which have perished",
+   "gloss": "s 6: contract for specific goods is void if they had already perished unknown to the seller. s 7: an agreement to sell is avoided if specific goods perish later without fault, before risk passes.",
+   "see": [
+    "fca-3"
+   ],
+   "kw": [
+    "frustration",
+    "mistake",
+    "perish",
+    "sale of goods",
+    "specific goods"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-35",
+   "act": "SOGA1979",
+   "sec": "s 35",
+   "prov": "pr35-",
+   "topic": "discharge",
+   "heading": "Acceptance",
+   "gloss": "Buyer is deemed to accept goods by intimating acceptance, acting inconsistently with the seller's ownership, or keeping them beyond a reasonable time — losing the right to reject.",
+   "see": [
+    "soga-15a",
+    "soga-53"
+   ],
+   "kw": [
+    "acceptance",
+    "rejection",
+    "reasonable time",
+    "sale of goods"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "la-6",
+   "act": "LA1959",
+   "sec": "s 6(1)(a)",
+   "prov": "pr6-",
+   "topic": "discharge",
+   "heading": "Actions founded on contract",
+   "gloss": "Actions founded on contract can't be brought after 6 years from when the cause of action accrued (usually the breach).",
+   "see": [
+    "la-24a",
+    "la-29",
+    "ma-2-1"
+   ],
+   "kw": [
+    "limitation",
+    "time bar",
+    "six years",
+    "breach"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "la-24a",
+   "act": "LA1959",
+   "sec": "s 24A",
+   "prov": "pr24A-",
+   "topic": "discharge",
+   "heading": "Actions for damages for negligence, nuisance or breach of duty",
+   "gloss": "Sets the time limits for negligence-type claims, including a period running from when the claimant knew (or should have known) of the damage.",
+   "see": [
+    "la-6"
+   ],
+   "kw": [
+    "limitation",
+    "negligence",
+    "knowledge",
+    "latent damage"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "la-29",
+   "act": "LA1959",
+   "sec": "s 29",
+   "prov": "pr29-",
+   "topic": "discharge",
+   "heading": "Postponement of limitation period in case of fraud or mistake",
+   "gloss": "Where the action is based on fraud, concealed by fraud, or is for relief from mistake, time runs only from when the claimant discovered it or could reasonably have done so.",
+   "see": [
+    "la-6",
+    "ma-2-1"
+   ],
+   "kw": [
+    "limitation",
+    "fraud",
+    "mistake",
+    "concealment",
+    "postponement"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-50",
+   "act": "SOGA1979",
+   "sec": "ss 50–51",
+   "prov": "pr50-",
+   "topic": "remedies",
+   "heading": "Damages for non-acceptance / non-delivery",
+   "gloss": "Seller may claim damages if buyer wrongfully refuses to accept; buyer may claim if seller fails to deliver. Prima facie measure is the market price difference where there is an available market.",
+   "see": [
+    "soga-52",
+    "soga-53"
+   ],
+   "kw": [
+    "damages",
+    "market rule",
+    "non-delivery",
+    "non-acceptance"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-52",
+   "act": "SOGA1979",
+   "sec": "s 52",
+   "prov": "pr52-",
+   "topic": "remedies",
+   "heading": "Specific performance",
+   "gloss": "For breach of a contract to deliver specific or ascertained goods, the court may order delivery without giving the seller the option of paying damages.",
+   "see": [
+    "soga-50"
+   ],
+   "kw": [
+    "specific performance",
+    "equitable remedy",
+    "specific goods"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "soga-53",
+   "act": "SOGA1979",
+   "sec": "s 53",
+   "prov": "pr53-",
+   "topic": "remedies",
+   "heading": "Remedy for breach of warranty",
+   "gloss": "Breach of warranty (or a condition treated as one) lets the buyer set it off against the price or sue for damages, but not reject.",
+   "see": [
+    "soga-15a",
+    "soga-35"
+   ],
+   "kw": [
+    "warranty",
+    "damages",
+    "set-off",
+    "diminution in value"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "cla-12",
+   "act": "CLA1909",
+   "sec": "s 12",
+   "prov": "pr12-",
+   "topic": "remedies",
+   "heading": "Power of courts to award interest on debts and damages",
+   "gloss": "The court may include interest on the sum awarded, for all or part of the period from when the cause of action arose to judgment.",
+   "see": [
+    "soga-50"
+   ],
+   "kw": [
+    "interest",
+    "damages",
+    "debt",
+    "judgment"
+   ],
+   "kind": "section",
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "k-gay",
+   "kind": "concept",
+   "topic": "formation",
+   "heading": "Consideration — Gay Choon Ing v Loh Sze Ti [2009] SGCA 3",
+   "gloss": "The CA reaffirmed that consideration is needed and is satisfied by a practical benefit. It also signalled doubts about whether the doctrine is still useful.",
+   "ref": null,
+   "see": [
+    "cla-6"
+   ],
+   "kw": [
+    "consideration",
+    "practical benefit",
+    "case"
+   ],
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "k-zurich",
+   "kind": "concept",
+   "topic": "terms",
+   "heading": "Contextual interpretation — Zurich Insurance v B-Gold [2008] SGCA 27",
+   "gloss": "Courts read contracts in context, with relevant extrinsic evidence admissible if it is clear and obvious. This shapes how EA ss 93–94 are applied.",
+   "ref": null,
+   "see": [
+    "ea-94"
+   ],
+   "kw": [
+    "interpretation",
+    "context",
+    "parol evidence",
+    "case"
+   ],
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "k-chwee",
+   "kind": "concept",
+   "topic": "vitiating",
+   "heading": "Unilateral mistake — Chwee Kin Keong v Digilandmall [2005] SGCA 2",
+   "gloss": "Laser printers were mis-priced online at $66. A mistake as to a fundamental term that the other party knew of makes the contract void at common law. Equity can step in where there is constructive knowledge plus unconscionability.",
+   "ref": null,
+   "see": [
+    "eta-11"
+   ],
+   "kw": [
+    "mistake",
+    "unilateral",
+    "online",
+    "case"
+   ],
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "k-rdc",
+   "kind": "concept",
+   "topic": "discharge",
+   "heading": "Termination for breach — RDC Concrete v Sato Kogyo [2007] SGCA 39",
+   "gloss": "Sets out the four situations in which an innocent party may terminate: an express term allowing it, renunciation, breach of a condition, and a breach depriving it of substantially the whole benefit.",
+   "ref": null,
+   "see": [
+    "soga-15a"
+   ],
+   "kw": [
+    "termination",
+    "repudiation",
+    "condition",
+    "breach",
+    "case"
+   ],
+   "verified": null,
+   "text": null
+  },
+  {
+   "id": "k-denka",
+   "kind": "concept",
+   "topic": "remedies",
+   "heading": "Penalties — Denka Advantech v Seraya Energy [2020] SGCA 119",
+   "gloss": "Singapore kept the Dunlop test: a clause is a penalty if it is not a genuine pre-estimate of loss. The doctrine applies only to clauses triggered by breach.",
+   "ref": null,
+   "see": [
+    "cla-12"
+   ],
+   "kw": [
+    "penalty",
+    "liquidated damages",
+    "dunlop",
+    "case"
+   ],
+   "verified": null,
+   "text": null
+  }
+ ],
+ "icon": "📝"
 }

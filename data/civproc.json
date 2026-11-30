@@ -1,0 +1,242 @@
+{
+ "module": "civproc",
+ "title": "Civil Procedure",
+ "icon": "📜",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Rules of Court 2021 (in force since 1 April 2022), plus court jurisdiction. Know the Ideals and how SAPT changes interlocutory practice.",
+ "acts": {
+  "ROC2021": {
+   "name": "Rules of Court 2021",
+   "short": "ROC"
+  },
+  "SCJA1969": {
+   "name": "Supreme Court of Judicature Act 1969",
+   "short": "SCJA"
+  },
+  "LA1959": {
+   "name": "Limitation Act 1959",
+   "short": "LA"
+  }
+ },
+ "topics": [
+  {
+   "id": "ideals",
+   "name": "Ideals & ADR",
+   "blurb": "Philosophy of ROC 2021"
+  },
+  {
+   "id": "start",
+   "name": "Starting a claim",
+   "blurb": "Commencement and service"
+  },
+  {
+   "id": "interloc",
+   "name": "Interlocutory stage",
+   "blurb": "SAPT, striking out, summary judgment"
+  },
+  {
+   "id": "juris",
+   "name": "Jurisdiction & time",
+   "blurb": "Courts and time bars"
+  }
+ ],
+ "sections": [
+  {
+   "id": "roc-3-1",
+   "kind": "section",
+   "act": "ROC2021",
+   "sec": "O 3 r 1",
+   "prov": "",
+   "topic": "ideals",
+   "heading": "The Ideals",
+   "gloss": "The court must seek to achieve fair access to justice, expeditious and cost-effective proceedings, efficient use of court resources, and fair and practical results. Parties must help achieve these.",
+   "see": [
+    "roc-5"
+   ],
+   "kw": [
+    "ideals",
+    "proportionality",
+    "access to justice"
+   ],
+   "text": null,
+   "verified": null,
+   "url": "https://sso.agc.gov.sg/SL/SCJA1969-S914-2021"
+  },
+  {
+   "id": "roc-5",
+   "kind": "section",
+   "act": "ROC2021",
+   "sec": "O 5",
+   "prov": "",
+   "topic": "ideals",
+   "heading": "Amicable resolution of cases",
+   "gloss": "Parties must consider amicable resolution before and during proceedings, and make an offer of amicable resolution before suing. The court can order ADR, and unreasonable refusal may affect costs.",
+   "see": [
+    "roc-3-1",
+    "adr-med"
+   ],
+   "kw": [
+    "ADR",
+    "amicable resolution",
+    "mediation",
+    "offer"
+   ],
+   "text": null,
+   "verified": null,
+   "url": "https://sso.agc.gov.sg/SL/SCJA1969-S914-2021"
+  },
+  {
+   "id": "roc-6",
+   "kind": "section",
+   "act": "ROC2021",
+   "sec": "O 6",
+   "prov": "",
+   "topic": "start",
+   "heading": "Commencing proceedings",
+   "gloss": "Actions start by originating claim (factual disputes) or originating application (mainly legal questions or where statute requires).",
+   "see": [
+    "roc-7"
+   ],
+   "kw": [
+    "originating claim",
+    "originating application",
+    "writ",
+    "OC",
+    "OA"
+   ],
+   "text": null,
+   "verified": null,
+   "url": "https://sso.agc.gov.sg/SL/SCJA1969-S914-2021"
+  },
+  {
+   "id": "roc-7",
+   "kind": "section",
+   "act": "ROC2021",
+   "sec": "O 7–8",
+   "prov": "",
+   "topic": "start",
+   "heading": "Service in and out of Singapore",
+   "gloss": "Service within Singapore (O 7), including substituted service. Service out of Singapore requires the court's approval (O 8).",
+   "see": [
+    "roc-6"
+   ],
+   "kw": [
+    "service",
+    "substituted service",
+    "service out of jurisdiction"
+   ],
+   "text": null,
+   "verified": null,
+   "url": "https://sso.agc.gov.sg/SL/SCJA1969-S914-2021"
+  },
+  {
+   "id": "roc-9-9",
+   "kind": "section",
+   "act": "ROC2021",
+   "sec": "O 9 r 9",
+   "prov": "",
+   "topic": "interloc",
+   "heading": "Single application pending trial (SAPT)",
+   "gloss": "Interlocutory matters are generally bundled into one application, directed at the case conference. A short list of applications (e.g. summary judgment, striking out, stay) may be brought anytime.",
+   "see": [
+    "roc-9-16",
+    "roc-9-17"
+   ],
+   "kw": [
+    "SAPT",
+    "case conference",
+    "interlocutory"
+   ],
+   "text": null,
+   "verified": null,
+   "url": "https://sso.agc.gov.sg/SL/SCJA1969-S914-2021"
+  },
+  {
+   "id": "roc-9-16",
+   "kind": "section",
+   "act": "ROC2021",
+   "sec": "O 9 r 16",
+   "prov": "",
+   "topic": "interloc",
+   "heading": "Striking out pleadings",
+   "gloss": "Pleadings may be struck out or amended — e.g. for disclosing no reasonable cause of action or defence, abuse of process, or in the interests of justice.",
+   "see": [
+    "roc-9-17"
+   ],
+   "kw": [
+    "striking out",
+    "abuse of process",
+    "no cause of action"
+   ],
+   "text": null,
+   "verified": null,
+   "url": "https://sso.agc.gov.sg/SL/SCJA1969-S914-2021"
+  },
+  {
+   "id": "roc-9-17",
+   "kind": "section",
+   "act": "ROC2021",
+   "sec": "O 9 r 17",
+   "prov": "",
+   "topic": "interloc",
+   "heading": "Summary judgment",
+   "gloss": "The claimant may apply for judgment without trial where there is no real defence. The defendant must show a triable issue or another reason for trial.",
+   "see": [
+    "roc-9-16"
+   ],
+   "kw": [
+    "summary judgment",
+    "triable issue",
+    "no defence"
+   ],
+   "text": null,
+   "verified": null,
+   "url": "https://sso.agc.gov.sg/SL/SCJA1969-S914-2021"
+  },
+  {
+   "id": "civ-scja16",
+   "kind": "section",
+   "act": "SCJA1969",
+   "sec": "s 16",
+   "prov": "pr16-",
+   "topic": "juris",
+   "heading": "High Court civil jurisdiction in personam",
+   "gloss": "The General Division has jurisdiction where the defendant is served in Singapore, served outside with permission, or submits to jurisdiction.",
+   "see": [
+    "sg-limits",
+    "roc-7"
+   ],
+   "kw": [
+    "jurisdiction",
+    "in personam",
+    "submission"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "civ-la6",
+   "kind": "section",
+   "act": "LA1959",
+   "sec": "s 6",
+   "prov": "pr6-",
+   "topic": "juris",
+   "heading": "Time bars for contract and tort",
+   "gloss": "6 years for contract, tort (other than personal injury and some negligence cases) and recovery of sums under statute. 12 years for actions on a judgment.",
+   "see": [
+    "la-6",
+    "t-la24a"
+   ],
+   "kw": [
+    "limitation",
+    "6 years",
+    "contract",
+    "tort",
+    "judgment"
+   ],
+   "text": null,
+   "verified": null
+  }
+ ]
+}

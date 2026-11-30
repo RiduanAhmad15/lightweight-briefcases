@@ -3,233 +3,360 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lightweight Briefcases — SG Statute Companion</title>
-<meta name="description" content="A fast, offline statute lens for Singapore law students: the key sections for each topic, glossed in plain English.">
+<title>Lightweight Briefcases — SG Law Pocket Companion</title>
+<meta name="description" content="Pocket quick-check for Singapore law students: key statutes, leading SG cases, court structure and contacts — offline.">
 <meta name="theme-color" content="#1d2a3a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
 <style>
   :root{
-    --ink:#1d2a3a; --paper:#f7f4ee; --card:#fffdf9; --line:#e4ddd0;
-    --muted:#6b6458; --accent:#8a5a1f; --accent-soft:#f3e7d3; --warn:#9a3d2b;
+    --ink:#1d2a3a; --ink2:#2d3e52; --paper:#f7f4ee; --card:#fffdf9; --line:#e4ddd0;
+    --muted:#6b6458; --accent:#8a5a1f; --gold:#c8a56a; --accent-soft:#f3e7d3; --warn:#9a3d2b; --ok:#2f6b4f;
     --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
     --sans: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    --nav: 64px;
   }
-  *{box-sizing:border-box}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans)}
   a{color:inherit}
-  header{position:sticky;top:0;z-index:5;background:var(--ink);color:#f7f4ee;padding:12px 16px 14px;padding-top:max(12px,env(safe-area-inset-top))}
-  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-  .brand svg{flex:none}
-  .brand b{font:600 18px/1.1 var(--serif);letter-spacing:.2px}
-  .brand small{display:block;font-size:11.5px;opacity:.7;letter-spacing:.4px;text-transform:uppercase}
-  .search{margin-top:12px;position:relative}
-  .search input{width:100%;padding:11px 14px 11px 38px;border-radius:10px;border:0;font:inherit;background:#fffdf9;color:var(--ink)}
+  button{font:inherit;color:inherit}
+  header{position:sticky;top:0;z-index:5;background:var(--ink);color:#f7f4ee;padding:10px 14px 12px;padding-top:max(10px,env(safe-area-inset-top))}
+  .bar{display:flex;align-items:center;gap:10px}
+  .brand{display:flex;align-items:center;gap:9px;text-decoration:none;flex:1;min-width:0}
+  .brand b{font:600 17px/1.1 var(--serif);white-space:nowrap}
+  .brand small{display:block;font-size:10.5px;opacity:.7;letter-spacing:.5px;text-transform:uppercase}
+  #net{font-size:11px;background:#9a3d2b;border-radius:99px;padding:2px 8px;display:none}
+  .search{margin-top:10px;position:relative}
+  .search input{width:100%;padding:11px 36px 11px 38px;border-radius:12px;border:0;font:inherit;font-size:16px;background:#fffdf9;color:var(--ink)}
   .search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);opacity:.5}
-  main{max-width:720px;margin:0 auto;padding:16px 16px 40px}
-  .crumbs{font-size:13px;color:var(--muted);margin:2px 0 12px}
+  .search .clr{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:20px;opacity:.5;padding:4px 8px;display:none}
+  main{max-width:760px;margin:0 auto;padding:14px 14px calc(var(--nav) + 30px)}
+  .crumbs{font-size:13px;color:var(--muted);margin:0 0 10px;display:flex;flex-wrap:wrap;gap:4px}
   .crumbs a{text-decoration:none;border-bottom:1px solid var(--line)}
-  h1{font:600 24px/1.2 var(--serif);margin:4px 0 6px}
-  h2{font:600 13px/1 var(--sans);letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
-  p.lede{color:var(--muted);margin:0 0 14px;font-size:14.5px}
-  .list{display:grid;gap:10px}
-  .row{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px}
+  h1{font:600 23px/1.2 var(--serif);margin:2px 0 6px}
+  h2{font:700 12px/1 var(--sans);letter-spacing:.9px;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+  p.lede{color:var(--muted);margin:0 0 12px;font-size:14.5px}
+  .list{display:grid;gap:9px}
+  .row{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px 13px;position:relative}
   .row:active{background:var(--accent-soft)}
-  .row .t{font-weight:600}
-  .row .s{font-size:13.5px;color:var(--muted);margin-top:2px}
-  .row .meta{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
-  .pill{font-size:11.5px;background:var(--accent-soft);color:var(--accent);padding:2px 8px;border-radius:99px;white-space:nowrap}
-  .row.off{opacity:.55;pointer-events:none}
-  .sid{font:600 12.5px/1.2 var(--sans);color:var(--accent);letter-spacing:.2px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px}
+  .row .t{font-weight:600;line-height:1.3}
+  .row .s{font-size:13.5px;color:var(--muted);margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .meta{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:2px}
+  .pill{font-size:11px;background:var(--accent-soft);color:var(--accent);padding:2px 8px;border-radius:99px;white-space:nowrap;font-weight:600}
+  .pill.case{background:#e4ecf4;color:#2d4a6b}
+  .pill.res{background:#e3efe8;color:var(--ok)}
+  .sid{font:700 12px/1.2 var(--sans);color:var(--accent);letter-spacing:.2px}
+  /* hero */
+  .hero{display:flex;gap:6px;align-items:flex-end;background:linear-gradient(160deg,#fffdf9,#f3e7d3);border:1px solid var(--line);border-radius:18px;padding:14px 10px 0 16px;overflow:hidden}
+  .hero .txt{flex:1;padding-bottom:16px}
+  .hero h1{font-size:22px;margin:0 0 6px}
+  .hero p{margin:0;color:var(--muted);font-size:14px}
+  .hero img{width:118px;height:auto;flex:none;margin-bottom:-4px}
+  .stats{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .stats span{font-size:12px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px 9px}
+  /* grid */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:9px}
+  .tile{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;min-height:96px}
+  .tile:active{background:var(--accent-soft)}
+  .tile .ic{font-size:22px;line-height:1}
+  .tile .n{font-weight:650;font-size:14.5px;line-height:1.25}
+  .tile .c{font-size:12px;color:var(--muted);margin-top:auto}
+  .chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;text-decoration:none;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 11px}
+  .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  /* card */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 15px}
   .card .act{font-size:13px;color:var(--muted)}
   .card h1{margin-top:4px}
-  .label{font:600 11.5px/1 var(--sans);letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:18px 0 6px}
+  .label{font:700 11px/1 var(--sans);letter-spacing:.9px;text-transform:uppercase;color:var(--muted);margin:18px 0 7px}
   .gloss{font:17px/1.55 var(--serif)}
   .text{border-left:3px solid var(--accent);padding:4px 0 4px 12px;font:15.5px/1.6 var(--serif);white-space:pre-wrap}
   .pending{border:1px dashed var(--line);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--muted)}
+  .ref{font-size:14px;background:#f6f1e7;border-radius:10px;padding:8px 11px}
   .stamp{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
   .stamp span{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 9px;color:var(--muted)}
   .stamp .warn{color:var(--warn);border-color:#e7c3b9}
-  .see{display:grid;gap:8px}
-  .see a{text-decoration:none;display:flex;gap:10px;align-items:baseline;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .see{display:grid;gap:7px}
+  .see a{text-decoration:none;display:flex;gap:10px;align-items:baseline;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:14.5px}
+  .see a .sid{flex:none;max-width:42%}
   .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-  .btn{flex:1 1 auto;text-align:center;text-decoration:none;padding:11px 12px;border-radius:10px;border:1px solid var(--ink);font-weight:600;font-size:14.5px;background:var(--ink);color:#fff}
+  .btn{flex:1 1 auto;text-align:center;text-decoration:none;padding:11px 12px;border-radius:11px;border:1px solid var(--ink);font-weight:600;font-size:14.5px;background:var(--ink);color:#fff;cursor:pointer}
   .btn.ghost{background:transparent;color:var(--ink)}
-  .note{font-size:13px;color:var(--muted);background:#efe9de;border-radius:10px;padding:10px 12px;margin-top:14px}
-  footer{max-width:720px;margin:0 auto;padding:0 16px 32px;font-size:12px;color:var(--muted)}
+  .star{border:0;background:none;font-size:24px;line-height:1;cursor:pointer;padding:2px 4px;color:var(--gold)}
+  .contact{font-weight:600;font-size:15px;margin-top:8px}
+  .note{font-size:13px;color:var(--muted);background:#efe9de;border-radius:12px;padding:10px 12px;margin-top:14px}
+  .empty{color:var(--muted);text-align:center;padding:26px 6px}
+  mark{background:#f6dfae;color:inherit;padding:0 2px;border-radius:3px}
+  footer{max-width:760px;margin:0 auto;padding:0 16px calc(var(--nav) + 24px);font-size:12px;color:var(--muted)}
   footer p{margin:6px 0}
-  .empty{color:var(--muted);text-align:center;padding:30px 0}
-  mark{background:var(--accent-soft);color:inherit;padding:0 2px;border-radius:3px}
-  #net{font-size:11px;opacity:.75;float:right;margin-top:3px}
+  /* bottom nav */
+  nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#fffdf9;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding-bottom:env(safe-area-inset-bottom);height:calc(var(--nav) + env(safe-area-inset-bottom))}
+  nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;font-size:11px;color:var(--muted);font-weight:600}
+  nav.tabs a span{font-size:20px;line-height:1}
+  nav.tabs a.on{color:var(--ink)}
+  nav.tabs a.on span{transform:translateY(-1px)}
+  @media (min-width:700px){ .hero img{width:150px} }
 </style>
 </head>
 <body>
 <header>
-  <span id="net"></span>
-  <a class="brand" href="#/">
-    <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="20" width="48" height="34" rx="6" fill="#f7f4ee"/><path d="M24 20v-5a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v5" fill="none" stroke="#f7f4ee" stroke-width="4"/><rect x="8" y="32" width="48" height="4" fill="#c8a56a"/><rect x="28" y="29" width="8" height="10" rx="2" fill="#8a5a1f"/></svg>
-    <span><b>Lightweight Briefcases</b><small>SG statute companion · v0.1</small></span>
-  </a>
+  <div class="bar">
+    <a class="brand" href="#/">
+      <img src="icon.svg" width="30" height="30" alt="">
+      <span><b>Lightweight Briefcases</b><small>SG law pocket companion · v1.2.0</small></span>
+    </a>
+    <span id="net">Offline</span>
+  </div>
   <div class="search">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2a3a" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="Search: rescission, s 2(1), UCTA…" autocomplete="off" aria-label="Search">
+    <input id="q" type="search" placeholder="Search: s 300, oppression, caveat, PDPA…" autocomplete="off" aria-label="Search all law">
+    <button class="clr" id="clr" aria-label="Clear">×</button>
   </div>
 </header>
-<main id="app"><p class="empty">Loading…</p></main>
+<main id="app"><p class="empty">Loading the briefcase…</p></main>
 <footer>
-  <p><b>Study aid only — not legal advice.</b> Glosses are plain-English summaries written for revision, not statutory text. Always check the authoritative wording on <a href="https://sso.agc.gov.sg/" target="_blank" rel="noopener">Singapore Statutes Online</a>.</p>
-  <p>Built by MohdRiduan · <span id="ver"></span></p>
+  <p><b>Study aid only — not legal advice.</b> Glosses are plain-English revision summaries, not statutory text. Always confirm the authoritative wording on <a href="https://sso.agc.gov.sg/" target="_blank" rel="noopener">Singapore Statutes Online</a> and cases on LawNet or eLitigation.</p>
+  <p>Built by MohdR · <span id="ver"></span></p>
 </footer>
+<nav class="tabs" aria-label="Main">
+  <a href="#/" data-tab="home"><span>🏠</span>Home</a>
+  <a href="#/search/" data-tab="search"><span>🔎</span>Search</a>
+  <a href="#/saved" data-tab="saved"><span>⭐</span>Saved</a>
+  <a href="#/sglegal" data-tab="sglegal"><span>⚖️</span>Courts</a>
+  <a href="#/resources" data-tab="resources"><span>📇</span>Contacts</a>
+</nav>
 
 <script>
-const MODULES = [
-  { id:"contract", name:"Contract", file:"data/contract.json", live:true },
-  { id:"tort", name:"Tort", live:false },
-  { id:"criminal", name:"Criminal", live:false },
-  { id:"evidence", name:"Evidence", live:false }
-];
 const SSO = "https://sso.agc.gov.sg/Act/";
-const data = {};           // module id -> dataset
-const $app = document.getElementById("app");
-const $q = document.getElementById("q");
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let INDEX = null;
+const MOD = {};            // id -> dataset
+const CARD = {};           // card id -> {m, s}
+const $app = document.getElementById("app"), $q = document.getElementById("q"), $clr = document.getElementById("clr");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+// --- tiny persistent store (safe if storage blocked) ---
+const store = {
+  get(k, d){ try{ return JSON.parse(localStorage.getItem("lb:"+k)) ?? d; }catch{ return d; } },
+  set(k, v){ try{ localStorage.setItem("lb:"+k, JSON.stringify(v)); }catch{} }
+};
+let saved = store.get("saved", []), recent = store.get("recent", []);
+const isSaved = id => saved.includes(id);
+function toggleSave(id){ saved = isSaved(id) ? saved.filter(x=>x!==id) : [id, ...saved]; store.set("saved", saved); }
+function pushRecent(id){ recent = [id, ...recent.filter(x=>x!==id)].slice(0,8); store.set("recent", recent); }
 
 async function load(){
-  for (const m of MODULES.filter(m=>m.live)){
-    const r = await fetch(m.file); data[m.id] = await r.json();
-  }
-  const c = data.contract;
-  document.getElementById("ver").textContent = `Data v${c.version} · ${c.dataDate}`;
+  INDEX = await (await fetch("data/index.json")).json();
+  const all = await Promise.all(INDEX.modules.map(m => fetch(m.file).then(r=>r.json())));
+  all.forEach(d => { MOD[d.module] = d; d.sections.forEach(s => CARD[s.id] = {m:d.module, s}); });
+  document.getElementById("ver").textContent = `v${INDEX.version} · data ${INDEX.dataDate} · ${Object.keys(CARD).length} cards`;
 }
 
-function byId(mod, id){ return data[mod].sections.find(s=>s.id===id); }
-function actName(mod, code){ return data[mod].acts[code].name; }
-function actShort(mod, code){ return data[mod].acts[code].short; }
-function ssoLink(s){ return `${SSO}${s.act}?ProvIds=${encodeURIComponent(s.prov)}`; }
-
-function row(mod, s, hl){
-  return `<a class="row" href="#/${mod}/s/${s.id}">
-    <div class="meta"><span class="sid">${esc(actShort(mod,s.act))} ${esc(s.sec)}</span></div>
-    <div class="t">${hl?hl(s.heading):esc(s.heading)}</div>
-    <div class="s">${hl?hl(s.gloss):esc(s.gloss)}</div></a>`;
+// --- helpers ---
+const kindOf = s => s.kind || "section";
+const isCase = s => kindOf(s)==="concept" && /\[\d{4}\]/.test(s.heading);
+function label(m, s){
+  const d = MOD[m];
+  if (kindOf(s)==="section") return `${d.acts[s.act].short} ${s.sec}`;
+  if (kindOf(s)==="resource") return "Contact";
+  return isCase(s) ? "Key case" : "Concept";
 }
+function pill(s){
+  if (kindOf(s)==="resource") return `<span class="pill res">Link</span>`;
+  if (isCase(s)) return `<span class="pill case">Case</span>`;
+  if (kindOf(s)==="concept") return `<span class="pill">Concept</span>`;
+  return "";
+}
+function srcLink(s){ return s.url || `${SSO}${s.act}${s.prov?`?ProvIds=${encodeURIComponent(s.prov)}`:""}`; }
 
+function row(m, s, hl){
+  const h = hl || esc;
+  return `<a class="row" href="#/c/${s.id}">
+    <div class="meta"><span class="sid">${h(label(m,s))}</span>${pill(s)}${isSaved(s.id)?'<span title="Saved">⭐</span>':""}</div>
+    <div class="t">${h(s.heading)}</div>
+    <div class="s">${h(s.gloss)}</div></a>`;
+}
+function crumbs(parts){ return `<div class="crumbs">${parts.map(([t,href])=>href?`<a href="${href}">${esc(t)}</a>`:`<span>${esc(t)}</span>`).join(" › ")}</div>`; }
+
+// --- views ---
 function viewHome(){
-  const rows = MODULES.map(m=>{
-    if(!m.live) return `<div class="row off"><div class="meta"><span class="t">${m.name}</span><span class="pill">Coming soon</span></div></div>`;
-    const d = data[m.id];
-    return `<a class="row" href="#/${m.id}"><div class="meta"><span class="t">${m.name}</span><span class="pill">${d.sections.length} sections</span></div><div class="s">${d.topics.map(t=>t.name).join(" · ")}</div></a>`;
-  }).join("");
-  $app.innerHTML = `<h1>Pick a module</h1>
-    <p class="lede">The sections that matter for each topic, in fifteen-second cards. Nail the provision here, then go to the cases.</p>
-    <div class="list">${rows}</div>
-    <div class="note">Works offline after your first visit. Add it to your home screen for one-tap access.</div>`;
+  const mods = INDEX.modules.filter(m=>m.id!=="resources");
+  const total = Object.keys(CARD).length;
+  const acts = new Set(); Object.values(MOD).forEach(d=>Object.keys(d.acts).forEach(a=>acts.add(a)));
+  const rec = recent.map(id=>CARD[id]).filter(Boolean);
+  $app.innerHTML = `
+    <section class="hero">
+      <div class="txt">
+        <h1>Nail the section in 15 seconds.</h1>
+        <p>Key SG statutes, leading cases and court routes for your modules. Then jump to LawNet or SSO.</p>
+        <div class="stats"><span>${mods.length} modules</span><span>${total} cards</span><span>${acts.size} Acts</span></div>
+      </div>
+      <img src="mascot.svg" alt="Cartoon law student in hijab and black suit carrying a light briefcase">
+    </section>
+    ${rec.length?`<h2>Recently viewed</h2><div class="chips">${rec.map(({m,s})=>`<a class="chip" href="#/c/${s.id}">${esc(label(m,s))} · ${esc(s.heading.slice(0,28))}${s.heading.length>28?"…":""}</a>`).join("")}</div>`:""}
+    <h2>Modules</h2>
+    <div class="grid">${mods.map(m=>`<a class="tile" href="#/${m.id}"><span class="ic">${m.icon}</span><span class="n">${esc(m.title)}</span><span class="c">${m.count} cards</span></a>`).join("")}</div>
+    <h2>Quick links</h2>
+    <div class="list">
+      <a class="row" href="#/c/sg-limits"><div class="t">💰 Court claim limits</div><div class="s">MC $60k · DC $250k · GD above</div></a>
+      <a class="row" href="#/sglegal/t/courts"><div class="t">🏛️ Court structure</div><div class="s">Court of Appeal, Appellate Division, General Division, State Courts, FJC</div></a>
+      <a class="row" href="#/resources"><div class="t">📇 Contacts law firms use</div><div class="s">SSO, LawNet, eLitigation, ACRA, SLA, IPOS, SIAC, legal aid</div></a>
+    </div>
+    <div class="note">Works offline after your first visit. Add it to your home screen (Share → Add to Home Screen) for one-tap access. ⭐ any card to keep it in Saved.</div>`;
 }
 
 function viewModule(mod){
-  const d = data[mod];
-  const rows = d.topics.map(t=>{
+  const d = MOD[mod];
+  if (mod==="resources") return viewResources();
+  const topics = d.topics.map(t=>{
     const n = d.sections.filter(s=>s.topic===t.id).length;
     return `<a class="row" href="#/${mod}/t/${t.id}"><div class="meta"><span class="t">${esc(t.name)}</span><span class="pill">${n}</span></div><div class="s">${esc(t.blurb)}</div></a>`;
   }).join("");
-  $app.innerHTML = `<div class="crumbs"><a href="#/">Modules</a></div>
-    <h1>${esc(d.title)}</h1><p class="lede">${esc(d.note)}</p>
-    <h2>Topics</h2><div class="list">${rows}</div>`;
+  const acts = Object.entries(d.acts).map(([k,a])=>`<a class="chip" href="${SSO}${k}" target="_blank" rel="noopener">${esc(a.short)} ↗</a>`).join("");
+  $app.innerHTML = `${crumbs([["Home","#/"],[d.title]])}
+    <h1>${d.icon} ${esc(d.title)}</h1><p class="lede">${esc(d.note)}</p>
+    ${acts?`<div class="chips">${acts}</div>`:""}
+    <h2>Topics</h2><div class="list">${topics}</div>`;
 }
 
 function viewTopic(mod, tid){
-  const d = data[mod], t = d.topics.find(x=>x.id===tid);
+  const d = MOD[mod], t = d.topics.find(x=>x.id===tid);
   if(!t) return notFound();
-  const secs = d.sections.filter(s=>s.topic===tid);
-  $app.innerHTML = `<div class="crumbs"><a href="#/">Modules</a> › <a href="#/${mod}">${esc(d.title)}</a></div>
-    <h1>${esc(t.name)}</h1><p class="lede">${esc(t.blurb)}</p>
-    <div class="list">${secs.map(s=>row(mod,s)).join("")}</div>`;
+  const chips = d.topics.map(x=>`<a class="chip ${x.id===tid?"on":""}" href="#/${mod}/t/${x.id}">${esc(x.name)}</a>`).join("");
+  $app.innerHTML = `${crumbs([["Home","#/"],[d.title,`#/${mod}`],[t.name]])}
+    <div class="chips">${chips}</div>
+    <h1 style="margin-top:10px">${esc(t.name)}</h1><p class="lede">${esc(t.blurb)}</p>
+    <div class="list">${d.sections.filter(s=>s.topic===tid).map(s=>row(mod,s)).join("")}</div>`;
 }
 
-function viewSection(mod, sid){
-  const d = data[mod], s = byId(mod, sid);
-  if(!s) return notFound();
-  const t = d.topics.find(x=>x.id===s.topic);
-  const see = (s.see||[]).map(id=>byId(mod,id)).filter(Boolean)
-    .map(x=>`<a href="#/${mod}/s/${x.id}"><span class="sid">${esc(actShort(mod,x.act))} ${esc(x.sec)}</span><span>${esc(x.heading)}</span></a>`).join("");
-  const textBlock = s.text
-    ? `<div class="text">${esc(s.text)}</div>`
-    : `<div class="pending">Provision text not yet loaded in v0.1. Read the authoritative wording on SSO below.</div>`;
-  const verified = s.verified
-    ? `<span>Text checked against SSO: ${esc(s.verified)}</span>`
-    : `<span class="warn">Text check pending</span>`;
-  $app.innerHTML = `<div class="crumbs"><a href="#/">Modules</a> › <a href="#/${mod}">${esc(d.title)}</a> › <a href="#/${mod}/t/${t.id}">${esc(t.name)}</a></div>
-    <article class="card">
-      <div class="act">${esc(actName(mod,s.act))}</div>
+function viewResources(){
+  const d = MOD.resources;
+  $app.innerHTML = `${crumbs([["Home","#/"],[d.title]])}
+    <h1>${d.icon} ${esc(d.title)}</h1><p class="lede">${esc(d.note)}</p>
+    ${d.topics.map(t=>`<h2>${esc(t.name)}</h2><div class="list">${d.sections.filter(s=>s.topic===t.id).map(s=>`
+      <div class="row">
+        <div class="t">${esc(s.heading)}</div>
+        <div class="s" style="-webkit-line-clamp:4">${esc(s.gloss)}</div>
+        ${s.contact?`<div class="contact">📞 ${esc(s.contact)}</div>`:""}
+        <div class="btns" style="margin-top:10px"><a class="btn ghost" href="${esc(s.url)}" target="_blank" rel="noopener">Open ${esc(new URL(s.url).hostname.replace(/^www\./,""))} ↗</a></div>
+      </div>`).join("")}</div>`).join("")}`;
+}
+
+function viewCard(id){
+  const hit = CARD[id]; if(!hit) return notFound();
+  const {m, s} = hit, d = MOD[m], t = d.topics.find(x=>x.id===s.topic), k = kindOf(s);
+  pushRecent(id);
+  const see = (s.see||[]).map(x=>CARD[x]).filter(Boolean)
+    .map(({m:mm,s:x})=>`<a href="#/c/${x.id}"><span class="sid">${esc(label(mm,x))}</span><span>${esc(x.heading)}</span></a>`).join("");
+  let body = "", btns = "";
+  const q = encodeURIComponent;
+  if (k==="section"){
+    body = `<div class="act">${esc(d.acts[s.act].name)}</div>
       <div class="sid" style="font-size:15px;margin-top:6px">${esc(s.sec)}</div>
       <h1>${esc(s.heading)}</h1>
-      <div class="label">In plain English</div>
-      <div class="gloss">${esc(s.gloss)}</div>
+      <div class="label">In plain English</div><div class="gloss">${esc(s.gloss)}</div>
       <div class="label">Provision</div>
-      ${textBlock}
-      <div class="stamp"><span>2020 Rev Ed</span>${verified}<span>Map v${esc(d.version)}</span></div>
-      ${see?`<div class="label">See also</div><div class="see">${see}</div>`:""}
-      <div class="btns">
-        <a class="btn" href="${ssoLink(s)}" target="_blank" rel="noopener">Open on SSO</a>
-        <a class="btn ghost" href="https://www.google.com/search?q=${encodeURIComponent(`"${actName(mod,s.act)}" "${s.sec}" Singapore case`)}" target="_blank" rel="noopener">Find cases</a>
+      ${s.text?`<div class="text">${esc(s.text)}</div>`:`<div class="pending">Provision text not yet loaded. Tap “Open on SSO” for the authoritative wording.</div>`}
+      <div class="stamp"><span>2020 Rev Ed</span>${s.verified?`<span>Checked vs SSO: ${esc(s.verified)}</span>`:`<span class="warn">Text check pending</span>`}<span>${esc(d.title)}</span></div>`;
+    btns = `<a class="btn" href="${esc(srcLink(s))}" target="_blank" rel="noopener">Open on SSO ↗</a>
+      <a class="btn ghost" href="https://www.google.com/search?q=${q(`"${d.acts[s.act].name}" "${s.sec}" site:elitigation.sg`)}" target="_blank" rel="noopener">Find SG cases</a>`;
+  } else {
+    body = `<div class="act">${esc(d.title)} · ${isCase(s)?"Key case":"Concept"}</div>
+      <h1>${esc(s.heading)}</h1>
+      <div class="label">In plain English</div><div class="gloss">${esc(s.gloss)}</div>
+      ${s.ref?`<div class="label">Statutory hook</div><div class="ref">${esc(s.ref)}</div>`:""}
+      <div class="stamp"><span>${isCase(s)?"Verify citation on LawNet":"Summary — check primary sources"}</span></div>`;
+    btns = `${s.url?`<a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Official source ↗</a>`:""}
+      <a class="btn ${s.url?"ghost":""}" href="https://www.google.com/search?q=${q(s.heading+" Singapore")}" target="_blank" rel="noopener">Look it up</a>`;
+  }
+  $app.innerHTML = `${crumbs([["Home","#/"],[d.title,`#/${m}`],[t.name,`#/${m}/t/${t.id}`]])}
+    <article class="card">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px">
+        <div style="flex:1;min-width:0">${body.split("</h1>")[0]}</h1></div>
+        <button class="star" id="star" aria-label="Save card">${isSaved(id)?"★":"☆"}</button>
       </div>
+      ${body.split("</h1>").slice(1).join("</h1>")}
+      ${see?`<div class="label">See also</div><div class="see">${see}</div>`:""}
+      <div class="btns">${btns}</div>
     </article>`;
+  document.getElementById("star").onclick = e => { toggleSave(id); e.currentTarget.textContent = isSaved(id)?"★":"☆"; };
   window.scrollTo(0,0);
 }
 
-function viewSearch(q){
-  const terms = q.toLowerCase().replace(/section|sec\.?/g,"s").split(/\s+/).filter(Boolean);
-  const norm = x => x.toLowerCase().replace(/\s+/g," ");
-  const hits = [];
-  for (const m of MODULES.filter(m=>m.live)){
-    const d = data[m.id];
-    for (const s of d.sections){
-      const hay = norm([d.acts[s.act].name, d.acts[s.act].short, s.sec, s.sec.replace(/\s/g,""), s.heading, s.gloss, (s.kw||[]).join(" "), d.topics.find(t=>t.id===s.topic).name].join(" | "));
-      if (terms.every(t=>hay.includes(t))){
-        let score = 0;
-        for(const t of terms){ if(norm(s.sec).includes(t)) score+=3; if((s.kw||[]).some(k=>k.includes(t))) score+=2; if(norm(s.heading).includes(t)) score+=2; }
-        hits.push({m:m.id,s,score});
-      }
-    }
-  }
-  hits.sort((a,b)=>b.score-a.score);
-  const re = new RegExp("("+terms.filter(t=>t.length>1).map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")","gi");
-  const hl = str => terms.length ? esc(str).replace(re,"<mark>$1</mark>") : esc(str);
-  $app.innerHTML = `<h2>${hits.length} result${hits.length===1?"":"s"} for “${esc(q)}”</h2>
-    ${hits.length?`<div class="list">${hits.map(h=>row(h.m,h.s,hl)).join("")}</div>`:`<p class="empty">No match. Try a keyword (e.g. “exclusion”, “minor”) or an Act short name (UCTA, SOGA, MA).</p>`}`;
+function viewSaved(){
+  const items = saved.map(id=>CARD[id]).filter(Boolean);
+  $app.innerHTML = `<h1>⭐ Saved</h1><p class="lede">Your quick-revision stack, stored on this device.</p>
+    ${items.length?`<div class="list">${items.map(({m,s})=>row(m,s)).join("")}</div>`:`<p class="empty">Nothing saved yet. Tap ☆ on any card to keep it here.</p>`}`;
 }
 
-function notFound(){ $app.innerHTML = `<p class="empty">Not found. <a href="#/">Back to modules</a></p>`; }
+function viewSearch(q){
+  if (!q){
+    $app.innerHTML = `<h1>🔎 Search everything</h1><p class="lede">Type a keyword, an Act short name (PC, EA, CA, UCTA, LTA) or a section (s 300, Art 12, O 9 r 17).</p>
+      <div class="chips">${["murder","hearsay","oppression","caveat","rescission","Art 9","s 26D","summary judgment","fair use","divorce"].map(x=>`<a class="chip" href="#/search/${encodeURIComponent(x)}">${x}</a>`).join("")}</div>`;
+    setTimeout(()=>$q.focus(),50); return;
+  }
+  const norm = x => x.toLowerCase().replace(/\s+/g," ");
+  const terms = norm(q).replace(/\bsection\b|\bsec\.?\b/g,"s").replace(/\barticle\b/g,"art").split(" ").filter(Boolean);
+  const hits = [];
+  for (const id in CARD){
+    const {m, s} = CARD[id], d = MOD[m];
+    const a = s.act ? d.acts[s.act] : null;
+    const head = norm([label(m,s), s.sec||"", s.heading].join(" "));
+    const hay = norm([d.title, a?a.name:"", head, (s.sec||"").replace(/\s/g,""), s.gloss, s.ref||"", (s.kw||[]).join(" "), s.contact||""].join(" | "));
+    if (!terms.every(t=>hay.includes(t))) continue;
+    let score = 0;
+    for (const t of terms){
+      if (head.includes(t)) score += 3;
+      if ((s.kw||[]).some(k=>k.toLowerCase().includes(t))) score += 2;
+      if (new RegExp(`(^|\\s)${t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}($|\\s|\\b)`).test(head)) score += 2;
+    }
+    hits.push({m, s, score});
+  }
+  hits.sort((x,y)=>y.score-x.score);
+  const hlTerms = terms.filter(t=>t.length>1).map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
+  const re = hlTerms.length ? new RegExp("("+hlTerms.join("|")+")","gi") : null;
+  const hl = str => re ? esc(str).replace(re,"<mark>$1</mark>") : esc(str);
+  $app.innerHTML = `<h2>${hits.length} result${hits.length===1?"":"s"} for “${esc(q)}”</h2>
+    ${hits.length?`<div class="list">${hits.slice(0,80).map(h=>row(h.m,h.s,hl)).join("")}</div>`:`<p class="empty">No match. Try fewer words, or an Act short name like PC, EA, CA, LTA, WC.</p>`}`;
+}
+
+function notFound(){ $app.innerHTML = `<p class="empty">Not found. <a href="#/">Back home</a></p>`; }
+
+function setTab(){
+  const h = location.hash.replace(/^#\/?/,"").split("/")[0] || "home";
+  document.querySelectorAll("nav.tabs a").forEach(a=>a.classList.toggle("on", a.dataset.tab===h));
+}
 
 function route(){
   const h = location.hash.replace(/^#\/?/,"").split("/");
-  if (h[0]==="search"){ const v=decodeURIComponent(h[1]||""); if(document.activeElement!==$q) $q.value=v; return viewSearch(v); }
+  setTab();
+  if (h[0]==="search"){ const v = decodeURIComponent(h.slice(1).join("/")||""); if(document.activeElement!==$q) $q.value=v; $clr.style.display=v?"block":"none"; return viewSearch(v); }
+  if (h[0]==="saved") return viewSaved();
+  if (h[0]==="c") return viewCard(h[1]);
   if (!h[0]) return viewHome();
-  const mod = h[0]; if(!data[mod]) return notFound();
+  const mod = h[0]; if(!MOD[mod]) return notFound();
   if (!h[1]) return viewModule(mod);
   if (h[1]==="t") return viewTopic(mod, h[2]);
-  if (h[1]==="s") return viewSection(mod, h[2]);
+  if (h[1]==="s") return viewCard(h[2]);   // v0.1 links
   notFound();
 }
 
 let tmr;
 $q.addEventListener("input", ()=>{
   clearTimeout(tmr);
-  tmr = setTimeout(()=>{
-    const v = $q.value.trim();
-    if (v) history.replaceState(null,"","#/search/"+encodeURIComponent(v));
-    else if (location.hash.startsWith("#/search")) history.replaceState(null,"","#/");
-    route();
-  }, 120);
+  $clr.style.display = $q.value ? "block" : "none";
+  tmr = setTimeout(()=>{ history.replaceState(null,"","#/search/"+encodeURIComponent($q.value.trim())); route(); }, 120);
 });
-window.addEventListener("hashchange", ()=>{ if(!location.hash.startsWith("#/search")) $q.value=""; route(); });
+$q.addEventListener("focus", ()=>{ if(!location.hash.startsWith("#/search")) { history.pushState(null,"","#/search/"+encodeURIComponent($q.value.trim())); route(); } });
+$clr.addEventListener("click", ()=>{ $q.value=""; $clr.style.display="none"; history.replaceState(null,"","#/search/"); route(); $q.focus(); });
+window.addEventListener("hashchange", ()=>{ if(!location.hash.startsWith("#/search")){ $q.value=""; $clr.style.display="none"; } route(); });
 
-function netBadge(){ document.getElementById("net").textContent = navigator.onLine ? "" : "● Offline"; }
+function netBadge(){ document.getElementById("net").style.display = navigator.onLine ? "none" : "inline-block"; }
 addEventListener("online",netBadge); addEventListener("offline",netBadge);
 
 load().then(()=>{ netBadge(); route(); }).catch(e=>{
-  $app.innerHTML = `<p class="empty">Couldn't load the section map. If you opened this file directly, serve it over http (e.g. GitHub Pages or Cloudflare).</p>`;
+  $app.innerHTML = `<p class="empty">Couldn't load the knowledge base. If you opened this file directly, serve it over http (Cloudflare or GitHub Pages).</p>`;
   console.error(e);
 });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});

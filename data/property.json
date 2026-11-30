@@ -1,0 +1,193 @@
+{
+ "module": "property",
+ "title": "Land & Property",
+ "icon": "🏠",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Singapore uses the Torrens system under the Land Titles Act 1993. A Year 2–3 core subject that is statute-heavy and caveat-heavy.",
+ "acts": {
+  "LTA1993": {
+   "name": "Land Titles Act 1993",
+   "short": "LTA"
+  },
+  "CLA1909": {
+   "name": "Civil Law Act 1909",
+   "short": "CLA"
+  },
+  "RPA1976": {
+   "name": "Residential Property Act 1976",
+   "short": "RPA"
+  }
+ },
+ "topics": [
+  {
+   "id": "torrens",
+   "name": "Torrens & title",
+   "blurb": "Indefeasibility"
+  },
+  {
+   "id": "caveats",
+   "name": "Caveats",
+   "blurb": "Protecting unregistered interests"
+  },
+  {
+   "id": "dealings",
+   "name": "Dealings & co-ownership",
+   "blurb": "Sale, writing, joint tenancy"
+  }
+ ],
+ "sections": [
+  {
+   "id": "lta-46",
+   "kind": "section",
+   "act": "LTA1993",
+   "sec": "s 46",
+   "prov": "pr46-",
+   "topic": "torrens",
+   "heading": "Estate of registered proprietor paramount",
+   "gloss": "Indefeasibility: the registered proprietor holds free of unregistered interests, subject to the listed exceptions (e.g. fraud, and in personam claims).",
+   "see": [
+    "lta-115",
+    "land-fraud"
+   ],
+   "kw": [
+    "indefeasibility",
+    "torrens",
+    "registered proprietor",
+    "paramount"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "land-fraud",
+   "kind": "concept",
+   "topic": "torrens",
+   "heading": "Fraud and in personam exceptions",
+   "gloss": "Fraud means actual dishonesty by the registered proprietor or their agent, not constructive notice. In personam claims (e.g. a proprietor's own contract or trust obligations) survive registration.",
+   "ref": "LTA s 46",
+   "see": [
+    "lta-46"
+   ],
+   "kw": [
+    "fraud",
+    "in personam",
+    "exception",
+    "immediate indefeasibility"
+   ]
+  },
+  {
+   "id": "lta-115",
+   "kind": "section",
+   "act": "LTA1993",
+   "sec": "s 115",
+   "prov": "pr115-",
+   "topic": "caveats",
+   "heading": "Lodging caveats",
+   "gloss": "A person claiming an interest in registered land may lodge a caveat, preventing registration of inconsistent dealings.",
+   "see": [
+    "lta-46",
+    "land-caveat"
+   ],
+   "kw": [
+    "caveat",
+    "unregistered interest",
+    "priority"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "land-caveat",
+   "kind": "concept",
+   "topic": "caveats",
+   "heading": "Caveats & priority",
+   "gloss": "A caveat itself creates no interest — it protects one. Priority between competing unregistered interests may depend on the order of lodging and conduct (postponing conduct).",
+   "ref": "LTA Part 11",
+   "see": [
+    "lta-115"
+   ],
+   "kw": [
+    "priority",
+    "caveat",
+    "postponing conduct"
+   ]
+  },
+  {
+   "id": "land-cla6",
+   "kind": "section",
+   "act": "CLA1909",
+   "sec": "s 6(d)",
+   "prov": "pr6-",
+   "topic": "dealings",
+   "heading": "Contracts for land must be evidenced in writing",
+   "gloss": "No action on a contract for the sale or disposition of immovable property unless evidenced in writing and signed. Part performance may help in equity.",
+   "see": [
+    "cla-6",
+    "eq-cla7"
+   ],
+   "kw": [
+    "writing",
+    "option to purchase",
+    "part performance",
+    "land contract"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "land-otp",
+   "kind": "concept",
+   "topic": "dealings",
+   "heading": "Option to Purchase (OTP)",
+   "gloss": "Standard conveyancing step. The buyer pays an option fee for an irrevocable offer, then exercises the option within the period to form a binding contract.",
+   "ref": null,
+   "see": [
+    "land-cla6"
+   ],
+   "kw": [
+    "option",
+    "OTP",
+    "conveyancing",
+    "HDB",
+    "private property"
+   ]
+  },
+  {
+   "id": "land-jt",
+   "kind": "concept",
+   "topic": "dealings",
+   "heading": "Joint tenancy vs tenancy in common",
+   "gloss": "Joint tenants share survivorship rights. Tenants in common hold distinct shares that pass by will. A joint tenancy can be severed unilaterally, e.g. by written notice.",
+   "ref": null,
+   "see": [
+    "eq-lau"
+   ],
+   "kw": [
+    "joint tenancy",
+    "survivorship",
+    "severance",
+    "tenancy in common"
+   ]
+  },
+  {
+   "id": "land-rpa",
+   "kind": "section",
+   "act": "RPA1976",
+   "sec": "Part 2",
+   "prov": "pr3-",
+   "topic": "dealings",
+   "heading": "Restrictions on foreign ownership",
+   "gloss": "Foreign persons need approval to acquire restricted residential property such as landed homes. Condominium units are generally unrestricted.",
+   "see": [],
+   "kw": [
+    "foreigner",
+    "landed",
+    "approval",
+    "residential property act"
+   ],
+   "text": null,
+   "verified": null
+  }
+ ]
+}

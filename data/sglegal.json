@@ -1,0 +1,589 @@
+{
+ "module": "sglegal",
+ "title": "SG Legal System & Courts",
+ "icon": "⚖️",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "How Singapore law is made, which court hears what, and how appeals flow. Concept cards — no statute text.",
+ "acts": {
+  "CONS1963": {
+   "name": "Constitution of the Republic of Singapore",
+   "short": "Const"
+  },
+  "AELA1993": {
+   "name": "Application of English Law Act 1993",
+   "short": "AELA"
+  },
+  "IA1965": {
+   "name": "Interpretation Act 1965",
+   "short": "IA"
+  },
+  "SCJA1969": {
+   "name": "Supreme Court of Judicature Act 1969",
+   "short": "SCJA"
+  },
+  "SCA1970": {
+   "name": "State Courts Act 1970",
+   "short": "SCA"
+  },
+  "SCTA1984": {
+   "name": "Small Claims Tribunals Act 1984",
+   "short": "SCTA"
+  },
+  "FJA2014": {
+   "name": "Family Justice Act 2014",
+   "short": "FJA"
+  },
+  "LPA1966": {
+   "name": "Legal Profession Act 1966",
+   "short": "LPA"
+  }
+ },
+ "topics": [
+  {
+   "id": "sources",
+   "name": "Sources of law",
+   "blurb": "What counts as law in SG"
+  },
+  {
+   "id": "courts",
+   "name": "Court structure",
+   "blurb": "Supreme Court, State Courts, FJC"
+  },
+  {
+   "id": "juris",
+   "name": "Jurisdiction & limits",
+   "blurb": "Who hears which claim"
+  },
+  {
+   "id": "appeals",
+   "name": "Appeals & precedent",
+   "blurb": "Where appeals go, what binds"
+  },
+  {
+   "id": "profession",
+   "name": "Legal profession",
+   "blurb": "Bar, Law Society, discipline"
+  },
+  {
+   "id": "cite",
+   "name": "Citing & reading law",
+   "blurb": "Citations, revised editions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "sg-sources",
+   "kind": "concept",
+   "topic": "sources",
+   "heading": "The sources of Singapore law",
+   "gloss": "In order of authority: the Constitution, Acts of Parliament, subsidiary legislation, then judge-made common law and equity. English law applies only so far as received.",
+   "ref": "Const Art 4; AELA ss 3–4",
+   "see": [
+    "sg-art4",
+    "sg-aela",
+    "sg-legis"
+   ],
+   "kw": [
+    "hierarchy",
+    "sources",
+    "common law",
+    "legislation"
+   ]
+  },
+  {
+   "id": "sg-art4",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 4",
+   "prov": "pr4-",
+   "topic": "sources",
+   "heading": "Supremacy of the Constitution",
+   "gloss": "The Constitution is supreme. Any law passed after it began that is inconsistent with it is void to the extent of the inconsistency.",
+   "see": [
+    "sg-sources",
+    "con-4"
+   ],
+   "kw": [
+    "constitutional supremacy",
+    "void"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "sg-aela",
+   "kind": "section",
+   "act": "AELA1993",
+   "sec": "ss 3–4",
+   "prov": "pr3-",
+   "topic": "sources",
+   "heading": "Reception of English law",
+   "gloss": "English common law and equity apply so far as suitable to local circumstances. Only English statutes listed in the First Schedule apply.",
+   "see": [
+    "sg-sources"
+   ],
+   "kw": [
+    "reception",
+    "english law",
+    "1993"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "sg-legis",
+   "kind": "concept",
+   "topic": "sources",
+   "heading": "How an Act is made",
+   "gloss": "A Bill is read three times in Parliament and examined by the Presidential Council for Minority Rights. It then receives Presidential assent and is gazetted. Commencement may be later than assent.",
+   "ref": "Const Arts 58, 68",
+   "see": [
+    "sg-sources"
+   ],
+   "kw": [
+    "bill",
+    "parliament",
+    "assent",
+    "gazette",
+    "commencement"
+   ]
+  },
+  {
+   "id": "sg-ia9a",
+   "kind": "section",
+   "act": "IA1965",
+   "sec": "s 9A",
+   "prov": "pr9A-",
+   "topic": "sources",
+   "heading": "Purposive interpretation",
+   "gloss": "Courts must prefer an interpretation that promotes the purpose or object of the written law. Extrinsic material such as Hansard may be used. The 3-step approach comes from Tan Cheng Bock v AG [2017] SGCA 50.",
+   "see": [
+    "sg-sources"
+   ],
+   "kw": [
+    "statutory interpretation",
+    "purposive",
+    "hansard",
+    "tan cheng bock"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "sg-supreme",
+   "kind": "concept",
+   "topic": "courts",
+   "heading": "The Supreme Court",
+   "gloss": "Made up of the Court of Appeal (apex) and the High Court. The High Court has two parts: the Appellate Division and the General Division. The SICC sits within the General Division.",
+   "ref": "SCJA; Const Art 93–94",
+   "see": [
+    "sg-coa",
+    "sg-appdiv",
+    "sg-gd",
+    "sg-sicc"
+   ],
+   "kw": [
+    "court of appeal",
+    "high court",
+    "appellate division",
+    "general division"
+   ],
+   "url": "https://www.judiciary.gov.sg/who-we-are/role-structure-supreme-court/role"
+  },
+  {
+   "id": "sg-coa",
+   "kind": "concept",
+   "topic": "courts",
+   "heading": "Court of Appeal",
+   "gloss": "Hears all criminal appeals from the General Division's original criminal jurisdiction, civil appeals allocated to it under SCJA Sixth Schedule, and appeals that written law sends to it. It is not bound by its own past decisions.",
+   "ref": "SCJA Sixth Schedule",
+   "see": [
+    "sg-appdiv",
+    "sg-precedent"
+   ],
+   "kw": [
+    "apex court",
+    "final appeal",
+    "sixth schedule"
+   ],
+   "url": "https://www.judiciary.gov.sg/who-we-are/role-structure-supreme-court/role"
+  },
+  {
+   "id": "sg-appdiv",
+   "kind": "concept",
+   "topic": "courts",
+   "heading": "Appellate Division of the High Court",
+   "gloss": "Created in 2021. Hears civil appeals not allocated to the Court of Appeal, and other appeals written law sends to it. It has no criminal jurisdiction.",
+   "ref": "SCJA",
+   "see": [
+    "sg-coa",
+    "sg-gd"
+   ],
+   "kw": [
+    "appellate division",
+    "AD",
+    "civil appeals"
+   ],
+   "url": "https://www.judiciary.gov.sg/who-we-are/role-structure-supreme-court/role"
+  },
+  {
+   "id": "sg-gd",
+   "kind": "concept",
+   "topic": "courts",
+   "heading": "General Division of the High Court",
+   "gloss": "Has first-instance civil and criminal jurisdiction, plus appellate and revisionary jurisdiction over the State Courts. Civil claims above $250,000 start here, as must admiralty and winding-up matters.",
+   "ref": "SCJA s 16",
+   "see": [
+    "sg-limits",
+    "sg-sicc"
+   ],
+   "kw": [
+    "high court",
+    "first instance",
+    "winding up",
+    "admiralty"
+   ],
+   "url": "https://www.judiciary.gov.sg/who-we-are/role-structure-supreme-court/role"
+  },
+  {
+   "id": "sg-sicc",
+   "kind": "concept",
+   "topic": "courts",
+   "heading": "Singapore International Commercial Court",
+   "gloss": "A division of the General Division for transnational commercial disputes. It has its own rules (SICC Rules 2021), may sit foreign judges and allows foreign counsel in some cases.",
+   "ref": "SCJA; SICC Rules 2021",
+   "see": [
+    "sg-gd",
+    "adr-med"
+   ],
+   "kw": [
+    "SICC",
+    "international",
+    "commercial"
+   ],
+   "url": "https://www.sicc.gov.sg/"
+  },
+  {
+   "id": "sg-state",
+   "kind": "concept",
+   "topic": "courts",
+   "heading": "State Courts",
+   "gloss": "District Courts, Magistrates' Courts, Coroners' Courts, Small Claims Tribunals, Community Disputes Resolution Tribunals and Employment Claims Tribunals.",
+   "ref": "State Courts Act 1970",
+   "see": [
+    "sg-limits",
+    "sg-sct"
+   ],
+   "kw": [
+    "district court",
+    "magistrate",
+    "tribunals",
+    "coroner"
+   ],
+   "url": "https://www.judiciary.gov.sg/who-we-are/role-structure-state-courts"
+  },
+  {
+   "id": "sg-fjc",
+   "kind": "concept",
+   "topic": "courts",
+   "heading": "Family Justice Courts",
+   "gloss": "The High Court (Family Division), the Family Courts and the Youth Courts. They handle divorce, custody, maintenance, family violence, adoption, probate of smaller estates and youth matters.",
+   "ref": "Family Justice Act 2014",
+   "see": [
+    "fam-95",
+    "sg-syariah"
+   ],
+   "kw": [
+    "family court",
+    "youth court",
+    "divorce",
+    "FJC"
+   ],
+   "url": "https://www.judiciary.gov.sg/family"
+  },
+  {
+   "id": "sg-syariah",
+   "kind": "concept",
+   "topic": "courts",
+   "heading": "Syariah Court",
+   "gloss": "Hears Muslim marriage, divorce and related matters under the Administration of Muslim Law Act. It sits outside the civil court hierarchy.",
+   "ref": "Administration of Muslim Law Act 1966",
+   "see": [
+    "sg-fjc"
+   ],
+   "kw": [
+    "muslim",
+    "AMLA",
+    "syariah",
+    "divorce"
+   ],
+   "url": "https://www.syariahcourt.gov.sg/"
+  },
+  {
+   "id": "sg-limits",
+   "kind": "concept",
+   "topic": "juris",
+   "heading": "Civil claim limits (quick check)",
+   "gloss": "Magistrates' Court: up to $60,000. District Court: over $60,000 up to $250,000 (up to $500,000 for road-traffic and industrial-accident personal injury). General Division: over $250,000.",
+   "ref": "State Courts Act s 19; SCJA",
+   "see": [
+    "sg-sct",
+    "sg-gd",
+    "sg-crimlimit"
+   ],
+   "kw": [
+    "claim limit",
+    "60000",
+    "250000",
+    "500000",
+    "jurisdiction",
+    "quantum"
+   ],
+   "url": "https://www.judiciary.gov.sg/who-we-are/what-is-civil-case"
+  },
+  {
+   "id": "sg-sct",
+   "kind": "section",
+   "act": "SCTA1984",
+   "sec": "s 5",
+   "prov": "pr5-",
+   "topic": "juris",
+   "heading": "Small Claims Tribunals",
+   "gloss": "Hears certain claims up to $20,000, or $30,000 if both parties consent in writing. No lawyers appear, and the process is quick and cheap.",
+   "see": [
+    "sg-limits"
+   ],
+   "kw": [
+    "small claims",
+    "SCT",
+    "20000",
+    "30000",
+    "tribunal"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "sg-tribunals",
+   "kind": "concept",
+   "topic": "juris",
+   "heading": "ECT and CDRT",
+   "gloss": "The Employment Claims Tribunals hear salary and wrongful-dismissal disputes. The Community Disputes Resolution Tribunals hear neighbour disputes. Both are informal and run by the State Courts.",
+   "ref": null,
+   "see": [
+    "sg-sct"
+   ],
+   "kw": [
+    "employment claims",
+    "neighbour",
+    "ECT",
+    "CDRT"
+   ],
+   "url": "https://www.judiciary.gov.sg/who-we-are/role-structure-state-courts"
+  },
+  {
+   "id": "sg-crimlimit",
+   "kind": "concept",
+   "topic": "juris",
+   "heading": "Criminal jurisdiction (quick check)",
+   "gloss": "District Courts try offences where the maximum imprisonment does not exceed 10 years. Magistrates' Courts take lesser offences. The General Division takes the most serious, such as murder and capital drug trafficking.",
+   "ref": "Criminal Procedure Code 2010",
+   "see": [
+    "sg-limits",
+    "cpc-230"
+   ],
+   "kw": [
+    "criminal",
+    "district court",
+    "10 years",
+    "murder",
+    "high court"
+   ],
+   "url": "https://www.judiciary.gov.sg/who-we-are/role-structure-state-courts"
+  },
+  {
+   "id": "sg-pha",
+   "kind": "concept",
+   "topic": "juris",
+   "heading": "Protection from Harassment Court",
+   "gloss": "A specialist State Courts forum for POHA protection orders and harassment claims, with simplified procedures.",
+   "ref": "POHA 2014",
+   "see": [
+    "t-poha11"
+   ],
+   "kw": [
+    "harassment",
+    "protection order",
+    "PHC"
+   ],
+   "url": "https://www.judiciary.gov.sg/who-we-are/what-is-civil-case"
+  },
+  {
+   "id": "sg-civappeal",
+   "kind": "concept",
+   "topic": "appeals",
+   "heading": "Civil appeal routes",
+   "gloss": "MC/DC → General Division. GD (first instance) → Appellate Division, or Court of Appeal for Sixth-Schedule categories. Permission to appeal is sometimes needed. The CA can transfer appeals from the AD.",
+   "ref": "SCJA Sixth Schedule",
+   "see": [
+    "sg-coa",
+    "sg-appdiv"
+   ],
+   "kw": [
+    "appeal route",
+    "permission",
+    "leave"
+   ]
+  },
+  {
+   "id": "sg-crimappeal",
+   "kind": "concept",
+   "topic": "appeals",
+   "heading": "Criminal appeal routes",
+   "gloss": "State Courts → General Division (Magistrate's Appeal). GD original jurisdiction → Court of Appeal. A criminal reference on a point of law of public interest can go to the CA. Concluded appeals can be reviewed only in exceptional cases.",
+   "ref": "CPC 2010 (incl s 394H)",
+   "see": [
+    "cpc-394h",
+    "sg-coa"
+   ],
+   "kw": [
+    "magistrate's appeal",
+    "criminal reference",
+    "review"
+   ]
+  },
+  {
+   "id": "sg-precedent",
+   "kind": "concept",
+   "topic": "appeals",
+   "heading": "Stare decisis in Singapore",
+   "gloss": "Lower courts are bound by higher courts in the same hierarchy. The CA may depart from its own decisions. Since 1994 Privy Council decisions are persuasive, not binding. English cases are persuasive only.",
+   "ref": null,
+   "see": [
+    "sg-coa"
+   ],
+   "kw": [
+    "precedent",
+    "binding",
+    "persuasive",
+    "privy council"
+   ]
+  },
+  {
+   "id": "sg-bar",
+   "kind": "concept",
+   "topic": "profession",
+   "heading": "Becoming a lawyer",
+   "gloss": "Law degree → Part A (overseas grads) → Part B course and exams (SILE) → practice training → call to the Bar as an advocate and solicitor of the Supreme Court.",
+   "ref": "LPA 1966",
+   "see": [
+    "sg-lawsoc"
+   ],
+   "kw": [
+    "bar exam",
+    "part b",
+    "SILE",
+    "practice training",
+    "call"
+   ],
+   "url": "https://www.sile.edu.sg/"
+  },
+  {
+   "id": "sg-lawsoc",
+   "kind": "concept",
+   "topic": "profession",
+   "heading": "Law Society & SAL",
+   "gloss": "The Law Society regulates and represents practising lawyers and runs pro bono services. The Singapore Academy of Law publishes the SLR and LawNet and maintains senior-counsel and accreditation schemes.",
+   "ref": null,
+   "see": [
+    "sg-bar",
+    "sg-lpa83"
+   ],
+   "kw": [
+    "law society",
+    "SAL",
+    "pro bono",
+    "senior counsel"
+   ],
+   "url": "https://www.lawsociety.org.sg/"
+  },
+  {
+   "id": "sg-lpa83",
+   "kind": "section",
+   "act": "LPA1966",
+   "sec": "s 83",
+   "prov": "pr83-",
+   "topic": "profession",
+   "heading": "Grounds for disciplinary action",
+   "gloss": "Lists the conduct for which a solicitor may be struck off, suspended or fined — e.g. grossly improper conduct, criminal convictions involving dishonesty, and breaches of conduct rules.",
+   "see": [
+    "sg-lawsoc"
+   ],
+   "kw": [
+    "discipline",
+    "misconduct",
+    "struck off",
+    "ethics",
+    "PCR"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "sg-pcr",
+   "kind": "concept",
+   "topic": "profession",
+   "heading": "Professional Conduct Rules 2015",
+   "gloss": "These set out lawyers' duties to clients, the court and others: honesty, confidentiality, conflicts of interest, and the paramount duty to the court.",
+   "ref": "Legal Profession (Professional Conduct) Rules 2015",
+   "see": [
+    "sg-lpa83"
+   ],
+   "kw": [
+    "ethics",
+    "conflict",
+    "confidentiality",
+    "duty to court"
+   ]
+  },
+  {
+   "id": "sg-cite",
+   "kind": "concept",
+   "topic": "cite",
+   "heading": "Reading case citations",
+   "gloss": "Neutral citation: [2020] SGCA 1 = year, court, number. Reports: [2020] 1 SLR 100 (since 2010); SLR(R) = reissued pre-2010 reports. Court codes: SGCA, SGHC(A) (Appellate Division), SGHC, SGHCF (family), SGDC, SGMC.",
+   "ref": null,
+   "see": [
+    "sg-revised"
+   ],
+   "kw": [
+    "citation",
+    "SLR",
+    "SGCA",
+    "SGHC",
+    "neutral"
+   ],
+   "url": "https://www.lawnet.com/"
+  },
+  {
+   "id": "sg-revised",
+   "kind": "concept",
+   "topic": "cite",
+   "heading": "2020 Revised Edition of statutes",
+   "gloss": "Since 31 Dec 2021, Acts are cited by year (e.g. Penal Code 1871). Some sections were renumbered, and many English-derived Acts now have the short title at the end. Always check the current version on SSO.",
+   "ref": null,
+   "see": [
+    "sg-cite"
+   ],
+   "kw": [
+    "2020 rev ed",
+    "revised edition",
+    "SSO",
+    "renumbered",
+    "cap"
+   ],
+   "url": "https://sso.agc.gov.sg/"
+  }
+ ]
+}

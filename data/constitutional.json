@@ -1,0 +1,481 @@
+{
+ "module": "constitutional",
+ "title": "Constitutional & Admin",
+ "icon": "🏛️",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "The Constitution of the Republic of Singapore (articles) plus the judicial-review principles students apply in admin law.",
+ "acts": {
+  "CONS1963": {
+   "name": "Constitution of the Republic of Singapore",
+   "short": "Const"
+  }
+ },
+ "topics": [
+  {
+   "id": "structure",
+   "name": "Structure of the state",
+   "blurb": "Supremacy, organs, amendment"
+  },
+  {
+   "id": "rights",
+   "name": "Fundamental liberties",
+   "blurb": "Part 4 rights"
+  },
+  {
+   "id": "emergency",
+   "name": "Special powers & minorities",
+   "blurb": "Arts 149–153A"
+  },
+  {
+   "id": "judicial",
+   "name": "Judiciary",
+   "blurb": "Judicial power, tenure"
+  },
+  {
+   "id": "admin",
+   "name": "Judicial review",
+   "blurb": "Grounds and procedure"
+  }
+ ],
+ "sections": [
+  {
+   "id": "con-4",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 4",
+   "prov": "pr4-",
+   "topic": "structure",
+   "heading": "Supremacy of Constitution",
+   "gloss": "Any post-commencement law inconsistent with the Constitution is void to the extent of the inconsistency.",
+   "see": [
+    "con-5",
+    "con-162"
+   ],
+   "kw": [
+    "supremacy",
+    "void",
+    "inconsistent"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-5",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 5",
+   "prov": "pr5-",
+   "topic": "structure",
+   "heading": "Amendment of the Constitution",
+   "gloss": "Generally needs a two-thirds majority of elected MPs at the 2nd and 3rd readings. Some provisions (e.g. sovereignty) also need a referendum.",
+   "see": [
+    "con-4"
+   ],
+   "kw": [
+    "amendment",
+    "two-thirds",
+    "referendum",
+    "basic structure"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-21",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Arts 21–22",
+   "prov": "pr21-",
+   "topic": "structure",
+   "heading": "President's discretionary powers",
+   "gloss": "The President acts on Cabinet advice except where discretion is conferred, e.g. withholding consent to drawing on past reserves and some key appointments, with the CPA consulted.",
+   "see": [
+    "con-4"
+   ],
+   "kw": [
+    "elected president",
+    "discretion",
+    "reserves",
+    "CPA"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-38",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Arts 38, 58",
+   "prov": "pr38-",
+   "topic": "structure",
+   "heading": "Legislature and making laws",
+   "gloss": "Legislative power lies in the President and Parliament. Bills become law on Presidential assent (Art 58).",
+   "see": [
+    "sg-legis"
+   ],
+   "kw": [
+    "parliament",
+    "legislative power",
+    "assent"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-162",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 162",
+   "prov": "pr162-",
+   "topic": "structure",
+   "heading": "Existing laws",
+   "gloss": "Laws in force before the Constitution continue, construed with the necessary modifications to bring them into conformity with it.",
+   "see": [
+    "con-4"
+   ],
+   "kw": [
+    "pre-existing law",
+    "modification",
+    "377A"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-9",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 9",
+   "prov": "pr9-",
+   "topic": "rights",
+   "heading": "Liberty of the person",
+   "gloss": "No deprivation of life or personal liberty save in accordance with law. Rights to be told the grounds of arrest, to counsel, and to be brought before a magistrate within 48 hours. See Ong Ah Chuan [1980] and Yong Vui Kong v PP [2010] SGCA 20.",
+   "see": [
+    "con-12"
+   ],
+   "kw": [
+    "life",
+    "liberty",
+    "habeas corpus",
+    "death penalty",
+    "counsel",
+    "48 hours"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-12",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 12",
+   "prov": "pr12-",
+   "topic": "rights",
+   "heading": "Equal protection",
+   "gloss": "Equality before the law and equal protection. The reasonable classification test was refined in Tan Seng Kee v AG [2022] SGCA 16, building on Lim Meng Suang v AG [2014] SGCA 53.",
+   "see": [
+    "con-9",
+    "con-14"
+   ],
+   "kw": [
+    "equality",
+    "reasonable classification",
+    "discrimination",
+    "377A"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-14",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 14",
+   "prov": "pr14-",
+   "topic": "rights",
+   "heading": "Speech, assembly, association",
+   "gloss": "Freedoms for citizens, which Parliament may restrict by law on grounds it considers necessary or expedient (e.g. security, public order, morality, contempt, defamation).",
+   "see": [
+    "con-15"
+   ],
+   "kw": [
+    "free speech",
+    "assembly",
+    "association",
+    "restrictions"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-15",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 15",
+   "prov": "pr15-",
+   "topic": "rights",
+   "heading": "Freedom of religion",
+   "gloss": "Every person may profess, practise and propagate their religion, subject to general laws on public order, health and morality.",
+   "see": [
+    "con-14",
+    "con-152"
+   ],
+   "kw": [
+    "religion",
+    "propagate",
+    "public order"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-16",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 16",
+   "prov": "pr16-",
+   "topic": "rights",
+   "heading": "Rights in respect of education",
+   "gloss": "No discrimination against citizens on grounds of religion, race, descent or place of birth in public educational institutions.",
+   "see": [
+    "con-12"
+   ],
+   "kw": [
+    "education",
+    "discrimination"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-13",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Arts 10, 11, 13",
+   "prov": "pr10-",
+   "topic": "rights",
+   "heading": "Slavery, retrospective laws, banishment",
+   "gloss": "Prohibits slavery and forced labour, retrospective criminal laws and repeated trials (Art 11), and banishment of citizens.",
+   "see": [
+    "con-9"
+   ],
+   "kw": [
+    "slavery",
+    "retrospective",
+    "double jeopardy",
+    "banishment"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-149",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 149",
+   "prov": "pr149-",
+   "topic": "emergency",
+   "heading": "Legislation against subversion",
+   "gloss": "Laws against subversion are valid even if inconsistent with Arts 9, 11, 12, 13 or 14 (e.g. the ISA). Judicial review is limited to procedure.",
+   "see": [
+    "con-150",
+    "adm-chng"
+   ],
+   "kw": [
+    "subversion",
+    "ISA",
+    "detention"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-150",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 150",
+   "prov": "pr150-",
+   "topic": "emergency",
+   "heading": "Proclamation of emergency",
+   "gloss": "The President may proclaim an emergency. Parliament may then pass laws on any matter despite constitutional rights.",
+   "see": [
+    "con-149"
+   ],
+   "kw": [
+    "emergency",
+    "proclamation"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-152",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Arts 152–153A",
+   "prov": "pr152-",
+   "topic": "emergency",
+   "heading": "Minorities, Muslim religion, languages",
+   "gloss": "The Government must care for racial and religious minorities and recognise the special position of the Malays (Art 152). There is provision for Muslim religious affairs (Art 153). Malay, Mandarin, Tamil and English are official languages (Art 153A).",
+   "see": [
+    "con-15"
+   ],
+   "kw": [
+    "minorities",
+    "malays",
+    "muslim",
+    "official languages",
+    "MUIS"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-93",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 93",
+   "prov": "pr93-",
+   "topic": "judicial",
+   "heading": "Judicial power",
+   "gloss": "The judicial power of Singapore is vested in the Supreme Court and the subordinate courts. This underpins the separation of powers.",
+   "see": [
+    "con-98",
+    "sg-supreme"
+   ],
+   "kw": [
+    "judicial power",
+    "separation of powers"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-98",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 98",
+   "prov": "pr98-",
+   "topic": "judicial",
+   "heading": "Tenure of Supreme Court judges",
+   "gloss": "Judges hold office until 65, with possible extension. Removal is only via a tribunal process for misbehaviour or inability. Remuneration can't be reduced.",
+   "see": [
+    "con-93"
+   ],
+   "kw": [
+    "judicial independence",
+    "tenure",
+    "removal"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "con-100",
+   "kind": "section",
+   "act": "CONS1963",
+   "sec": "Art 100",
+   "prov": "pr100-",
+   "topic": "judicial",
+   "heading": "Constitutional reference to tribunal",
+   "gloss": "The President may refer constitutional questions to a tribunal of at least three Supreme Court judges for an advisory opinion.",
+   "see": [
+    "con-93"
+   ],
+   "kw": [
+    "advisory opinion",
+    "reference"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "adm-grounds",
+   "kind": "concept",
+   "topic": "admin",
+   "heading": "Grounds of judicial review",
+   "gloss": "Illegality (acting beyond power, wrong considerations), irrationality (Wednesbury unreasonableness), and procedural impropriety (natural justice: no bias, fair hearing).",
+   "ref": "Common law",
+   "see": [
+    "adm-chng",
+    "adm-leave"
+   ],
+   "kw": [
+    "illegality",
+    "irrationality",
+    "procedural impropriety",
+    "wednesbury",
+    "natural justice"
+   ]
+  },
+  {
+   "id": "adm-chng",
+   "kind": "concept",
+   "topic": "admin",
+   "heading": "Objective review — Chng Suan Tze v Minister of Home Affairs [1988]",
+   "gloss": "Discretion has legal limits. Courts can examine whether there is an objective basis for executive decisions — the notion of subjective, unreviewable discretion is rejected (Art 149 later limited this for ISA cases).",
+   "ref": null,
+   "see": [
+    "adm-grounds",
+    "con-149"
+   ],
+   "kw": [
+    "discretion",
+    "rule of law",
+    "ISA",
+    "case"
+   ]
+  },
+  {
+   "id": "adm-leave",
+   "kind": "concept",
+   "topic": "admin",
+   "heading": "Permission (leave) to apply for judicial review",
+   "gloss": "The applicant must show the matter is susceptible to JR, sufficient interest (standing), and an arguable or prima facie case of reasonable suspicion. Procedure is in the Rules of Court 2021 — verify the Order.",
+   "ref": "Rules of Court 2021",
+   "see": [
+    "adm-grounds"
+   ],
+   "kw": [
+    "leave",
+    "permission",
+    "standing",
+    "prima facie",
+    "quashing order"
+   ]
+  },
+  {
+   "id": "adm-le",
+   "kind": "concept",
+   "topic": "admin",
+   "heading": "Legitimate expectation",
+   "gloss": "Procedural legitimate expectation is accepted. Substantive legitimate expectation was recognised in the High Court (Chiu Teng @ Kallang v SLA [2013] SGHC 262), but the Court of Appeal has left the point open.",
+   "ref": null,
+   "see": [
+    "adm-grounds"
+   ],
+   "kw": [
+    "legitimate expectation",
+    "promise",
+    "representation"
+   ]
+  },
+  {
+   "id": "adm-ouster",
+   "kind": "concept",
+   "topic": "admin",
+   "heading": "Ouster clauses",
+   "gloss": "Clauses that seek to exclude review are construed strictly. Courts generally won't read them to protect decisions made outside jurisdiction or in breach of natural justice.",
+   "ref": null,
+   "see": [
+    "adm-grounds"
+   ],
+   "kw": [
+    "ouster",
+    "finality clause",
+    "jurisdiction"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "module": "family",
+ "title": "Family Law",
+ "icon": "👨‍👩‍👧",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Women's Charter 1961 (civil marriages) and related Acts. Muslim marriages fall under AMLA and the Syariah Court.",
+ "acts": {
+  "WC1961": {
+   "name": "Women's Charter 1961",
+   "short": "WC"
+  },
+  "GIA1934": {
+   "name": "Guardianship of Infants Act 1934",
+   "short": "GIA"
+  }
+ },
+ "topics": [
+  {
+   "id": "marriage",
+   "name": "Marriage & duties",
+   "blurb": "Rights during marriage"
+  },
+  {
+   "id": "divorce",
+   "name": "Divorce",
+   "blurb": "Ground, facts, timing"
+  },
+  {
+   "id": "ancillary",
+   "name": "Ancillary matters",
+   "blurb": "Assets, maintenance, children"
+  }
+ ],
+ "sections": [
+  {
+   "id": "fam-46",
+   "kind": "section",
+   "act": "WC1961",
+   "sec": "s 46",
+   "prov": "pr46-",
+   "topic": "marriage",
+   "heading": "Rights and duties of husband and wife",
+   "gloss": "Spouses are mutually bound to cooperate in safeguarding the union and caring for the children — an equal co-operative partnership.",
+   "see": [
+    "fam-69"
+   ],
+   "kw": [
+    "duties",
+    "equal partnership",
+    "spouses"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "fam-69",
+   "kind": "section",
+   "act": "WC1961",
+   "sec": "s 69",
+   "prov": "pr69-",
+   "topic": "marriage",
+   "heading": "Maintenance during marriage",
+   "gloss": "The court may order a person to pay maintenance to a wife, incapacitated husband or child where reasonable maintenance is neglected or refused.",
+   "see": [
+    "fam-113"
+   ],
+   "kw": [
+    "maintenance",
+    "wife",
+    "child",
+    "neglect"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "fam-94",
+   "kind": "section",
+   "act": "WC1961",
+   "sec": "s 94",
+   "prov": "pr94-",
+   "topic": "divorce",
+   "heading": "No divorce within 3 years of marriage",
+   "gloss": "Divorce proceedings may not be started within 3 years of marriage without the court's permission, on grounds of exceptional hardship or depravity.",
+   "see": [
+    "fam-95"
+   ],
+   "kw": [
+    "3 years",
+    "permission",
+    "exceptional hardship"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "fam-95",
+   "kind": "section",
+   "act": "WC1961",
+   "sec": "s 95",
+   "prov": "pr95-",
+   "topic": "divorce",
+   "heading": "Irretrievable breakdown — sole ground",
+   "gloss": "Divorce is granted only if the marriage has irretrievably broken down, proved by a statutory fact: adultery, unreasonable behaviour, desertion, separation, or (since the 2023 amendments) divorce by mutual agreement. Verify the current subsection numbering.",
+   "see": [
+    "fam-94",
+    "fam-112"
+   ],
+   "kw": [
+    "divorce",
+    "irretrievable breakdown",
+    "adultery",
+    "behaviour",
+    "separation",
+    "mutual agreement"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "fam-112",
+   "kind": "section",
+   "act": "WC1961",
+   "sec": "s 112",
+   "prov": "pr112-",
+   "topic": "ancillary",
+   "heading": "Division of matrimonial assets",
+   "gloss": "Just and equitable division, considering the s 112(2) factors such as direct and indirect contributions. There is no presumption of equal division. ANJ v ANK [2015] SGCA 34 sets the structured approach.",
+   "see": [
+    "fam-113",
+    "fam-gia3"
+   ],
+   "kw": [
+    "matrimonial assets",
+    "division",
+    "just and equitable",
+    "contributions",
+    "ANJ"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "fam-113",
+   "kind": "section",
+   "act": "WC1961",
+   "sec": "ss 113–114",
+   "prov": "pr113-",
+   "topic": "ancillary",
+   "heading": "Maintenance for wife or incapacitated husband",
+   "gloss": "Ordered on or after divorce, considering the s 114(1) factors (income, needs, standard of living). The aim is a financial position that is just.",
+   "see": [
+    "fam-112",
+    "fam-69"
+   ],
+   "kw": [
+    "maintenance",
+    "ex-wife",
+    "lump sum",
+    "factors"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "fam-gia3",
+   "kind": "section",
+   "act": "GIA1934",
+   "sec": "s 3",
+   "prov": "pr3-",
+   "topic": "ancillary",
+   "heading": "Welfare of the child paramount",
+   "gloss": "In custody, care and control, and access decisions, the welfare of the child is the first and paramount consideration.",
+   "see": [
+    "fam-112"
+   ],
+   "kw": [
+    "custody",
+    "care and control",
+    "access",
+    "welfare",
+    "child"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "fam-fv",
+   "kind": "concept",
+   "topic": "marriage",
+   "heading": "Family violence protection orders",
+   "gloss": "Personal protection orders and related orders against family violence are available from the Family Courts under the Women's Charter (family violence provisions as amended).",
+   "ref": "Women's Charter (family violence provisions)",
+   "see": [
+    "t-poha11"
+   ],
+   "kw": [
+    "PPO",
+    "family violence",
+    "protection order",
+    "domestic violence"
+   ],
+   "url": "https://www.judiciary.gov.sg/family"
+  }
+ ]
+}

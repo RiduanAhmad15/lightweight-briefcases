@@ -1,0 +1,283 @@
+{
+ "module": "ip",
+ "title": "Intellectual Property",
+ "icon": "💡",
+ "version": "1.2.0",
+ "dataDate": "2026-11-30",
+ "note": "Trade marks, patents, copyright (Copyright Act 2021) and confidential information. A popular Year 3–4 elective.",
+ "acts": {
+  "TMA1998": {
+   "name": "Trade Marks Act 1998",
+   "short": "TMA"
+  },
+  "PA1994": {
+   "name": "Patents Act 1994",
+   "short": "PA"
+  },
+  "CA2021": {
+   "name": "Copyright Act 2021",
+   "short": "CA 2021"
+  }
+ },
+ "topics": [
+  {
+   "id": "tm",
+   "name": "Trade marks",
+   "blurb": "Registration and infringement"
+  },
+  {
+   "id": "patent",
+   "name": "Patents",
+   "blurb": "Patentability and infringement"
+  },
+  {
+   "id": "copy",
+   "name": "Copyright",
+   "blurb": "Fair use, data analysis"
+  },
+  {
+   "id": "other",
+   "name": "Passing off & confidence",
+   "blurb": "Common law protection"
+  }
+ ],
+ "sections": [
+  {
+   "id": "tm-7",
+   "kind": "section",
+   "act": "TMA1998",
+   "sec": "s 7",
+   "prov": "pr7-",
+   "topic": "tm",
+   "heading": "Absolute grounds for refusal",
+   "gloss": "A mark is refused if it is devoid of distinctive character, descriptive, generic, deceptive, contrary to public policy, or applied for in bad faith.",
+   "see": [
+    "tm-8"
+   ],
+   "kw": [
+    "distinctiveness",
+    "descriptive",
+    "bad faith",
+    "registration"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "tm-8",
+   "kind": "section",
+   "act": "TMA1998",
+   "sec": "s 8",
+   "prov": "pr8-",
+   "topic": "tm",
+   "heading": "Relative grounds for refusal",
+   "gloss": "A mark is refused where it conflicts with an earlier mark (identical or similar marks and goods, likelihood of confusion) or with a well-known mark.",
+   "see": [
+    "tm-27",
+    "tm-55"
+   ],
+   "kw": [
+    "likelihood of confusion",
+    "earlier mark",
+    "similarity"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "tm-27",
+   "kind": "section",
+   "act": "TMA1998",
+   "sec": "s 27",
+   "prov": "pr27-",
+   "topic": "tm",
+   "heading": "Acts amounting to infringement",
+   "gloss": "Use in the course of trade of an identical or similar sign on identical or similar goods where there is likelihood of confusion, plus well-known mark protection.",
+   "see": [
+    "tm-8",
+    "ip-singsung"
+   ],
+   "kw": [
+    "infringement",
+    "use in course of trade",
+    "confusion"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "tm-22",
+   "kind": "section",
+   "act": "TMA1998",
+   "sec": "s 22",
+   "prov": "pr22-",
+   "topic": "tm",
+   "heading": "Revocation for non-use",
+   "gloss": "Registration may be revoked if there has been no genuine use for a continuous 5-year period without proper reasons.",
+   "see": [
+    "tm-27"
+   ],
+   "kw": [
+    "revocation",
+    "non-use",
+    "5 years"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "tm-55",
+   "kind": "section",
+   "act": "TMA1998",
+   "sec": "s 55",
+   "prov": "pr55-",
+   "topic": "tm",
+   "heading": "Protection of well-known marks",
+   "gloss": "Owners of well-known marks can restrain use that indicates a connection and damages their interests. Marks well known to the public at large get wider protection.",
+   "see": [
+    "tm-8"
+   ],
+   "kw": [
+    "well-known mark",
+    "dilution"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pt-13",
+   "kind": "section",
+   "act": "PA1994",
+   "sec": "ss 13–16",
+   "prov": "pr13-",
+   "topic": "patent",
+   "heading": "Patentable inventions",
+   "gloss": "An invention is patentable if it is new (s 14), involves an inventive step (s 15) and is capable of industrial application (s 16).",
+   "see": [
+    "pt-66"
+   ],
+   "kw": [
+    "novelty",
+    "inventive step",
+    "industrial application",
+    "patentability"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pt-66",
+   "kind": "section",
+   "act": "PA1994",
+   "sec": "s 66",
+   "prov": "pr66-",
+   "topic": "patent",
+   "heading": "Infringement",
+   "gloss": "Making, using, selling or importing a patented product or process in Singapore without consent, subject to the listed exceptions.",
+   "see": [
+    "pt-13",
+    "pt-80"
+   ],
+   "kw": [
+    "patent infringement",
+    "exceptions"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "pt-80",
+   "kind": "section",
+   "act": "PA1994",
+   "sec": "s 80",
+   "prov": "pr80-",
+   "topic": "patent",
+   "heading": "Revocation",
+   "gloss": "Grounds include that the invention is not patentable, insufficient disclosure, or the patentee was not entitled.",
+   "see": [
+    "pt-13"
+   ],
+   "kw": [
+    "revocation",
+    "invalidity"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cr-190",
+   "kind": "section",
+   "act": "CA2021",
+   "sec": "ss 190–191",
+   "prov": "pr190-",
+   "topic": "copy",
+   "heading": "Fair use",
+   "gloss": "An open-ended fair use exception assessed on factors such as purpose and character, nature of the work, amount used, and market effect.",
+   "see": [
+    "cr-244"
+   ],
+   "kw": [
+    "fair use",
+    "fair dealing",
+    "factors",
+    "education",
+    "criticism"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "cr-244",
+   "kind": "section",
+   "act": "CA2021",
+   "sec": "ss 243–244",
+   "prov": "pr244-",
+   "topic": "copy",
+   "heading": "Computational data analysis",
+   "gloss": "Copying lawfully accessed works for computational data analysis — e.g. text and data mining or AI training — is permitted, subject to conditions.",
+   "see": [
+    "cr-190"
+   ],
+   "kw": [
+    "text and data mining",
+    "AI training",
+    "machine learning",
+    "CDA"
+   ],
+   "text": null,
+   "verified": null
+  },
+  {
+   "id": "ip-singsung",
+   "kind": "concept",
+   "topic": "other",
+   "heading": "Passing off — Singsung v LG 26 Electronics [2016] SGCA 33",
+   "gloss": "The claimant must show goodwill, misrepresentation and damage. The CA clarified that distinctiveness is assessed within the goodwill and misrepresentation inquiries.",
+   "ref": null,
+   "see": [
+    "tm-27"
+   ],
+   "kw": [
+    "passing off",
+    "goodwill",
+    "misrepresentation",
+    "get-up"
+   ]
+  },
+  {
+   "id": "ip-iadmin",
+   "kind": "concept",
+   "topic": "other",
+   "heading": "Breach of confidence — I-Admin v Hong Ying Ting [2020] SGCA 32",
+   "gloss": "A modified approach: once confidentiality is shown and the defendant acquired or received the information without consent, a breach is presumed. The defendant must then show their conscience was unaffected.",
+   "ref": null,
+   "see": [],
+   "kw": [
+    "confidential information",
+    "breach of confidence",
+    "ex-employee",
+    "trade secrets"
+   ]
+  }
+ ]
+}
