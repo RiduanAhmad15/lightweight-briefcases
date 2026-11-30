@@ -1,0 +1,13 @@
+{
+  "name": "Lightweight Briefcases — SG Statute Companion",
+  "short_name": "Briefcases",
+  "description": "Key Singapore statute sections by topic, glossed in plain English. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#1d2a3a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
